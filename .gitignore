@@ -1,0 +1,13 @@
+# 脳波データ・ログ・キャリブは Mac の外に出さない (HANDOFF §5)
+data/
+logs/
+*.csv
+*.jsonl
+calib*.json
+*.joblib
+
+# 環境
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
