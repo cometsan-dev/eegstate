@@ -3,9 +3,11 @@
 左: 生波形 4ch / 帯域パワー / 指標の履歴 (60s)
 右: 状態 (RELAX / NEUTRAL / FOCUS) ・ 目閉じ ・ 噛みしめ ・ イベントログ ・ ベースライン進捗
 
-キー:
+キー / マウス:
   a  生波形の縦軸オートスケール切替      r  自動ベースライン取り直し
+  z  拡大・移動を元に戻す                f  全画面切替
   q  終了
+  ホイール = 拡大縮小, ドラッグ = 移動, ダブルクリック = そのグラフだけ大きく表示 (もう一度で戻る)
   [sim のみ] 1/2/3/4 = relax/neutral/focus/drowsy, c 目閉じ切替, b まばたき,
              d 二回まばたき, j 噛みしめ, n 自然まばたき切替, 5-8 電極不良切替 (TP9/AF7/AF8/TP10)
 """
@@ -24,6 +26,8 @@ from .sources import BaseSource, SimSource
 STATE_COLORS = {"RELAX": "#3b82f6", "NEUTRAL": "#6b7280", "FOCUS": "#f59e0b"}
 CH_COLORS = ["#60a5fa", "#f472b6", "#fb923c", "#34d399"]
 QUALITY_COLORS = {0: "#22c55e", 1: "#eab308", 2: "#ef4444"}
+# 指標グラフの線の色 (互いに見分けやすい組み合わせ)
+IDX_COLORS = {"alpha": "#a78bfa", "eng": "#f59e0b", "theta": "#22d3ee"}
 EVENT_LABELS = {
     "blink": "まばたき", "double_blink": "まばたき×2", "jaw": "噛みしめ", "double_jaw": "噛みしめ×2",
     "eyes_closed": "目を閉じた", "eyes_open": "目を開けた", "drowsy": "眠気?",
@@ -65,7 +69,7 @@ class Dashboard(QtWidgets.QMainWindow):
             p = self.glw.addPlot(row=i, col=0)
             p.setYRange(-200, 200)
             p.setXRange(-self.engine.cfg.raw_view_s, 0)
-            p.setMouseEnabled(x=False, y=False)
+            p.setMouseEnabled(x=True, y=True)
             p.hideButtons()
             p.showGrid(x=False, y=True, alpha=0.15)
             p.setLabel("left", ch, units="µV")
@@ -80,7 +84,7 @@ class Dashboard(QtWidgets.QMainWindow):
 
         self.band_plot = self.glw.addPlot(row=len(CHANNELS), col=0)
         self.band_plot.setTitle("帯域パワー log10(µV²)   ■TP9 ■AF7 ■AF8 ■TP10")
-        self.band_plot.setMouseEnabled(x=False, y=False)
+        self.band_plot.setMouseEnabled(x=False, y=True)
         self.band_plot.hideButtons()
         self.band_plot.setYRange(-1, 4)
         ax = self.band_plot.getAxis("bottom")
@@ -97,7 +101,7 @@ class Dashboard(QtWidgets.QMainWindow):
 
         self.idx_plot = self.glw.addPlot(row=len(CHANNELS) + 1, col=0)
         self.idx_plot.setTitle("指標 (ベースラインからの z スコア)")
-        self.idx_plot.setMouseEnabled(x=False, y=False)
+        self.idx_plot.setMouseEnabled(x=True, y=True)
         self.idx_plot.hideButtons()
         self.idx_plot.setXRange(-self.engine.cfg.history_s, 0)
         self.idx_plot.setYRange(-4, 4)
@@ -107,14 +111,21 @@ class Dashboard(QtWidgets.QMainWindow):
         self.idx_plot.addLegend(offset=(10, 5))
         self.idx_plot.setLabel("bottom", "秒")
         thr = self.engine.cfg
-        for y, col in ((thr.eng_hi_z, STATE_COLORS["FOCUS"]), (thr.eng_lo_z, STATE_COLORS["RELAX"])):
-            self.idx_plot.addItem(pg.InfiniteLine(pos=y, angle=0, pen=pg.mkPen(col, style=QtCore.Qt.PenStyle.DashLine)))
-        self.idx_plot.addItem(pg.InfiniteLine(pos=thr.eyes_closed_z, angle=0,
-                                              pen=pg.mkPen("#8b5cf6", style=QtCore.Qt.PenStyle.DotLine)))
-        self.c_alpha = self.idx_plot.plot(pen=pg.mkPen("#8b5cf6", width=2), name="α比 (目閉じ)")
-        self.c_eng = self.idx_plot.plot(pen=pg.mkPen("#f59e0b", width=2), name="集中度 β/(α+θ)")
-        self.c_theta = self.idx_plot.plot(pen=pg.mkPen("#eab308", width=1), name="θ指標 (眠気, 実験的)")
+        for y, col, name, lx in ((thr.eng_hi_z, STATE_COLORS["FOCUS"], "FOCUS", 0.84),
+                                 (thr.eng_lo_z, STATE_COLORS["RELAX"], "RELAX", 0.98),
+                                 (thr.eyes_closed_z, IDX_COLORS["alpha"], "目閉じ", 0.70)):
+            style = QtCore.Qt.PenStyle.DotLine if name == "目閉じ" else QtCore.Qt.PenStyle.DashLine
+            self.idx_plot.addItem(pg.InfiniteLine(
+                pos=y, angle=0, pen=pg.mkPen(col, style=style), label=name,
+                labelOpts={"position": lx, "color": col, "anchors": [(1, 1), (1, 1)]}))
+        self.c_alpha = self.idx_plot.plot(pen=pg.mkPen(IDX_COLORS["alpha"], width=2), name="α比 (目閉じ)")
+        self.c_eng = self.idx_plot.plot(pen=pg.mkPen(IDX_COLORS["eng"], width=2), name="集中度 β/(α+θ)")
+        self.c_theta = self.idx_plot.plot(pen=pg.mkPen(IDX_COLORS["theta"], width=1.5), name="θ指標 (眠気, 実験的)")
         self.glw.ci.layout.setRowStretchFactor(len(CHANNELS) + 1, 3)
+        # ダブルクリックで 1 枚だけ大きく表示するための並び (上から順, 伸縮比)
+        self._panels = [(p, 2) for p in self.raw_plots] + [(self.band_plot, 3), (self.idx_plot, 3)]
+        self._solo = None
+        self.glw.scene().sigMouseClicked.connect(self._on_scene_click)
 
         # ---- 右: 状態パネル ----
         side = QtWidgets.QWidget()
@@ -172,7 +183,8 @@ class Dashboard(QtWidgets.QMainWindow):
         sl.addWidget(self.bar_baseline)
 
         sl.addStretch(1)
-        help_txt = "a:縦軸オート  r:ベースライン取り直し  q:終了"
+        help_txt = ("a:縦軸オート  r:ベースライン取り直し  z:拡大を戻す  f:全画面  q:終了\n"
+                    "ホイール:拡大縮小  ドラッグ:移動  ダブルクリック:そのグラフだけ大きく")
         if isinstance(self.source, SimSource):
             help_txt += ("\n[sim] 1/2/3/4 relax/neutral/focus/drowsy  c:目閉じ  b:まばたき  d:×2\n"
                          "      j:噛みしめ  n:自然まばたき  5-8:電極不良")
@@ -265,6 +277,48 @@ class Dashboard(QtWidgets.QMainWindow):
         self.lbl_status.setText("%s | %s | 判定: %s | %.0fs | 集中度z %.2f  α比z %.2f  θz %.2f" % (
             self.source.info(), calib, s.mode, s.elapsed, s.engagement_z, s.alpha_ratio_z, s.theta_z))
 
+    # ------------------------------------------------------------------
+    def _on_scene_click(self, ev) -> None:
+        if not ev.double():
+            return
+        pos = ev.scenePos()
+        for item, _ in self._panels:
+            if item.isVisible() and item.sceneBoundingRect().contains(pos):
+                self._toggle_solo(item)
+                ev.accept()
+                return
+
+    def _toggle_solo(self, item) -> None:
+        lay = self.glw.ci
+        for p, _ in self._panels:
+            if p.scene() is not None and p in lay.items:
+                lay.removeItem(p)
+        n = len(self._panels)
+        if self._solo is None:
+            self._solo = item
+            lay.addItem(item, row=0, col=0)
+            for r in range(n):
+                lay.layout.setRowStretchFactor(r, 1 if r == 0 else 0)
+            item.showAxis("bottom")
+        else:
+            self._solo = None
+            for r, (p, stretch) in enumerate(self._panels):
+                lay.addItem(p, row=r, col=0)
+                lay.layout.setRowStretchFactor(r, stretch)
+            for i, p in enumerate(self.raw_plots):
+                if i < len(self.raw_plots) - 1:
+                    p.hideAxis("bottom")
+
+    def _reset_zoom(self) -> None:
+        for p in self.raw_plots:
+            p.enableAutoRange(axis="y", enable=self.autoscale)
+            if not self.autoscale:
+                p.setYRange(-200, 200)
+            p.setXRange(-self.engine.cfg.raw_view_s, 0)
+        self.band_plot.setYRange(-1, 4)
+        self.idx_plot.setXRange(-self.engine.cfg.history_s, 0)
+        self.idx_plot.enableAutoRange(axis="y", enable=True)
+
     @staticmethod
     def _set_flag(lbl: QtWidgets.QLabel, on: bool, color: str) -> None:
         if on:
@@ -287,6 +341,12 @@ class Dashboard(QtWidgets.QMainWindow):
             return
         if k == "r":
             self.engine.reset_baseline()
+            return
+        if k == "z":
+            self._reset_zoom()
+            return
+        if k == "f":
+            self.showNormal() if self.isFullScreen() else self.showFullScreen()
             return
         src = self.source
         if isinstance(src, SimSource):

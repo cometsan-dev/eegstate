@@ -6,3 +6,5 @@ pyqtgraph>=0.13
 PyQt6>=6.5
 # Muse 実機 (LSL) を使う時だけ必要。Windows は BlueMuse と組み合わせる
 pylsl>=1.16
+# Mac で muselsl を使う時: bitstring 5 では muselsl 2.5.3 が EEG を 1 サンプルも出せない (Bits(bytes=) が廃止された)
+bitstring<5
