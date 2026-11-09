@@ -1,0 +1,24 @@
+{"wall": 1794204587.538917, "event": "baseline_done"}
+{"wall": 1794204588.536688, "event": "wink_L", "af7": 531, "af8": 5}
+{"wall": 1794204657.1370828, "event": "wink_L", "af7": 529, "af8": 1}
+{"wall": 1794204672.6394958, "event": "brow", "front": 9.0, "ears": 1.3}
+{"wall": 1794204679.440041, "event": "brow", "front": 18.4, "ears": 2.3}
+{"wall": 1794204683.639893, "event": "brow", "front": 7.5, "ears": 3.7}
+{"wall": 1794204684.039765, "event": "jaw_B", "tp9": 6.6, "tp10": 6.2}
+{"wall": 1794204684.940097, "event": "brow", "front": 8.9, "ears": 2.7}
+{"wall": 1794204686.040641, "event": "jaw_B", "tp9": 4.8, "tp10": 4.3}
+{"wall": 1794204686.040701, "event": "brow", "front": 14.0, "ears": 4.8}
+{"wall": 1794204687.440195, "event": "jaw_L", "tp9": 32.3, "tp10": 16.3}
+{"wall": 1794204721.240638, "event": "baseline_done"}
+{"wall": 1794204722.14275, "event": "wink_L", "af7": 279, "af8": 4}
+{"wall": 1794204722.620354, "event": "blink", "af7": 355, "af8": 2}
+{"wall": 1794204734.340697, "event": "brow", "front": 12.7, "ears": 4.2}
+{"wall": 1794204734.440638, "event": "jaw_B", "tp9": 4.1, "tp10": 4.1}
+{"wall": 1794204743.3413131, "event": "brow", "front": 4.7, "ears": 2.3}
+{"wall": 1794204752.825838, "event": "wink_L", "af7": 416, "af8": 3}
+{"wall": 1794204754.4397151, "event": "brow", "front": 4.4, "ears": 2.0}
+{"wall": 1794204754.840884, "event": "shake", "axis": "z", "peak": 67}
+{"wall": 1794204756.9404428, "event": "jaw_B", "tp9": 4.8, "tp10": 4.7}
+{"wall": 1794204756.9405172, "event": "brow", "front": 14.7, "ears": 4.8}
+{"wall": 1794204757.340381, "event": "shake", "axis": "z", "peak": 111}
+{"wall": 1794204758.140887, "event": "jaw_B", "tp9": 4.8, "tp10": 5.3}

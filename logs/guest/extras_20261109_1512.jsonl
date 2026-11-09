@@ -1,0 +1,20 @@
+{"wall": 1794204776.841239, "event": "baseline_done"}
+{"wall": 1794204781.740698, "event": "eyes", "alpha_z": 1.79}
+{"wall": 1794204785.340384, "event": "jaw_L", "tp9": 6.3, "tp10": 0.6}
+{"wall": 1794204786.740501, "event": "jaw_L", "tp9": 24.2, "tp10": 6.7}
+{"wall": 1794204786.94081, "event": "eyes_open", "alpha_z": -1.04}
+{"wall": 1794204791.740916, "event": "brow", "front": 4.2, "ears": 2.1}
+{"wall": 1794204797.21279, "event": "jaw_L", "tp9": 6.6, "tp10": 2.9}
+{"wall": 1794204802.988401, "event": "eyes", "alpha_z": 2.04}
+{"wall": 1794204812.21017, "event": "eyes_open", "alpha_z": 0.41}
+{"wall": 1794204815.3616362, "event": "eyes", "alpha_z": 1.79}
+{"wall": 1794204821.67404, "event": "eyes_open", "alpha_z": -0.02}
+{"wall": 1794204824.341984, "event": "shake", "axis": "z", "peak": 102}
+{"wall": 1794204831.541095, "event": "nod", "axis": "y", "peak": 72}
+{"wall": 1794204834.141064, "event": "nod", "axis": "y", "peak": 132}
+{"wall": 1794204834.441066, "event": "shake", "axis": "z", "peak": 243}
+{"wall": 1794204837.041127, "event": "shake", "axis": "z", "peak": 237}
+{"wall": 1794204845.941173, "event": "roll", "axis": "x", "peak": 66}
+{"wall": 1794204852.1411939, "event": "brow", "front": 6.6, "ears": 1.7}
+{"wall": 1794204853.241415, "event": "brow", "front": 5.4, "ears": 1.5}
+{"wall": 1794204880.842031, "event": "shake", "axis": "z", "peak": 115}
