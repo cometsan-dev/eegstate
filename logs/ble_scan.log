@@ -1,0 +1,23 @@
+[start 2026-11-09 13:19:37] python\ tools/ble_scan.py\ --seconds\ 15\ --top\ 20
+検出 136 台。★ = Muse らしい機器 (名前に muse / Interaxon のサービス)
+   RSSI  -44  8521C79E-AA41-4F5C-3F07-B19F3EC399AB  (名前なし)                        uuids=180a,50cd  mfr=-
+   RSSI  -46  8AF437EF-A826-5D94-82CA-7CC817E0D81E  (名前なし)                        uuids=-  mfr=[6]
+   RSSI  -47  15907839-5238-EEDD-7BDA-EBB5D99A6CB7  (名前なし)                        uuids=-  mfr=[6]
+   RSSI  -47  8BADAAE5-D9B4-190D-E8F1-2712A83EBB00  (名前なし)                        uuids=-  mfr=[6]
+   RSSI  -48  BCC9CFB9-2FAF-7D39-BC30-1BA77DC9D2BE  (名前なし)                        uuids=180a,50cd  mfr=-
+   RSSI  -50  C74A90E1-2E91-863A-0B1B-164F4CD4CA87  SPACE TRAVEL 2                uuids=-  mfr=[1602]
+   RSSI  -52  4FCF3010-8F64-EB78-82EC-F4E9EF8D39B7  (名前なし)                        uuids=-  mfr=[76]
+   RSSI  -52  B85A14F8-957A-3A80-A4A5-9700B17F4537  (名前なし)                        uuids=-  mfr=[6]
+   RSSI  -52  6753755D-72FF-E5EC-26C6-8957F8EDBC4B  (名前なし)                        uuids=-  mfr=[6]
+   RSSI  -53  A94415F7-BF50-CED2-62CC-9C84BDBAA085  (名前なし)                        uuids=-  mfr=-
+   RSSI  -53  695BF3A9-95E9-AB64-4F8B-79A0BE08CAB4  (名前なし)                        uuids=180a,50cd  mfr=-
+   RSSI  -53  04FD3574-0669-23C0-D4B3-E4ECB3F5DAA3  (名前なし)                        uuids=-  mfr=[6]
+   RSSI  -54  329D9B14-B1AE-E9A5-DFCB-B0AA499020C0  (名前なし)                        uuids=-  mfr=[6]
+   RSSI  -54  5083028D-C7A6-0C04-F825-1AFED3A0B2EB  (名前なし)                        uuids=-  mfr=[76]
+   RSSI  -54  86A3964E-907A-D305-00CD-F3A6DC38B507  (名前なし)                        uuids=-  mfr=[76]
+   RSSI  -54  7E8B9382-604D-33DE-DF81-BD35C845BF35  (名前なし)                        uuids=-  mfr=-
+   RSSI  -55  14B3D4FA-A608-36DE-8367-0073E998E6AC  (名前なし)                        uuids=180a,50cd  mfr=-
+   RSSI  -55  A5EDB675-9FA5-4037-A115-EAB825DB2ABD  (名前なし)                        uuids=-  mfr=[76]
+   RSSI  -56  0EC7AE4C-4480-55EE-0E26-1E07E4310471  (名前なし)                        uuids=-  mfr=[76]
+   RSSI  -56  58D56354-583F-6A5D-887E-BFB88644BAB8  (名前なし)                        uuids=-  mfr=[76]
+Muse らしい機器はありません。

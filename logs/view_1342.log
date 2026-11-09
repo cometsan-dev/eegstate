@@ -1,0 +1,10 @@
+[start 2026-11-09 13:41:58] python\ -m\ eegstate\ view\ --source\ lsl\ --notch\ 50
+LSL ストリームを探しています (最大 15 秒)...
+2026-11-09 13:41:59.043 (   0.001s) [          D15431]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 13:41:59.044 (   0.002s) [          D15431]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+LSL 'Muse' fs=256 labels=['TP9', 'AF7', 'AF8', 'TP10', 'Right AUX'] -> idx=[0, 1, 2, 3]
+qt.qpa.fonts: Populating font family aliases took 65 ms. Replace uses of missing font family "Sans" with one that exists to avoid this cost. 
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/AxisItem.py", line 999, in paint
+    self.picture.play(p)
+KeyboardInterrupt

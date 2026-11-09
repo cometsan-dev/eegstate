@@ -1,0 +1,4 @@
+[start 2026-11-09 13:20:24] python\ tools/ble_scan.py\ --watch\ 180
+見張り開始 (180 秒)。この間に Muse の電源を入れ直してください。
+[ 18.4s] ★ 発見: Muse-D7C4  49692850-C4CC-A077-88B2-A09EE6DA1A6F  RSSI -58
+見張り終了。Muse らしい機器: 1 台。名前が取れた機器: ['105938_83F8', '111810_D48C49C1AEF8', 'BTU13I8P', 'Bose Open Earbuds Ultra', 'Bowie MC1', 'LE-AVIOT TE-D01v', 'LE_WI-C100', 'Muse-D7C4', 'RAY01', 'SPACE TRAVEL 2', 'ST0522', 'TourBox Elite ', 'YUKI', 'cheero TouchBone', 'いんげん']

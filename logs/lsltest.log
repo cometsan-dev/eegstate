@@ -1,0 +1,15 @@
+[start 2026-11-09 12:07:36] python\ -c\ $'
+'import\ pylsl,\ time,\ numpy\ as\ np$'
+'info\ =\ pylsl.StreamInfo\(\'TermTestEEG\',\'EEG\',5,256,\'float32\',\'termtest1\'\)$'
+'ch\ =\ info.desc\(\).append_child\(\'channels\'\)$'
+'for\ l\ in\ \[\'TP9\',\'AF7\',\'AF8\',\'TP10\',\'Right\ AUX\'\]:$'
+'\ \ \ \ ch.append_child\(\'channel\'\).append_child_value\(\'label\',\ l\)$'
+'o\ =\ pylsl.StreamOutlet\(info\)$'
+'t0\ =\ time.time\(\)\;\ n\ =\ 0$'
+'while\ time.time\(\)\ -\ t0\ \<\ 30:$'
+'\ \ \ \ o.push_chunk\(\(np.random.randn\(8,5\)\*20\).tolist\(\)\)\;\ n\ +=\ 8\;\ time.sleep\(8/256\)$'
+'print\(\'pushed\',\ n\)$'
+'
+2026-11-09 12:07:36.346 (   0.082s) [          CD1568]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 12:07:36.346 (   0.083s) [          CD1568]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+pushed 6904

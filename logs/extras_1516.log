@@ -1,0 +1,9 @@
+[start 2026-11-09 15:14:55] python\ tools/extras_view.py\ --log\ logs/guest/extras_20261109_1514.jsonl
+2026-11-09 15:14:56.392 (   0.003s) [          D45C9F]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 15:14:56.393 (   0.004s) [          D45C9F]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+2026-11-09 15:15:28.352 Python[1637:13917343] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/extras_view.py", line 505, in _pump
+    sl.addWidget(self.p_emo)
+
+KeyboardInterrupt

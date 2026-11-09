@@ -1,0 +1,21 @@
+[start 2026-11-09 15:09:30] python\ tools/extras_view.py\ --log\ logs/guest/extras_20261109_1509.jsonl
+2026-11-09 15:09:31.214 (   0.002s) [          D42B28]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 15:09:31.216 (   0.003s) [          D42B28]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+2026-11-09 15:12:35.928 Python[99040:13904680] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/debug.py:119: RuntimeWarning: Ignored exception:
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/extras_view.py", line 674, in <module>
+    win.grab().save(a.snapshot); print("saved", a.snapshot); win.close()
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/extras_view.py", line 670, in main
+    kind, at = part.split("@")
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/widgets/GraphicsView.py", line 138, in paintEvent
+    return super().paintEvent(ev)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/debug.py", line 119, in w
+    printExc('Ignored exception:')
+  --- exception caught here ---
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/debug.py", line 117, in w
+    func(*args, **kwds)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 1018, in paint
+    p.drawPath(self.getPath())
+KeyboardInterrupt
+  printExc('Ignored exception:')

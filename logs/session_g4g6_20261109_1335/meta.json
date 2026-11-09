@@ -1,0 +1,24 @@
+{
+ "mode": "g4g6",
+ "cmd": [
+  "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/bin/python",
+  "-u",
+  "-m",
+  "eegstate",
+  "monitor",
+  "--source",
+  "lsl",
+  "--notch",
+  "50.0",
+  "--lsl-timeout",
+  "15.0",
+  "--interval",
+  "1",
+  "--duration",
+  "248",
+  "--events-log",
+  "/Users/comet/TechnoLogia/Noha/eegstate_project/logs/events_20261109_1335.jsonl"
+ ],
+ "events": "/Users/comet/TechnoLogia/Noha/eegstate_project/logs/events_20261109_1335.jsonl",
+ "started": "2026-11-09T13:35:25"
+}

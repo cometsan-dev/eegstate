@@ -1,0 +1,567 @@
+monitor 起動: /Users/comet/TechnoLogia/Noha/eegstate_project/.venv/bin/python -u -m eegstate monitor --source lsl --notch 50.0 --lsl-timeout 15.0 --interval 1 --duration 248 --events-log /Users/comet/TechnoLogia/Noha/eegstate_project/logs/events_20261109_1335.jsonl
+2026-11-09 13:35:25.897 (   0.001s) [          D11938]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 13:35:26.901 (   1.005s) [          D11938]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+LSL 'Muse' fs=256 labels=['TP9', 'AF7', 'AF8', 'TP10', 'Right AUX'] -> idx=[0, 1, 2, 3]
+時刻     状態            候補        目  噛  品質[TP9 AF7 AF8 TP10]  集中z  α比z  θz   判定  BL
+    0.0s  NEUTRAL               開   －   [不良 不良 不良 不良]   +nan  +nan  +nan  rules   0%
+    0.1s  EVENT blink
+    0.3s  EVENT blink
+    0.3s  EVENT double_blink
+    0.7s  EVENT blink
+    1.1s  NEUTRAL               開   －   [良  不良 良  良 ]  +0.00 +0.00 +0.00  rules   0%
+    1.4s  EVENT blink
+    1.7s  EVENT blink
+    1.7s  EVENT double_blink
+    2.2s  NEUTRAL               開   －   [良  不良 良  良 ]  +0.00 +0.00 +0.00  rules   1%
+    2.3s  EVENT blink
+    3.1s  NEUTRAL               開   －   [良  可  良  良 ]  -1.17 -0.13 +1.19  rules   3%
+    4.0s  EVENT blink
+    4.2s  NEUTRAL               開   －   [良  可  良  良 ]  -0.90 -0.66 +0.90  rules   8%
+    4.2s  EVENT blink
+    4.2s  EVENT double_blink
+    5.1s  EVENT jaw
+    5.2s  NEUTRAL               開   噛   [不良 不良 不良 不良]  -0.86 -0.84 +0.79  rules   8%
+    5.3s  EVENT blink
+    6.1s  EVENT blink
+    6.3s  NEUTRAL               開   －   [不良 不良 不良 不良]  -0.67 -0.26 +0.65  rules   8%
+    6.8s  EVENT blink
+    7.0s  EVENT jaw
+    7.3s  NEUTRAL               開   －   [不良 不良 不良 不良]  -0.64 +0.19 +0.70  rules  10%
+    7.3s  EVENT blink
+    7.3s  EVENT double_blink
+   0.0s  [cue] intro        最初の30秒は、目を開けて、一点をぼんやり見て、動かないでください
+    8.4s  NEUTRAL               開   －   [良  不良 可  良 ]  -0.70 -0.39 +0.73  rules  12%
+    9.4s  NEUTRAL               開   －   [良  良  良  良 ]  -0.60 +0.07 +0.52  rules  17%
+   10.4s  NEUTRAL               開   －   [良  良  良  良 ]  -0.58 -0.31 +0.55  rules  22%
+   11.4s  NEUTRAL               開   －   [良  良  良  良 ]  -0.53 -0.49 +0.52  rules  27%
+   12.5s  NEUTRAL               開   －   [良  良  良  良 ]  -0.50 -0.10 +0.48  rules  32%
+   13.5s  NEUTRAL               開   －   [良  良  良  良 ]  -0.46 -0.00 +0.44  rules  38%
+   14.6s  NEUTRAL               開   －   [良  良  良  良 ]  -0.40 +0.76 +0.37  rules  42%
+   15.7s  NEUTRAL               開   －   [良  良  良  良 ]  -0.36 +1.18 +0.31  rules  48%
+   16.7s  NEUTRAL               開   －   [良  良  良  良 ]  -0.32 +0.75 +0.28  rules  53%
+   17.8s  NEUTRAL               開   －   [良  良  良  良 ]  -0.26 +0.42 +0.23  rules  58%
+   18.8s  NEUTRAL               開   －   [良  良  良  良 ]  -0.18 +0.19 +0.16  rules  63%
+   19.9s  NEUTRAL               開   －   [良  良  良  良 ]  -0.11 -0.51 +0.10  rules  69%
+   20.9s  NEUTRAL               開   －   [良  良  良  良 ]  -0.05 -0.70 +0.05  rules  74%
+   21.9s  NEUTRAL               開   －   [良  良  良  良 ]  -0.03 -0.30 +0.03  rules  78%
+   23.0s  NEUTRAL               開   －   [良  良  良  良 ]  -0.06 +0.60 +0.06  rules  84%
+   24.0s  NEUTRAL               開   －   [良  良  良  良 ]  -0.12 +2.27 +0.07  rules  89%
+   24.3s  EVENT blink
+   25.1s  NEUTRAL               開   －   [良  良  良  良 ]  -0.17 +0.94 +0.12  rules  92%
+   25.6s  EVENT blink
+   26.1s  NEUTRAL               開   －   [良  可  可  良 ]  -0.22 -0.50 +0.19  rules  96%
+   27.1s  NEUTRAL               開   －   [良  良  良  良 ]  -0.27 -0.88 +0.26  rules 100%
+   28.2s  NEUTRAL               開   －   [良  良  良  良 ]  -0.34 -1.17 +0.37  rules 100%
+   29.2s  NEUTRAL               開   －   [良  良  良  良 ]  -0.38 -0.84 +0.43  rules 100%
+   29.3s  EVENT blink
+   30.0s  EVENT blink
+   30.2s  NEUTRAL               開   －   [良  不良 可  可 ]  -0.49 -0.45 +0.49  rules 100%
+   30.4s  EVENT blink
+   30.4s  EVENT double_blink
+   30.7s  EVENT blink
+   31.1s  EVENT blink
+   31.1s  EVENT double_blink
+   31.3s  NEUTRAL               開   －   [良  可  良  良 ]  -0.49 -0.45 +0.49  rules 100%
+   31.4s  EVENT blink
+   32.2s  NEUTRAL               開   －   [良  不良 可  可 ]  -0.54 +0.20 +0.52  rules 100%
+   31.9s  EVENT blink
+   31.9s  EVENT double_blink
+   32.4s  EVENT blink
+  30.0s  [cue] close1       目を閉じてください
+   33.3s  NEUTRAL               開   －   [良  可  良  良 ]  -0.65 +0.24 +0.58  rules 100%
+   33.8s  EVENT blink
+   34.1s  EVENT blink
+   34.1s  EVENT double_blink
+   34.2s  NEUTRAL               開   －   [不良 不良 不良 不良]  -0.78 -0.25 +0.69  rules 100%
+   34.6s  EVENT blink
+   35.2s  EVENT blink
+   35.2s  EVENT double_blink
+   35.3s  NEUTRAL               開   －   [可  不良 不良 可 ]  -0.82 -0.32 +0.71  rules 100%
+   35.9s  EVENT blink
+   36.4s  NEUTRAL  →RELAX   0%  開   －   [良  可  可  良 ]  -0.86 +0.24 +0.73  rules 100%
+   37.2s  EVENT blink
+   37.4s  NEUTRAL               開   －   [良  可  良  良 ]  -0.90 +0.84 +0.77  rules 100%
+   38.5s  NEUTRAL  →RELAX  14%  開   －   [良  良  良  良 ]  -0.96 +1.44 +0.78  rules 100%
+   39.5s  NEUTRAL  →RELAX  35%  開   －   [良  良  良  良 ]  -1.00 +0.74 +0.81  rules 100%
+  38.0s  [cue] open1        開けてください
+   40.5s  NEUTRAL               開   －   [不良 不良 不良 不良]  -1.00 -0.13 +0.85  rules 100%
+   40.6s  EVENT jaw
+   41.0s  EVENT blink
+   41.6s  NEUTRAL               開   －   [不良 不良 不良 不良]  -0.99 -0.98 +0.88  rules 100%
+   41.9s  EVENT blink
+   42.6s  NEUTRAL  →RELAX   2%  開   －   [良  可  良  良 ]  -1.01 -1.11 +0.94  rules 100%
+   43.6s  NEUTRAL  →RELAX  23%  開   －   [良  良  良  良 ]  -0.97 +0.33 +0.92  rules 100%
+   44.7s  NEUTRAL  →RELAX  43%  開   －   [良  良  良  良 ]  -0.90 -0.57 +0.88  rules 100%
+   45.6s  NEUTRAL  →RELAX  63%  開   －   [良  良  良  良 ]  -0.92 -0.62 +0.93  rules 100%
+   46.7s  NEUTRAL  →RELAX  85%  開   －   [良  良  良  良 ]  -0.85 -0.47 +0.89  rules 100%
+   47.5s  EVENT state:RELAX
+   46.8s  EVENT blink
+   47.7s  EVENT blink
+   47.8s  RELAX                 開   －   [可  不良 良  可 ]  -0.84 -0.01 +0.88  rules 100%
+   48.3s  EVENT blink
+   48.3s  EVENT double_blink
+   48.8s  RELAX                 開   －   [可  不良 可  可 ]  -0.87 +0.05 +0.90  rules 100%
+   48.7s  EVENT blink
+   49.6s  EVENT blink
+   49.9s  RELAX                 開   －   [良  可  良  良 ]  -0.92 +0.04 +0.94  rules 100%
+   50.0s  EVENT blink
+   50.0s  EVENT double_blink
+   50.6s  EVENT blink
+   50.9s  RELAX                 開   －   [良  不良 可  良 ]  -0.93 +0.54 +0.94  rules 100%
+   52.0s  RELAX                 開   －   [良  可  良  良 ]  -1.00 +0.53 +0.97  rules 100%
+   52.0s  EVENT blink
+   52.3s  EVENT blink
+   52.3s  EVENT double_blink
+  50.0s  [cue] close2       目を閉じてください
+   53.1s  RELAX                 開   －   [良  可  良  良 ]  -1.04 +0.25 +1.00  rules 100%
+   54.0s  RELAX                 開   －   [良  可  良  良 ]  -1.21 -0.39 +1.16  rules 100%
+   55.1s  RELAX                 開   －   [良  良  良  良 ]  -1.25 +1.10 +1.19  rules 100%
+   56.1s  RELAX                 開   －   [良  良  良  良 ]  -1.21 +2.07 +1.13  rules 100%
+   57.2s  RELAX                 開   －   [良  良  良  良 ]  -1.09 +1.27 +0.98  rules 100%
+   58.2s  RELAX                 開   －   [良  良  良  良 ]  -1.00 +0.15 +0.91  rules 100%
+   59.3s  RELAX                 開   －   [良  良  良  良 ]  -0.90 +0.11 +0.84  rules 100%
+   60.3s  RELAX                 開   －   [良  可  良  良 ]  -0.79 +0.52 +0.74  rules 100%
+   60.4s  EVENT blink
+  58.0s  [cue] open2        開けてください
+   60.5s  EVENT jaw
+   61.3s  RELAX                 開   －   [不良 不良 不良 不良]  -0.77 -1.36 +0.77  rules 100%
+   61.8s  EVENT blink
+   62.4s  RELAX                 開   －   [良  可  良  良 ]  -0.74 -1.31 +0.78  rules 100%
+   63.5s  RELAX    →NEUTRAL   2% 開   －   [良  良  良  良 ]  -0.69 -0.04 +0.73  rules 100%
+   64.5s  RELAX    →NEUTRAL  24% 開   －   [良  良  良  良 ]  -0.62 +0.47 +0.71  rules 100%
+   65.5s  RELAX    →NEUTRAL  45% 開   －   [良  良  良  良 ]  -0.57 +0.67 +0.67  rules 100%
+   66.6s  RELAX    →NEUTRAL  66% 開   －   [良  良  良  良 ]  -0.50 -0.41 +0.63  rules 100%
+   67.6s  RELAX    →NEUTRAL  85% 開   －   [良  良  良  良 ]  -0.39 +0.32 +0.53  rules 100%
+   68.4s  EVENT state:NEUTRAL
+   68.7s  NEUTRAL               開   －   [可  良  良  可 ]  -0.49 -0.10 +0.61  rules 100%
+   69.7s  NEUTRAL               開   －   [良  良  良  良 ]  -0.61 -0.50 +0.73  rules 100%
+   70.7s  NEUTRAL               開   －   [良  良  良  良 ]  -0.50 +0.71 +0.62  rules 100%
+   71.1s  EVENT blink
+   71.7s  NEUTRAL               開   －   [良  可  良  良 ]  -0.46 +1.09 +0.55  rules 100%
+  70.0s  [cue] close3       目を閉じてください
+   72.6s  EVENT blink
+   72.8s  NEUTRAL               開   －   [良  良  良  良 ]  -0.54 +1.12 +0.57  rules 100%
+   73.1s  EVENT blink
+   73.1s  EVENT double_blink
+   73.5s  EVENT blink
+   73.8s  NEUTRAL               開   －   [可  可  可  可 ]  -0.57 +0.80 +0.59  rules 100%
+   74.3s  EVENT blink
+   74.9s  NEUTRAL               開   －   [不良 不良 不良 不良]  -0.65 -0.57 +0.67  rules 100%
+   75.1s  EVENT blink
+   75.5s  EVENT blink
+   75.5s  EVENT double_blink
+   75.9s  NEUTRAL               開   －   [良  不良 良  良 ]  -0.74 -0.71 +0.74  rules 100%
+   76.1s  EVENT blink
+   77.0s  NEUTRAL  →RELAX   7%  開   －   [良  可  良  良 ]  -0.83 +0.57 +0.78  rules 100%
+   77.9s  NEUTRAL  →RELAX  26%  開   －   [良  良  良  良 ]  -0.84 +0.56 +0.78  rules 100%
+   79.1s  NEUTRAL  →RELAX  49%  開   －   [良  良  良  良 ]  -0.78 +1.19 +0.70  rules 100%
+   80.1s  NEUTRAL  →RELAX  69%  開   －   [良  良  良  良 ]  -0.71 +0.42 +0.63  rules 100%
+   80.6s  EVENT jaw
+  78.0s  [cue] open3        開けてください
+   80.9s  EVENT blink
+   81.1s  NEUTRAL               開   －   [不良 不良 不良 不良]  -0.66 +0.10 +0.60  rules 100%
+   81.2s  EVENT blink
+   81.2s  EVENT double_blink
+   82.1s  NEUTRAL               開   －   [良  不良 良  良 ]  -0.64 -0.03 +0.60  rules 100%
+   83.2s  NEUTRAL               開   －   [良  良  良  良 ]  -0.58 +0.24 +0.55  rules 100%
+   84.0s  EVENT blink
+   84.2s  NEUTRAL               開   －   [可  可  可  可 ]  -0.50 -0.26 +0.51  rules 100%
+   84.5s  EVENT blink
+   84.5s  EVENT double_blink
+   85.1s  EVENT jaw
+   85.3s  NEUTRAL               開   噛   [不良 不良 不良 不良]  -0.57 -0.31 +0.59  rules 100%
+   85.5s  EVENT blink
+   86.4s  NEUTRAL               開   －   [良  可  良  良 ]  -0.60 +0.94 +0.61  rules 100%
+   86.4s  EVENT blink
+   87.4s  NEUTRAL               開   －   [良  不良 可  良 ]  -0.61 +1.46 +0.61  rules 100%
+   88.4s  NEUTRAL               開   －   [良  良  良  良 ]  -0.68 +1.02 +0.67  rules 100%
+   89.5s  NEUTRAL               開   －   [良  良  良  良 ]  -0.66 +1.21 +0.65  rules 100%
+   90.4s  EVENT blink
+   90.5s  NEUTRAL               開   －   [良  可  可  可 ]  -0.63 +1.20 +0.62  rules 100%
+   91.2s  EVENT jaw
+   91.6s  NEUTRAL               開   噛   [可  不良 可  可 ]  -0.68 +0.75 +0.67  rules 100%
+   92.2s  EVENT blink
+   92.6s  NEUTRAL               開   －   [可  不良 可  可 ]  -0.64 -0.59 +0.65  rules 100%
+   93.6s  NEUTRAL  →RELAX  10%  開   －   [良  良  良  良 ]  -0.84 -0.62 +0.82  rules 100%
+  88.0s  [cue] jaw_intro    次は噛みしめです。合図で1秒、ぐっと噛みしめてください
+   94.7s  NEUTRAL  →RELAX  31%  開   －   [良  良  良  良 ]  -0.94 -0.56 +0.85  rules 100%
+   95.8s  NEUTRAL  →RELAX  51%  開   －   [良  良  良  良 ]  -0.81 +0.27 +0.71  rules 100%
+   96.8s  NEUTRAL               開   －   [良  良  良  良 ]  -0.63 -0.24 +0.57  rules 100%
+  95.0s  [cue] jaw1         噛んで
+   97.6s  EVENT jaw
+   97.8s  NEUTRAL               開   噛   [良  良  良  良 ]  -0.59 +0.82 +0.52  rules 100%
+   98.8s  NEUTRAL               開   噛   [可  良  良  良 ]  -0.59 +0.82 +0.52  rules 100%
+   99.9s  NEUTRAL               開   －   [良  良  良  良 ]  -0.47 +0.90 +0.38  rules 100%
+  100.5s  EVENT blink
+  100.9s  NEUTRAL               開   －   [良  可  良  良 ]  -0.37 +1.07 +0.25  rules 100%
+ 100.0s  [cue] jaw2         噛んで
+  101.9s  NEUTRAL               開   －   [良  良  良  良 ]  -0.35 +0.31 +0.23  rules 100%
+  102.4s  EVENT blink
+  102.7s  EVENT jaw
+  103.0s  NEUTRAL               開   噛   [可  可  良  良 ]  -0.40 +0.01 +0.29  rules 100%
+  104.1s  NEUTRAL               開   噛   [良  可  良  良 ]  -0.40 +0.01 +0.29  rules 100%
+  104.5s  EVENT blink
+  104.8s  EVENT blink
+  104.8s  EVENT double_blink
+  105.1s  NEUTRAL               開   －   [可  不良 可  可 ]  -0.39 +0.11 +0.27  rules 100%
+  105.1s  EVENT blink
+  105.4s  EVENT blink
+  105.4s  EVENT double_blink
+  106.2s  NEUTRAL               開   －   [良  不良 可  良 ]  -0.42 -0.35 +0.32  rules 100%
+  106.7s  EVENT blink
+ 105.0s  [cue] jaw3         噛んで
+  107.2s  NEUTRAL               開   －   [良  可  良  可 ]  -0.53 +0.08 +0.41  rules 100%
+  107.7s  EVENT jaw
+  108.2s  NEUTRAL               開   噛   [可  不良 不良 可 ]  -0.62 -0.24 +0.49  rules 100%
+  109.3s  NEUTRAL               開   噛   [可  不良 可  可 ]  -0.62 -0.24 +0.49  rules 100%
+  110.4s  NEUTRAL               開   噛   [可  不良 可  可 ]  -0.62 -0.24 +0.49  rules 100%
+  110.4s  EVENT blink
+  110.8s  EVENT jaw
+  111.0s  EVENT blink
+  111.0s  EVENT double_blink
+  111.4s  NEUTRAL               開   －   [可  不良 可  不良]  -0.55 +0.11 +0.43  rules 100%
+  111.6s  EVENT blink
+ 110.0s  [cue] jaw4         噛んで
+  111.9s  EVENT blink
+  111.9s  EVENT double_blink
+  112.2s  EVENT blink
+  112.3s  EVENT jaw
+  112.4s  NEUTRAL               開   噛   [不良 不良 不良 不良]  -0.56 +0.11 +0.43  rules 100%
+  113.5s  NEUTRAL               開   噛   [不良 不良 不良 不良]  -0.56 +0.11 +0.43  rules 100%
+  114.5s  NEUTRAL               開   －   [良  可  可  良 ]  -0.55 -0.53 +0.43  rules 100%
+  114.8s  EVENT jaw
+  114.9s  EVENT blink
+  115.6s  NEUTRAL               開   －   [良  不良 良  良 ]  -0.51 -1.01 +0.41  rules 100%
+  115.6s  EVENT blink
+  115.6s  EVENT double_blink
+  116.3s  EVENT blink
+  116.5s  EVENT jaw
+  116.7s  NEUTRAL               開   －   [不良 不良 不良 可 ]  -0.48 -0.71 +0.38  rules 100%
+ 115.0s  [cue] jaw5         噛んで
+  116.6s  EVENT blink
+  116.6s  EVENT double_blink
+  117.0s  EVENT blink
+  117.4s  EVENT blink
+  117.4s  EVENT double_blink
+  117.7s  NEUTRAL               開   －   [可  不良 可  可 ]  -0.48 -0.76 +0.39  rules 100%
+  118.1s  EVENT blink
+  118.7s  NEUTRAL               開   －   [可  不良 可  可 ]  -0.57 -0.60 +0.49  rules 100%
+  118.9s  EVENT jaw
+  119.1s  EVENT blink
+  119.8s  NEUTRAL               開   －   [可  不良 良  可 ]  -0.60 -0.53 +0.54  rules 100%
+  119.8s  EVENT blink
+  119.8s  EVENT double_blink
+  119.9s  EVENT jaw
+  119.9s  EVENT double_jaw
+  120.9s  NEUTRAL               開   噛   [可  可  良  可 ]  -0.60 -0.53 +0.54  rules 100%
+  121.2s  EVENT jaw
+  121.6s  EVENT blink
+  122.0s  NEUTRAL               開   －   [良  可  良  良 ]  -0.58 +0.23 +0.52  rules 100%
+  122.4s  EVENT blink
+  122.8s  EVENT blink
+  122.8s  EVENT double_blink
+  123.0s  NEUTRAL               開   －   [良  不良 良  可 ]  -0.56 -0.37 +0.52  rules 100%
+  123.4s  EVENT blink
+  124.0s  NEUTRAL               開   －   [可  不良 可  可 ]  -0.58 -0.40 +0.54  rules 100%
+  124.0s  EVENT blink
+  124.0s  EVENT double_blink
+  124.6s  EVENT blink
+  124.9s  EVENT blink
+  124.9s  EVENT double_blink
+  125.0s  NEUTRAL               開   －   [良  不良 可  可 ]  -0.65 +0.24 +0.59  rules 100%
+  125.8s  EVENT blink
+  125.9s  EVENT jaw
+  126.1s  NEUTRAL               開   噛   [可  不良 可  可 ]  -0.68 +0.10 +0.63  rules 100%
+  126.4s  EVENT blink
+  126.4s  EVENT double_blink
+  126.9s  EVENT blink
+  127.1s  NEUTRAL               開   －   [良  不良 良  可 ]  -0.73 +0.18 +0.66  rules 100%
+ 122.0s  [cue] blink_intro  次はまばたきです。合図で1回、意識してまばたき
+  128.1s  EVENT blink
+  128.1s  NEUTRAL  →RELAX  12%  開   －   [良  可  良  良 ]  -0.81 +0.05 +0.74  rules 100%
+  129.2s  NEUTRAL  →RELAX   9%  開   －   [良  良  良  良 ]  -0.82 +0.42 +0.75  rules 100%
+  130.2s  NEUTRAL  →RELAX  30%  開   －   [良  良  良  良 ]  -0.84 +0.46 +0.76  rules 100%
+  130.4s  EVENT blink
+ 129.0s  [cue] blink1       まばたき
+  131.2s  EVENT blink
+  131.2s  NEUTRAL               開   －   [良  可  良  可 ]  -0.88 +0.70 +0.80  rules 100%
+  131.7s  EVENT blink
+  131.7s  EVENT double_blink
+  132.3s  NEUTRAL               開   －   [可  可  可  可 ]  -0.90 +0.70 +0.81  rules 100%
+  133.3s  NEUTRAL  →RELAX  18%  開   －   [良  良  良  良 ]  -1.05 +0.41 +0.95  rules 100%
+  133.8s  EVENT blink
+  134.2s  EVENT blink
+  134.2s  EVENT double_blink
+  134.3s  NEUTRAL               開   －   [良  不良 良  良 ]  -1.07 +0.27 +0.97  rules 100%
+ 133.0s  [cue] blink2       まばたき
+  134.8s  EVENT blink
+  135.1s  EVENT blink
+  135.1s  EVENT double_blink
+  135.4s  EVENT jaw
+  135.4s  NEUTRAL               開   噛   [不良 不良 不良 不良]  -1.07 +0.42 +0.97  rules 100%
+  135.7s  EVENT blink
+  136.4s  NEUTRAL               開   噛   [不良 不良 不良 不良]  -1.07 +0.33 +0.97  rules 100%
+  136.9s  EVENT blink
+  137.2s  EVENT blink
+  137.2s  EVENT double_blink
+  137.3s  EVENT jaw
+  137.4s  NEUTRAL               開   噛   [不良 不良 不良 不良]  -1.07 +0.13 +0.97  rules 100%
+  137.6s  EVENT blink
+  138.5s  NEUTRAL  →RELAX   4%  開   －   [可  可  不良 可 ]  -1.07 +1.16 +0.96  rules 100%
+ 137.0s  [cue] blink3       まばたき
+  139.0s  EVENT blink
+  139.5s  NEUTRAL  →RELAX   0%  開   －   [可  不良 可  可 ]  -1.06 +1.13 +0.96  rules 100%
+  139.6s  EVENT blink
+  139.6s  EVENT double_blink
+  139.8s  EVENT jaw
+  140.5s  NEUTRAL  →RELAX   7%  開   －   [可  不良 可  良 ]  -1.12 +1.22 +0.99  rules 100%
+  140.8s  EVENT blink
+  141.4s  EVENT blink
+  141.4s  EVENT double_blink
+  141.6s  NEUTRAL               開   －   [良  可  良  良 ]  -1.15 +1.26 +1.00  rules 100%
+  142.6s  NEUTRAL  →RELAX  12%  開   －   [良  可  良  良 ]  -1.17 -0.71 +1.03  rules 100%
+ 141.0s  [cue] blink4       まばたき
+  142.5s  EVENT blink
+  143.4s  EVENT blink
+  143.7s  NEUTRAL               開   －   [可  可  可  可 ]  -1.14 -0.42 +1.01  rules 100%
+  143.8s  EVENT blink
+  143.8s  EVENT double_blink
+  144.7s  NEUTRAL  →RELAX   5%  開   －   [良  良  良  良 ]  -1.18 -0.55 +1.06  rules 100%
+  144.7s  EVENT blink
+  145.7s  NEUTRAL  →RELAX   7%  開   －   [良  良  良  良 ]  -1.14 -0.08 +1.04  rules 100%
+  146.7s  NEUTRAL  →RELAX  28%  開   －   [良  良  良  良 ]  -1.05 +0.47 +0.97  rules 100%
+ 145.0s  [cue] blink5       まばたき
+  147.1s  EVENT blink
+  147.8s  NEUTRAL  →RELAX   3%  開   －   [可  不良 良  可 ]  -1.04 +1.23 +0.95  rules 100%
+  147.8s  EVENT blink
+  148.8s  NEUTRAL  →RELAX   9%  開   －   [良  不良 良  良 ]  -1.13 +0.91 +1.03  rules 100%
+  149.8s  NEUTRAL  →RELAX  29%  開   －   [良  良  良  良 ]  -1.18 +0.27 +1.11  rules 100%
+  150.9s  NEUTRAL  →RELAX  52%  開   －   [良  良  良  良 ]  -0.89 +0.07 +0.83  rules 100%
+  151.6s  EVENT blink
+  152.0s  NEUTRAL               開   －   [良  可  良  良 ]  -0.76 +1.12 +0.66  rules 100%
+  152.3s  EVENT blink
+  152.3s  EVENT double_blink
+  153.0s  NEUTRAL  →RELAX   2%  開   －   [可  良  良  可 ]  -0.78 +0.77 +0.68  rules 100%
+ 150.0s  [cue] dbl_intro    次は、素早く2回まばたき
+  154.1s  NEUTRAL  →RELAX  25%  開   －   [良  良  良  良 ]  -1.01 -0.10 +0.87  rules 100%
+  155.1s  NEUTRAL  →RELAX  45%  開   －   [良  良  良  良 ]  -0.97 +0.87 +0.84  rules 100%
+  156.2s  NEUTRAL  →RELAX  66%  開   －   [良  良  良  良 ]  -0.83 +0.33 +0.73  rules 100%
+  157.2s  NEUTRAL  →RELAX  85%  開   －   [良  良  良  良 ]  -0.72 +0.98 +0.63  rules 100%
+ 156.0s  [cue] dbl1         2回
+  158.2s  NEUTRAL               開   －   [可  良  良  可 ]  -0.68 +0.70 +0.59  rules 100%
+  159.3s  NEUTRAL  →RELAX  17%  開   －   [可  良  良  良 ]  -0.99 -0.38 +0.84  rules 100%
+  160.3s  NEUTRAL  →RELAX  37%  開   －   [良  良  良  良 ]  -1.21 -0.65 +1.02  rules 100%
+  161.4s  NEUTRAL  →RELAX  59%  開   －   [良  良  良  良 ]  -1.01 +1.43 +0.74  rules 100%
+  162.4s  NEUTRAL  →RELAX  80%  開   －   [良  良  良  良 ]  -0.84 +0.87 +0.61  rules 100%
+ 161.0s  [cue] dbl2         2回
+  163.4s  EVENT state:RELAX
+  163.4s  RELAX                 開   －   [可  良  良  可 ]  -0.78 +0.40 +0.57  rules 100%
+  164.5s  RELAX                 開   －   [良  良  良  良 ]  -1.13 -1.69 +0.89  rules 100%
+  165.5s  RELAX                 開   －   [良  良  良  良 ]  -1.24 -0.39 +1.01  rules 100%
+  166.6s  RELAX                 開   －   [良  良  良  良 ]  -1.15 +0.78 +0.94  rules 100%
+  167.6s  RELAX                 開   －   [良  良  良  良 ]  -1.06 +0.56 +0.90  rules 100%
+ 166.0s  [cue] dbl3         2回
+  168.7s  RELAX                 開   －   [可  良  良  可 ]  -1.12 +0.22 +0.97  rules 100%
+  169.8s  RELAX                 開   －   [良  良  良  良 ]  -1.33 -1.75 +1.15  rules 100%
+  170.8s  RELAX                 開   －   [良  良  良  良 ]  -1.28 -0.39 +1.15  rules 100%
+  171.8s  RELAX                 開   －   [良  良  良  良 ]  -1.28 +0.35 +1.14  rules 100%
+  172.8s  RELAX                 開   －   [良  良  良  良 ]  -1.39 +0.15 +1.19  rules 100%
+  173.8s  RELAX                 開   －   [良  良  良  良 ]  -1.36 +0.86 +1.17  rules 100%
+  174.8s  RELAX                 開   －   [良  良  良  良 ]  -1.35 +0.64 +1.13  rules 100%
+  175.9s  RELAX                 開   －   [良  良  良  可 ]  -1.47 -0.04 +1.19  rules 100%
+  176.9s  RELAX                 開   －   [良  良  良  良 ]  -1.57 +0.39 +1.26  rules 100%
+  178.0s  RELAX                 開   －   [良  良  良  良 ]  -1.72 +0.01 +1.37  rules 100%
+  178.4s  EVENT blink
+  178.7s  EVENT blink
+  178.7s  EVENT double_blink
+  179.0s  RELAX                 開   －   [良  不良 良  良 ]  -1.75 -0.20 +1.41  rules 100%
+ 172.0s  [cue] quiet_start  最後に60秒、普通に座っていてください。スマホを見ていても大丈夫です
+  179.4s  EVENT blink
+  179.8s  EVENT blink
+  179.8s  EVENT double_blink
+  180.0s  RELAX                 開   －   [可  可  良  良 ]  -1.75 -0.85 +1.44  rules 100%
+  180.2s  EVENT blink
+  180.6s  EVENT blink
+  180.6s  EVENT double_blink
+  180.8s  EVENT blink
+  181.1s  RELAX                 開   －   [可  不良 良  良 ]  -1.75 -0.85 +1.44  rules 100%
+  181.6s  EVENT blink
+  182.1s  RELAX                 開   －   [良  不良 良  良 ]  -1.77 -0.19 +1.46  rules 100%
+  182.2s  EVENT blink
+  182.2s  EVENT double_blink
+  182.9s  EVENT blink
+  183.2s  RELAX                 開   －   [良  不良 良  良 ]  -1.71 +0.10 +1.43  rules 100%
+  184.2s  RELAX                 開   －   [良  可  良  良 ]  -1.69 +1.56 +1.37  rules 100%
+  185.3s  RELAX                 開   －   [良  良  良  良 ]  -1.61 +0.94 +1.32  rules 100%
+  186.3s  RELAX                 開   －   [良  良  良  良 ]  -1.57 +1.18 +1.26  rules 100%
+  187.3s  RELAX                 開   －   [良  良  良  良 ]  -1.71 -0.10 +1.39  rules 100%
+  188.3s  RELAX                 開   －   [良  良  良  良 ]  -1.75 +0.85 +1.43  rules 100%
+  189.0s  EVENT blink
+  189.4s  RELAX                 開   －   [良  可  良  良 ]  -1.65 +0.38 +1.36  rules 100%
+  189.5s  EVENT blink
+  189.5s  EVENT double_blink
+  190.4s  RELAX                 開   －   [良  可  良  良 ]  -1.65 +0.87 +1.36  rules 100%
+  191.5s  RELAX                 開   －   [良  良  良  良 ]  -1.63 +0.56 +1.34  rules 100%
+  192.5s  RELAX                 開   －   [良  良  良  良 ]  -1.56 +0.08 +1.29  rules 100%
+  193.6s  RELAX                 開   －   [良  良  良  良 ]  -1.48 +0.86 +1.22  rules 100%
+  194.6s  RELAX                 開   －   [良  良  良  良 ]  -1.50 +0.61 +1.25  rules 100%
+  195.7s  RELAX                 開   －   [良  良  良  良 ]  -1.50 +0.53 +1.27  rules 100%
+  196.7s  RELAX                 開   －   [良  良  良  良 ]  -1.47 +0.43 +1.24  rules 100%
+  197.7s  RELAX                 開   －   [良  良  良  良 ]  -1.49 +1.17 +1.26  rules 100%
+  198.8s  RELAX                 開   －   [良  良  良  良 ]  -1.44 +0.57 +1.22  rules 100%
+  199.6s  EVENT blink
+  199.8s  RELAX                 開   －   [良  可  良  良 ]  -1.40 -0.05 +1.21  rules 100%
+  200.0s  EVENT blink
+  200.0s  EVENT double_blink
+  200.3s  EVENT blink
+  200.8s  RELAX                 開   －   [良  不良 良  良 ]  -1.40 -0.08 +1.22  rules 100%
+  201.5s  EVENT blink
+  201.9s  RELAX                 開   －   [良  可  良  良 ]  -1.38 +0.81 +1.21  rules 100%
+  201.8s  EVENT blink
+  201.8s  EVENT double_blink
+  202.9s  RELAX                 開   －   [良  良  良  良 ]  -1.46 -0.44 +1.30  rules 100%
+  203.9s  RELAX                 開   －   [良  良  良  良 ]  -1.56 -1.23 +1.42  rules 100%
+  204.5s  EVENT blink
+  204.9s  RELAX                 開   －   [良  不良 良  良 ]  -1.61 -1.15 +1.49  rules 100%
+  205.0s  EVENT blink
+  205.0s  EVENT double_blink
+  205.2s  EVENT blink
+  205.6s  EVENT blink
+  205.6s  EVENT double_blink
+  206.0s  RELAX                 開   －   [良  不良 良  良 ]  -1.61 -1.15 +1.49  rules 100%
+  206.3s  EVENT blink
+  206.7s  EVENT blink
+  206.7s  EVENT double_blink
+  207.0s  RELAX                 開   －   [可  不良 良  良 ]  -1.60 -0.64 +1.49  rules 100%
+  207.3s  EVENT blink
+  208.1s  RELAX                 開   －   [良  可  良  良 ]  -1.63 -0.71 +1.51  rules 100%
+  208.1s  EVENT blink
+  208.4s  EVENT blink
+  208.4s  EVENT double_blink
+  208.8s  EVENT blink
+  209.1s  RELAX                 開   －   [良  不良 良  良 ]  -1.63 -0.71 +1.51  rules 100%
+  209.3s  EVENT blink
+  209.3s  EVENT double_blink
+  209.7s  EVENT blink
+  210.2s  RELAX                 開   －   [良  不良 可  可 ]  -1.63 -0.71 +1.51  rules 100%
+  210.6s  EVENT blink
+  211.2s  RELAX                 開   －   [良  可  良  良 ]  -1.63 +0.19 +1.52  rules 100%
+  211.4s  EVENT blink
+  212.1s  RELAX                 開   －   [良  可  良  良 ]  -1.65 -0.01 +1.54  rules 100%
+  213.2s  RELAX                 開   －   [良  良  良  良 ]  -1.80 -1.83 +1.69  rules 100%
+  214.2s  RELAX                 開   －   [可  良  良  可 ]  -1.91 -2.32 +1.79  rules 100%
+  215.3s  RELAX                 開   －   [良  良  良  良 ]  -2.03 -2.31 +1.90  rules 100%
+  216.3s  RELAX                 開   －   [良  良  良  良 ]  -1.92 -0.64 +1.84  rules 100%
+  216.8s  EVENT blink
+  217.4s  RELAX                 開   －   [良  可  良  良 ]  -1.91 -0.59 +1.85  rules 100%
+  218.4s  RELAX                 開   －   [良  良  良  良 ]  -1.90 -0.44 +1.86  rules 100%
+  218.6s  EVENT blink
+  218.9s  EVENT blink
+  218.9s  EVENT double_blink
+  219.5s  RELAX                 開   －   [良  可  良  良 ]  -1.84 -0.01 +1.81  rules 100%
+  219.7s  EVENT blink
+  219.9s  EVENT jaw
+  220.5s  RELAX                 開   －   [不良 不良 不良 不良]  -1.77 +0.07 +1.74  rules 100%
+  220.6s  EVENT blink
+  221.6s  RELAX                 開   －   [良  可  可  良 ]  -1.66 -0.63 +1.64  rules 100%
+  222.4s  EVENT blink
+  222.6s  RELAX                 開   －   [可  不良 可  可 ]  -1.62 -0.85 +1.59  rules 100%
+  223.3s  EVENT blink
+  223.7s  RELAX                 開   －   [良  可  良  良 ]  -1.62 -0.52 +1.57  rules 100%
+  224.6s  EVENT blink
+  224.7s  RELAX                 開   －   [良  可  良  良 ]  -1.60 -0.83 +1.58  rules 100%
+  224.9s  EVENT blink
+  224.9s  EVENT double_blink
+  225.6s  EVENT blink
+  225.8s  RELAX                 開   －   [良  可  良  良 ]  -1.61 -0.83 +1.59  rules 100%
+  226.2s  EVENT blink
+  226.2s  EVENT double_blink
+  226.8s  EVENT blink
+  226.8s  RELAX                 開   －   [良  不良 良  良 ]  -1.58 -0.71 +1.57  rules 100%
+  227.3s  EVENT blink
+  227.3s  EVENT double_blink
+  227.5s  EVENT jaw
+  227.9s  RELAX                 開   －   [不良 不良 不良 可 ]  -1.55 -0.60 +1.55  rules 100%
+  229.0s  RELAX                 開   －   [良  可  可  良 ]  -1.54 -0.69 +1.55  rules 100%
+  229.1s  EVENT jaw
+  230.0s  RELAX                 開   噛   [不良 不良 不良 不良]  -1.55 -0.74 +1.55  rules 100%
+  230.0s  EVENT blink
+  230.7s  EVENT blink
+  231.0s  RELAX                 開   －   [可  不良 不良 可 ]  -1.41 -0.54 +1.45  rules 100%
+  231.0s  EVENT blink
+  231.0s  EVENT double_blink
+  231.4s  EVENT blink
+  232.1s  RELAX                 開   －   [良  可  可  良 ]  -1.43 +0.23 +1.44  rules 100%
+  233.1s  RELAX                 開   －   [良  可  良  良 ]  -1.52 +0.59 +1.49  rules 100%
+  233.3s  EVENT blink
+  234.2s  RELAX                 開   －   [良  可  良  良 ]  -1.54 -0.35 +1.50  rules 100%
+  235.2s  RELAX                 開   －   [良  可  良  良 ]  -1.50 +0.01 +1.45  rules 100%
+  236.2s  RELAX                 開   －   [良  良  良  良 ]  -1.50 +0.59 +1.43  rules 100%
+  237.2s  RELAX                 開   －   [良  良  良  良 ]  -1.58 -0.11 +1.49  rules 100%
+  238.3s  RELAX                 開   －   [良  可  良  良 ]  -1.66 -0.70 +1.59  rules 100%
+  238.5s  EVENT blink
+  238.9s  EVENT blink
+  238.9s  EVENT double_blink
+  239.3s  RELAX                 開   －   [良  不良 良  良 ]  -1.72 -1.41 +1.66  rules 100%
+  239.9s  EVENT blink
+  240.3s  RELAX                 開   －   [良  不良 良  良 ]  -1.72 -1.28 +1.67  rules 100%
+  240.3s  EVENT blink
+  240.3s  EVENT double_blink
+  241.4s  RELAX                 開   －   [良  不良 良  良 ]  -1.60 -0.02 +1.54  rules 100%
+  242.0s  EVENT blink
+  242.2s  EVENT jaw
+  242.4s  RELAX                 開   －   [不良 可  良  可 ]  -1.53 +0.36 +1.46  rules 100%
+  242.5s  EVENT blink
+  242.5s  EVENT double_blink
+  243.0s  EVENT blink
+  243.3s  RELAX                 開   －   [可  不良 良  可 ]  -1.55 -0.40 +1.48  rules 100%
+  243.4s  EVENT blink
+  243.4s  EVENT double_blink
+ 240.0s  [cue] quiet_end    終わりです。お疲れさまでした
+  244.0s  EVENT blink
+  244.4s  RELAX                 開   －   [可  不良 可  可 ]  -1.56 -0.62 +1.49  rules 100%
+  244.3s  EVENT blink
+  244.3s  EVENT double_blink
+  244.6s  EVENT blink
+  244.9s  EVENT blink
+  244.9s  EVENT double_blink
+  245.2s  EVENT blink
+  245.5s  RELAX                 開   －   [可  不良 可  可 ]  -1.56 -0.62 +1.49  rules 100%
+  246.5s  RELAX                 開   －   [良  可  良  良 ]  -1.59 +0.89 +1.47  rules 100%
+  246.9s  EVENT blink
+  247.5s  RELAX                 開   －   [良  不良 良  良 ]  -1.59 +0.96 +1.44  rules 100%
+  247.5s  EVENT blink
+  247.5s  EVENT double_blink
+  247.8s  EVENT blink
+--- まとめ ---
+経過 248 s, 品質 ['良', '不良', '良', '良']
+イベント数: {'blink': 177, 'double_blink': 60, 'jaw': 25, 'double_jaw': 1, 'eyes_closed': 0}
+状態遷移: []
+
+ベースライン完了: キュー開始から 27.1 s (最初の目閉じ指示は 30 s)
+
+[G4 目閉じ] 合格: 閉→3 s 以内, 開→2 s 以内, 3/3
+  判定値 = 読み上げ終了からの秒 − 反応時間 0.5 s。[ ] は動いた瞬間の眼電 (blink イベント) からの秒 (参考)
+  1回目: 閉 未検出 × / 開 未検出 ×
+         α比z 閉眼中 +0.25, 開眼後 -0.29
+  2回目: 閉 未検出 × / 開 未検出 ×
+         α比z 閉眼中 +1.48, 開眼後 +0.06
+  3回目: 閉 未検出 × / 開 未検出 ×
+         α比z 閉眼中 -0.04, 開眼後 +0.41
+  指示前の開眼安静 α比z 平均 -0.96
+  → G4 0/3 ×  (閉 0/3, 開 0/3)
+
+[G5 噛みしめ] 合格: 5 回中 4 回以上, 静止 60 s の誤検出 0
+  検出 5/5, 静止 60 s の誤検出 3 {'jaw': 3}
+  → G5 ×
+
+[G6 まばたき] 合格: 5 回中 4 回以上 + double_blink
+  1 回まばたき 5/5, 2 回まばたき → double_blink 0/3
+  → G6 ×
+  (参考) 静止 60 s 中の自然なまばたき検出 47 回
+
+指示の窓の外で出たイベント (まばたき・状態遷移を除く): {'double_blink': 44, 'jaw': 17, 'double_jaw': 1}
+
+電極品質 (セッション中の割合): TP9 良74% 可17% 不良8% / AF7 良45% 可24% 不良30% / AF8 良75% 可14% 不良9% / TP10 良72% 可19% 不良7%
+状態遷移: ['state:RELAX', 'state:NEUTRAL', 'state:RELAX']
+保存先: /Users/comet/TechnoLogia/Noha/eegstate_project/logs/session_g4g6_20261109_1335

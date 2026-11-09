@@ -1,0 +1,5 @@
+[start 2026-11-09 14:45:47] python\ tools/spectrum_view.py\ --source\ lsl\ --notch\ 50
+2026-11-09 14:45:48.938 (   0.003s) [          D347E1]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 14:45:48.939 (   0.005s) [          D347E1]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+2026-11-09 14:51:34.772 Python[89357:13846497] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+2026-11-09 14:56:00.137 ( 611.198s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...

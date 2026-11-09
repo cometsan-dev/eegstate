@@ -1,0 +1,3 @@
+[start 2026-11-09 15:17:20] python\ tools/extras_view.py\ --log\ logs/guest/extras_20261109_1517.jsonl
+2026-11-09 15:17:21.420 (   0.002s) [          D47664]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 15:17:21.422 (   0.003s) [          D47664]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED

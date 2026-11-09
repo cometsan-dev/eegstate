@@ -1,0 +1,8 @@
+[start 2026-11-09 14:10:41] python\ -m\ eegstate\ view\ --source\ lsl\ --notch\ 50
+LSL ストリームを探しています (最大 15 秒)...
+2026-11-09 14:10:42.502 (   0.002s) [          D22929]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 14:10:42.503 (   0.003s) [          D22929]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+LSL 'Muse' fs=256 labels=['TP9', 'AF7', 'AF8', 'TP10', 'Right AUX'] -> idx=[0, 1, 2, 3]
+qt.qpa.fonts: Populating font family aliases took 69 ms. Replace uses of missing font family "Sans" with one that exists to avoid this cost. 
+2026-11-09 14:17:37.172 Python[77437:13773097] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+2026-11-09 14:56:00.137 (2717.619s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...

@@ -1,0 +1,8 @@
+[start 2026-11-09 15:12:39] python\ tools/extras_view.py\ --log\ logs/guest/extras_20261109_1512.jsonl
+2026-11-09 15:12:40.344 (   0.002s) [          D446C9]         api_config.cpp:126   INFO| Loaded default config
+2026-11-09 15:12:40.345 (   0.004s) [          D446C9]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/extras_view.py", line 505, in _pump
+    def _pump(self) -> None:
+
+KeyboardInterrupt
