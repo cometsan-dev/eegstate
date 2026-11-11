@@ -21,7 +21,8 @@ eegstate/
   cli.py          view / monitor / check / record / calibrate
 tests/            シミュレータでの自動テスト
 HANDOFF.md        Claude Code に実機検証を任せるときの作業指示書
-IDEAS.md          発見と操作のアイデアのメモ (未実装)
+IDEAS.md          発見と操作のアイデアのメモ
+AGENTS.md         このリポジトリで作業する AI エージェントへの決まり (名前タグ・データの扱い・Muse の繋ぎ方)
 ```
 
 ## セットアップ (Windows 想定)
