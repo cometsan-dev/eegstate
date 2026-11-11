@@ -1,0 +1,11 @@
+{
+ "lo": 20.0,
+ "hi": 200.0,
+ "gain": 4.0,
+ "flip_yaw": true,
+ "flip_pitch": true,
+ "use_pitch": true,
+ "yaw_axis": 2,
+ "pitch_axis": 1,
+ "counts_per_deg": 6.666666666666667
+}

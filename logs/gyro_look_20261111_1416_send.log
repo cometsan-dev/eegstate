@@ -1,0 +1,12 @@
+2026-11-11 14:17:00.897 (   0.004s) [         1722CD5]         api_config.cpp:126   INFO| Loaded default config
+脳波の電極なしで起動 (噛みしめ・まばたきは使えない): LSL の EEG ストリーム (name=Muse) が見つかりません
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/gyro_look.py", line 568, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/gyro_look.py", line 549, in main
+    win = GyroLook(GyroInlet(a.lsl_name, a.timeout), a.send, a.app, a.tap, a.game_dir, eeg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/gyro_look.py", line 96, in __init__
+    raise RuntimeError("LSL の GYRO ストリーム (name=%s) が見つかりません。muselsl stream に --gyro を付けて起動" % name)
+RuntimeError: LSL の GYRO ストリーム (name=Muse) が見つかりません。muselsl stream に --gyro を付けて起動

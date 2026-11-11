@@ -3,3 +3,75 @@
 2026-11-09 14:45:48.939 (   0.005s) [          D347E1]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
 2026-11-09 14:51:34.772 Python[89357:13846497] error messaging the mach port for IMKCFRunLoopWakeUpReliable
 2026-11-09 14:56:00.137 ( 611.198s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotItem/PlotItem.py", line 1094, in updateSpectrumMode
+    c.setFftMode(b)
+    ^^^^^^^^^^^^
+AttributeError: 'ScatterPlotItem' object has no attribute 'setFftMode'. Did you mean: 'setPxMode'?
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotItem/PlotItem.py", line 1126, in updateDerivativeMode
+    i.setDerivativeMode(d)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 807, in setDerivativeMode
+    self.updateItems(styleUpdate=False)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1412, in updateItems
+    self.curve.setData(x=x, y=y, **curveArgs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 598, in setData
+    self.updateData(*args, **kargs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 654, in updateData
+    raise Exception("X and Y arrays must be the same shape--got %s and %s." % (self.xData.shape, self.yData.shape))
+Exception: X and Y arrays must be the same shape--got (127,) and (255,).
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1827, in viewRangeChanged
+    self.updateItems(styleUpdate=False)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1412, in updateItems
+    self.curve.setData(x=x, y=y, **curveArgs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 598, in setData
+    self.updateData(*args, **kargs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 654, in updateData
+    raise Exception("X and Y arrays must be the same shape--got %s and %s." % (self.xData.shape, self.yData.shape))
+Exception: X and Y arrays must be the same shape--got (127,) and (255,).
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/spectrum_view.py", line 148, in _update
+    c.setData(self.f[sel], y)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1315, in setData
+    self.updateItems( styleUpdate=self.property('styleWasChanged') )
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1412, in updateItems
+    self.curve.setData(x=x, y=y, **curveArgs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 598, in setData
+    self.updateData(*args, **kargs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 654, in updateData
+    raise Exception("X and Y arrays must be the same shape--got %s and %s." % (self.xData.shape, self.yData.shape))
+Exception: X and Y arrays must be the same shape--got (127,) and (255,).
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1827, in viewRangeChanged
+    self.updateItems(styleUpdate=False)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1412, in updateItems
+    self.curve.setData(x=x, y=y, **curveArgs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 598, in setData
+    self.updateData(*args, **kargs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 654, in updateData
+    raise Exception("X and Y arrays must be the same shape--got %s and %s." % (self.xData.shape, self.yData.shape))
+Exception: X and Y arrays must be the same shape--got (127,) and (255,).
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/spectrum_view.py", line 148, in _update
+    c.setData(self.f[sel], y)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1315, in setData
+    self.updateItems( styleUpdate=self.property('styleWasChanged') )
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotDataItem.py", line 1412, in updateItems
+    self.curve.setData(x=x, y=y, **curveArgs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 598, in setData
+    self.updateData(*args, **kargs)
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotCurveItem.py", line 654, in updateData
+    raise Exception("X and Y arrays must be the same shape--got %s and %s." % (self.xData.shape, self.yData.shape))
+Exception: X and Y arrays must be the same shape--got (127,) and (255,).
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/.venv/lib/python3.12/site-packages/pyqtgraph/graphicsItems/PlotItem/PlotItem.py", line 1094, in updateSpectrumMode
+    c.setFftMode(b)
+    ^^^^^^^^^^^^
+AttributeError: 'ScatterPlotItem' object has no attribute 'setFftMode'. Did you mean: 'setPxMode'?
+2026-11-09 16:15:11.469 (5362.496s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/spectrum_view.py", line 124, in _pump
+    def _pump(self) -> None:
+
+KeyboardInterrupt

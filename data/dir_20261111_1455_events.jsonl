@@ -1,0 +1,374 @@
+{"n_trials": 100, "blocks": 4, "eeg_n": 0, "type": "session_start", "wall": 1794376526.982325}
+{"trial": 0, "type": "start", "wall": 1794376530.2528691}
+{"trial": 0, "block": 0, "cls": "休み", "key": "", "type": "cue", "wall": 1794376530.779007}
+{"trial": 0, "type": "stop", "wall": 1794376533.797301}
+{"trial": 1, "block": 0, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794376535.616981}
+{"key": "S", "trial": 1, "phase": "task", "type": "key_down", "wall": 1794376536.981397}
+{"trial": 1, "type": "stop", "wall": 1794376538.635353}
+{"key": "S", "trial": 1, "phase": "rest", "type": "key_up", "wall": 1794376539.001725}
+{"trial": 2, "block": 0, "cls": "前", "key": "W", "type": "cue", "wall": 1794376540.5556412}
+{"key": "W", "trial": 2, "phase": "task", "type": "key_down", "wall": 1794376541.790478}
+{"trial": 2, "type": "stop", "wall": 1794376543.556223}
+{"key": "W", "trial": 2, "phase": "rest", "type": "key_up", "wall": 1794376543.902068}
+{"trial": 3, "block": 0, "cls": "休み", "key": "", "type": "cue", "wall": 1794376545.335314}
+{"trial": 3, "type": "stop", "wall": 1794376548.3363252}
+{"trial": 4, "block": 0, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794376549.9373188}
+{"key": "S", "trial": 4, "phase": "task", "type": "key_down", "wall": 1794376550.901501}
+{"trial": 4, "type": "stop", "wall": 1794376552.955735}
+{"key": "S", "trial": 4, "phase": "rest", "type": "key_up", "wall": 1794376553.4180071}
+{"trial": 5, "block": 0, "cls": "前", "key": "W", "type": "cue", "wall": 1794376554.5949519}
+{"key": "W", "trial": 5, "phase": "task", "type": "key_down", "wall": 1794376556.118111}
+{"trial": 5, "type": "stop", "wall": 1794376557.5960698}
+{"key": "W", "trial": 5, "phase": "rest", "type": "key_up", "wall": 1794376558.1651142}
+{"trial": 6, "block": 0, "cls": "左", "key": "A", "type": "cue", "wall": 1794376559.575326}
+{"key": "A", "trial": 6, "phase": "task", "type": "key_down", "wall": 1794376560.774115}
+{"trial": 6, "type": "stop", "wall": 1794376562.595833}
+{"key": "A", "trial": 6, "phase": "rest", "type": "key_up", "wall": 1794376563.259704}
+{"trial": 7, "block": 0, "cls": "休み", "key": "", "type": "cue", "wall": 1794376564.5350919}
+{"trial": 7, "type": "stop", "wall": 1794376567.555876}
+{"trial": 8, "block": 0, "cls": "左", "key": "A", "type": "cue", "wall": 1794376569.1359308}
+{"key": "A", "trial": 8, "phase": "task", "type": "key_down", "wall": 1794376570.10538}
+{"trial": 8, "type": "stop", "wall": 1794376572.1554701}
+{"key": "A", "trial": 8, "phase": "rest", "type": "key_up", "wall": 1794376572.5012538}
+{"trial": 9, "block": 0, "cls": "左", "key": "A", "type": "cue", "wall": 1794376573.75527}
+{"key": "A", "trial": 9, "phase": "task", "type": "key_down", "wall": 1794376574.531839}
+{"trial": 9, "type": "stop", "wall": 1794376576.755702}
+{"key": "A", "trial": 9, "phase": "rest", "type": "key_up", "wall": 1794376577.0846012}
+{"trial": 10, "block": 0, "cls": "休み", "key": "", "type": "cue", "wall": 1794376578.436316}
+{"trial": 10, "type": "stop", "wall": 1794376581.436884}
+{"trial": 11, "block": 0, "cls": "左", "key": "A", "type": "cue", "wall": 1794376583.2955468}
+{"key": "A", "trial": 11, "phase": "task", "type": "key_down", "wall": 1794376584.064681}
+{"trial": 11, "type": "stop", "wall": 1794376586.295996}
+{"key": "A", "trial": 11, "phase": "rest", "type": "key_up", "wall": 1794376586.60121}
+{"trial": 12, "block": 0, "cls": "右", "key": "D", "type": "cue", "wall": 1794376588.256842}
+{"key": "D", "trial": 12, "phase": "task", "type": "key_down", "wall": 1794376589.1317801}
+{"trial": 12, "type": "stop", "wall": 1794376591.2751172}
+{"key": "D", "trial": 12, "phase": "rest", "type": "key_up", "wall": 1794376591.917907}
+{"trial": 13, "block": 0, "cls": "右", "key": "D", "type": "cue", "wall": 1794376593.17564}
+{"key": "D", "trial": 13, "phase": "task", "type": "key_down", "wall": 1794376593.884725}
+{"trial": 13, "type": "stop", "wall": 1794376596.196488}
+{"key": "D", "trial": 13, "phase": "rest", "type": "key_up", "wall": 1794376596.8428218}
+{"trial": 14, "block": 0, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794376597.796119}
+{"key": "S", "trial": 14, "phase": "task", "type": "key_down", "wall": 1794376598.609577}
+{"trial": 14, "type": "stop", "wall": 1794376600.8167958}
+{"key": "S", "trial": 14, "phase": "rest", "type": "key_up", "wall": 1794376601.70116}
+{"trial": 15, "block": 0, "cls": "前", "key": "W", "type": "cue", "wall": 1794376602.4774342}
+{"key": "W", "trial": 15, "phase": "task", "type": "key_down", "wall": 1794376603.301285}
+{"trial": 15, "type": "stop", "wall": 1794376605.49559}
+{"key": "W", "trial": 15, "phase": "rest", "type": "key_up", "wall": 1794376606.026274}
+{"trial": 16, "block": 0, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794376607.418472}
+{"key": "S", "trial": 16, "phase": "task", "type": "key_down", "wall": 1794376608.1907682}
+{"trial": 16, "type": "stop", "wall": 1794376610.438251}
+{"key": "S", "trial": 16, "phase": "rest", "type": "key_up", "wall": 1794376611.02685}
+{"trial": 17, "block": 0, "cls": "休み", "key": "", "type": "cue", "wall": 1794376612.37864}
+{"trial": 17, "type": "stop", "wall": 1794376615.396179}
+{"trial": 18, "block": 0, "cls": "前", "key": "W", "type": "cue", "wall": 1794376617.0167081}
+{"key": "W", "trial": 18, "phase": "task", "type": "key_down", "wall": 1794376617.8846312}
+{"trial": 18, "type": "stop", "wall": 1794376620.017759}
+{"key": "W", "trial": 18, "phase": "rest", "type": "key_up", "wall": 1794376620.484401}
+{"trial": 19, "block": 0, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794376621.69819}
+{"key": "S", "trial": 19, "phase": "task", "type": "key_down", "wall": 1794376622.635605}
+{"trial": 19, "type": "stop", "wall": 1794376624.718418}
+{"key": "S", "trial": 19, "phase": "rest", "type": "key_up", "wall": 1794376625.442701}
+{"trial": 20, "block": 0, "cls": "前", "key": "W", "type": "cue", "wall": 1794376626.437336}
+{"key": "W", "trial": 20, "phase": "task", "type": "key_down", "wall": 1794376627.176163}
+{"trial": 20, "type": "stop", "wall": 1794376629.455827}
+{"key": "W", "trial": 20, "phase": "rest", "type": "key_up", "wall": 1794376629.99005}
+{"trial": 21, "block": 0, "cls": "右", "key": "D", "type": "cue", "wall": 1794376631.036601}
+{"key": "D", "trial": 21, "phase": "task", "type": "key_down", "wall": 1794376632.0178251}
+{"trial": 21, "type": "stop", "wall": 1794376634.0577412}
+{"key": "D", "trial": 21, "phase": "rest", "type": "key_up", "wall": 1794376634.7011268}
+{"trial": 22, "block": 0, "cls": "左", "key": "A", "type": "cue", "wall": 1794376635.9755929}
+{"key": "A", "trial": 22, "phase": "task", "type": "key_down", "wall": 1794376636.642745}
+{"trial": 22, "type": "stop", "wall": 1794376638.9750872}
+{"key": "A", "trial": 22, "phase": "rest", "type": "key_up", "wall": 1794376639.6811671}
+{"trial": 23, "block": 0, "cls": "右", "key": "D", "type": "cue", "wall": 1794376640.955308}
+{"key": "D", "trial": 23, "phase": "task", "type": "key_down", "wall": 1794376642.3475142}
+{"trial": 23, "type": "stop", "wall": 1794376643.9559731}
+{"key": "D", "trial": 23, "phase": "rest", "type": "key_up", "wall": 1794376644.625986}
+{"trial": 24, "block": 0, "cls": "右", "key": "D", "type": "cue", "wall": 1794376645.776874}
+{"key": "D", "trial": 24, "phase": "task", "type": "key_down", "wall": 1794376646.8260689}
+{"trial": 24, "type": "stop", "wall": 1794376648.797035}
+{"key": "D", "trial": 24, "phase": "rest", "type": "key_up", "wall": 1794376649.435679}
+{"block": 0, "type": "block_end", "wall": 1794376650.172377}
+{"trial": 25, "type": "resume", "wall": 1794377095.15177}
+{"trial": 25, "block": 1, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377095.661262}
+{"key": "S", "trial": 25, "phase": "task", "type": "key_down", "wall": 1794377096.3790588}
+{"trial": 25, "type": "stop", "wall": 1794377098.670469}
+{"key": "S", "trial": 25, "phase": "rest", "type": "key_up", "wall": 1794377099.122873}
+{"trial": 26, "block": 1, "cls": "休み", "key": "", "type": "cue", "wall": 1794377100.199378}
+{"trial": 26, "type": "stop", "wall": 1794377103.198739}
+{"trial": 27, "block": 1, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377104.979554}
+{"key": "S", "trial": 27, "phase": "task", "type": "key_down", "wall": 1794377105.781373}
+{"trial": 27, "type": "stop", "wall": 1794377108.0015411}
+{"key": "S", "trial": 27, "phase": "rest", "type": "key_up", "wall": 1794377108.670439}
+{"trial": 28, "block": 1, "cls": "左", "key": "A", "type": "cue", "wall": 1794377109.742791}
+{"key": "A", "trial": 28, "phase": "task", "type": "key_down", "wall": 1794377110.522938}
+{"trial": 28, "type": "stop", "wall": 1794377112.7412212}
+{"key": "A", "trial": 28, "phase": "rest", "type": "key_up", "wall": 1794377113.514453}
+{"trial": 29, "block": 1, "cls": "左", "key": "A", "type": "cue", "wall": 1794377114.4205482}
+{"key": "A", "trial": 29, "phase": "task", "type": "key_down", "wall": 1794377115.0124109}
+{"trial": 29, "type": "stop", "wall": 1794377117.4201002}
+{"key": "A", "trial": 29, "phase": "rest", "type": "key_up", "wall": 1794377118.606113}
+{"trial": 30, "block": 1, "cls": "左", "key": "A", "type": "cue", "wall": 1794377119.283469}
+{"key": "A", "trial": 30, "phase": "task", "type": "key_down", "wall": 1794377119.961775}
+{"trial": 30, "type": "stop", "wall": 1794377122.304049}
+{"key": "A", "trial": 30, "phase": "rest", "type": "key_up", "wall": 1794377122.597737}
+{"trial": 31, "block": 1, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377124.3246698}
+{"key": "S", "trial": 31, "phase": "task", "type": "key_down", "wall": 1794377125.069642}
+{"trial": 31, "type": "stop", "wall": 1794377127.3225012}
+{"key": "S", "trial": 31, "phase": "rest", "type": "key_up", "wall": 1794377128.047735}
+{"trial": 32, "block": 1, "cls": "休み", "key": "", "type": "cue", "wall": 1794377128.9626439}
+{"trial": 32, "type": "stop", "wall": 1794377131.984803}
+{"trial": 33, "block": 1, "cls": "右", "key": "D", "type": "cue", "wall": 1794377133.8079958}
+{"key": "D", "trial": 33, "phase": "task", "type": "key_down", "wall": 1794377134.4936152}
+{"trial": 33, "type": "stop", "wall": 1794377136.8225868}
+{"key": "D", "trial": 33, "phase": "rest", "type": "key_up", "wall": 1794377137.589408}
+{"trial": 34, "block": 1, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377138.4231942}
+{"key": "S", "trial": 34, "phase": "task", "type": "key_down", "wall": 1794377139.92287}
+{"trial": 34, "type": "stop", "wall": 1794377141.4436748}
+{"key": "S", "trial": 34, "phase": "rest", "type": "key_up", "wall": 1794377142.289302}
+{"trial": 35, "block": 1, "cls": "右", "key": "D", "type": "cue", "wall": 1794377143.424514}
+{"key": "D", "trial": 35, "phase": "task", "type": "key_down", "wall": 1794377144.189485}
+{"trial": 35, "type": "stop", "wall": 1794377146.443945}
+{"key": "D", "trial": 35, "phase": "rest", "type": "key_up", "wall": 1794377147.192568}
+{"trial": 36, "block": 1, "cls": "右", "key": "D", "type": "cue", "wall": 1794377148.3436658}
+{"key": "D", "trial": 36, "phase": "task", "type": "key_down", "wall": 1794377149.041377}
+{"trial": 36, "type": "stop", "wall": 1794377151.363897}
+{"key": "D", "trial": 36, "phase": "rest", "type": "key_up", "wall": 1794377151.893419}
+{"trial": 37, "block": 1, "cls": "左", "key": "A", "type": "cue", "wall": 1794377153.2054698}
+{"key": "A", "trial": 37, "phase": "task", "type": "key_down", "wall": 1794377154.047725}
+{"trial": 37, "type": "stop", "wall": 1794377156.22188}
+{"key": "A", "trial": 37, "phase": "rest", "type": "key_up", "wall": 1794377157.022687}
+{"trial": 38, "block": 1, "cls": "前", "key": "W", "type": "cue", "wall": 1794377158.1030002}
+{"key": "W", "trial": 38, "phase": "task", "type": "key_down", "wall": 1794377158.817557}
+{"trial": 38, "type": "stop", "wall": 1794377161.105265}
+{"key": "W", "trial": 38, "phase": "rest", "type": "key_up", "wall": 1794377161.53138}
+{"trial": 39, "block": 1, "cls": "前", "key": "W", "type": "cue", "wall": 1794377162.6940129}
+{"key": "W", "trial": 39, "phase": "task", "type": "key_down", "wall": 1794377163.4643898}
+{"trial": 39, "type": "stop", "wall": 1794377165.6906261}
+{"key": "W", "trial": 39, "phase": "rest", "type": "key_up", "wall": 1794377166.514255}
+{"trial": 40, "block": 1, "cls": "右", "key": "D", "type": "cue", "wall": 1794377167.705188}
+{"key": "D", "trial": 40, "phase": "task", "type": "key_down", "wall": 1794377168.695113}
+{"trial": 40, "type": "stop", "wall": 1794377170.724947}
+{"key": "D", "trial": 40, "phase": "rest", "type": "key_up", "wall": 1794377171.555848}
+{"trial": 41, "block": 1, "cls": "休み", "key": "", "type": "cue", "wall": 1794377172.5445702}
+{"trial": 41, "type": "stop", "wall": 1794377175.544526}
+{"trial": 42, "block": 1, "cls": "前", "key": "W", "type": "cue", "wall": 1794377177.286078}
+{"key": "W", "trial": 42, "phase": "task", "type": "key_down", "wall": 1794377178.0892959}
+{"trial": 42, "type": "stop", "wall": 1794377180.308683}
+{"key": "W", "trial": 42, "phase": "rest", "type": "key_up", "wall": 1794377181.3358421}
+{"trial": 43, "block": 1, "cls": "左", "key": "A", "type": "cue", "wall": 1794377181.923899}
+{"key": "A", "trial": 43, "phase": "task", "type": "key_down", "wall": 1794377182.969217}
+{"trial": 43, "type": "stop", "wall": 1794377184.945865}
+{"key": "A", "trial": 43, "phase": "rest", "type": "key_up", "wall": 1794377185.439167}
+{"trial": 44, "block": 1, "cls": "休み", "key": "", "type": "cue", "wall": 1794377186.545439}
+{"trial": 44, "type": "stop", "wall": 1794377189.564485}
+{"trial": 45, "block": 1, "cls": "前", "key": "W", "type": "cue", "wall": 1794377191.12489}
+{"key": "W", "trial": 45, "phase": "task", "type": "key_down", "wall": 1794377191.8199449}
+{"trial": 45, "type": "stop", "wall": 1794377194.124695}
+{"key": "W", "trial": 45, "phase": "rest", "type": "key_up", "wall": 1794377194.677307}
+{"trial": 46, "block": 1, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377196.0888152}
+{"key": "S", "trial": 46, "phase": "task", "type": "key_down", "wall": 1794377197.389642}
+{"trial": 46, "type": "stop", "wall": 1794377199.085098}
+{"key": "S", "trial": 46, "phase": "rest", "type": "key_up", "wall": 1794377199.606199}
+{"trial": 47, "block": 1, "cls": "休み", "key": "", "type": "cue", "wall": 1794377201.023787}
+{"trial": 47, "type": "stop", "wall": 1794377204.0450392}
+{"trial": 48, "block": 1, "cls": "前", "key": "W", "type": "cue", "wall": 1794377205.605006}
+{"key": "W", "trial": 48, "phase": "task", "type": "key_down", "wall": 1794377206.747529}
+{"trial": 48, "type": "stop", "wall": 1794377208.605521}
+{"key": "W", "trial": 48, "phase": "rest", "type": "key_up", "wall": 1794377209.1307242}
+{"trial": 49, "block": 1, "cls": "右", "key": "D", "type": "cue", "wall": 1794377210.343275}
+{"key": "D", "trial": 49, "phase": "task", "type": "key_down", "wall": 1794377211.319734}
+{"trial": 49, "type": "stop", "wall": 1794377213.3459148}
+{"key": "D", "trial": 49, "phase": "rest", "type": "key_up", "wall": 1794377213.905666}
+{"block": 1, "type": "block_end", "wall": 1794377214.539592}
+{"trial": 50, "type": "resume", "wall": 1794377216.336268}
+{"trial": 50, "block": 2, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377216.8441348}
+{"key": "S", "trial": 50, "phase": "task", "type": "key_down", "wall": 1794377217.735127}
+{"trial": 50, "type": "stop", "wall": 1794377219.863029}
+{"key": "S", "trial": 50, "phase": "rest", "type": "key_up", "wall": 1794377220.409017}
+{"trial": 51, "block": 2, "cls": "左", "key": "A", "type": "cue", "wall": 1794377221.76441}
+{"key": "A", "trial": 51, "phase": "task", "type": "key_down", "wall": 1794377222.495241}
+{"trial": 51, "type": "stop", "wall": 1794377224.783406}
+{"key": "A", "trial": 51, "phase": "rest", "type": "key_up", "wall": 1794377225.219636}
+{"trial": 52, "block": 2, "cls": "休み", "key": "", "type": "cue", "wall": 1794377226.406719}
+{"trial": 52, "type": "stop", "wall": 1794377229.405687}
+{"trial": 53, "block": 2, "cls": "前", "key": "W", "type": "cue", "wall": 1794377231.304538}
+{"key": "W", "trial": 53, "phase": "task", "type": "key_down", "wall": 1794377231.9226859}
+{"trial": 53, "type": "stop", "wall": 1794377234.325079}
+{"key": "W", "trial": 53, "phase": "rest", "type": "key_up", "wall": 1794377235.030591}
+{"trial": 54, "block": 2, "cls": "左", "key": "A", "type": "cue", "wall": 1794377235.923616}
+{"key": "A", "trial": 54, "phase": "task", "type": "key_down", "wall": 1794377236.83642}
+{"trial": 54, "type": "stop", "wall": 1794377238.925334}
+{"key": "A", "trial": 54, "phase": "rest", "type": "key_up", "wall": 1794377239.6556659}
+{"trial": 55, "block": 2, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377240.8251789}
+{"key": "S", "trial": 55, "phase": "task", "type": "key_down", "wall": 1794377241.811785}
+{"trial": 55, "type": "stop", "wall": 1794377243.843772}
+{"key": "S", "trial": 55, "phase": "rest", "type": "key_up", "wall": 1794377244.505569}
+{"trial": 56, "block": 2, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377245.5670772}
+{"key": "S", "trial": 56, "phase": "task", "type": "key_down", "wall": 1794377246.363991}
+{"trial": 56, "type": "stop", "wall": 1794377248.5662022}
+{"key": "S", "trial": 56, "phase": "rest", "type": "key_up", "wall": 1794377249.1555068}
+{"trial": 57, "block": 2, "cls": "右", "key": "D", "type": "cue", "wall": 1794377250.327094}
+{"key": "D", "trial": 57, "phase": "task", "type": "key_down", "wall": 1794377250.9639292}
+{"trial": 57, "type": "stop", "wall": 1794377253.324666}
+{"key": "D", "trial": 57, "phase": "rest", "type": "key_up", "wall": 1794377253.852343}
+{"trial": 58, "block": 2, "cls": "前", "key": "W", "type": "cue", "wall": 1794377255.244972}
+{"key": "W", "trial": 58, "phase": "task", "type": "key_down", "wall": 1794377256.278475}
+{"trial": 58, "type": "stop", "wall": 1794377258.265118}
+{"key": "W", "trial": 58, "phase": "rest", "type": "key_up", "wall": 1794377258.838851}
+{"trial": 59, "block": 2, "cls": "左", "key": "A", "type": "cue", "wall": 1794377259.926013}
+{"key": "A", "trial": 59, "phase": "task", "type": "key_down", "wall": 1794377260.588994}
+{"trial": 59, "type": "stop", "wall": 1794377262.928119}
+{"key": "A", "trial": 59, "phase": "rest", "type": "key_up", "wall": 1794377263.413804}
+{"trial": 60, "block": 2, "cls": "右", "key": "D", "type": "cue", "wall": 1794377264.8647208}
+{"key": "D", "trial": 60, "phase": "task", "type": "key_down", "wall": 1794377265.539177}
+{"trial": 60, "type": "stop", "wall": 1794377267.865941}
+{"key": "D", "trial": 60, "phase": "rest", "type": "key_up", "wall": 1794377268.4137652}
+{"trial": 61, "block": 2, "cls": "右", "key": "D", "type": "cue", "wall": 1794377269.80696}
+{"key": "D", "trial": 61, "phase": "task", "type": "key_down", "wall": 1794377270.4890912}
+{"trial": 61, "type": "stop", "wall": 1794377272.806554}
+{"key": "D", "trial": 61, "phase": "rest", "type": "key_up", "wall": 1794377273.2115068}
+{"trial": 62, "block": 2, "cls": "左", "key": "A", "type": "cue", "wall": 1794377274.409987}
+{"key": "A", "trial": 62, "phase": "task", "type": "key_down", "wall": 1794377275.130775}
+{"trial": 62, "type": "stop", "wall": 1794377277.408349}
+{"key": "A", "trial": 62, "phase": "rest", "type": "key_up", "wall": 1794377277.888748}
+{"trial": 63, "block": 2, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377279.325551}
+{"key": "S", "trial": 63, "phase": "task", "type": "key_down", "wall": 1794377280.102478}
+{"trial": 63, "type": "stop", "wall": 1794377282.344682}
+{"key": "S", "trial": 63, "phase": "rest", "type": "key_up", "wall": 1794377282.913712}
+{"trial": 64, "block": 2, "cls": "右", "key": "D", "type": "cue", "wall": 1794377284.031789}
+{"key": "D", "trial": 64, "phase": "task", "type": "key_down", "wall": 1794377284.789102}
+{"trial": 64, "type": "stop", "wall": 1794377287.046438}
+{"key": "D", "trial": 64, "phase": "rest", "type": "key_up", "wall": 1794377287.551747}
+{"trial": 65, "block": 2, "cls": "前", "key": "W", "type": "cue", "wall": 1794377288.673312}
+{"key": "W", "trial": 65, "phase": "task", "type": "key_down", "wall": 1794377289.247086}
+{"trial": 65, "type": "stop", "wall": 1794377291.687378}
+{"key": "W", "trial": 65, "phase": "rest", "type": "key_up", "wall": 1794377292.430302}
+{"trial": 66, "block": 2, "cls": "左", "key": "A", "type": "cue", "wall": 1794377293.5046458}
+{"key": "A", "trial": 66, "phase": "task", "type": "key_down", "wall": 1794377294.306356}
+{"trial": 66, "type": "stop", "wall": 1794377296.504908}
+{"key": "A", "trial": 66, "phase": "rest", "type": "key_up", "wall": 1794377297.213637}
+{"trial": 67, "block": 2, "cls": "休み", "key": "", "type": "cue", "wall": 1794377298.1254148}
+{"trial": 67, "type": "stop", "wall": 1794377301.144789}
+{"trial": 68, "block": 2, "cls": "休み", "key": "", "type": "cue", "wall": 1794377303.144594}
+{"trial": 68, "type": "stop", "wall": 1794377306.163025}
+{"trial": 69, "block": 2, "cls": "右", "key": "D", "type": "cue", "wall": 1794377308.1252348}
+{"key": "D", "trial": 69, "phase": "task", "type": "key_down", "wall": 1794377308.7979891}
+{"trial": 69, "type": "stop", "wall": 1794377311.143945}
+{"key": "D", "trial": 69, "phase": "rest", "type": "key_up", "wall": 1794377311.588685}
+{"trial": 70, "block": 2, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377312.844787}
+{"key": "S", "trial": 70, "phase": "task", "type": "key_down", "wall": 1794377313.7303429}
+{"trial": 70, "type": "stop", "wall": 1794377315.846007}
+{"key": "S", "trial": 70, "phase": "rest", "type": "key_up", "wall": 1794377316.588767}
+{"trial": 71, "block": 2, "cls": "前", "key": "W", "type": "cue", "wall": 1794377317.7245078}
+{"key": "W", "trial": 71, "phase": "task", "type": "key_down", "wall": 1794377318.338921}
+{"trial": 71, "type": "stop", "wall": 1794377320.745488}
+{"key": "W", "trial": 71, "phase": "rest", "type": "key_up", "wall": 1794377321.236397}
+{"trial": 72, "block": 2, "cls": "前", "key": "W", "type": "cue", "wall": 1794377322.704534}
+{"key": "W", "trial": 72, "phase": "task", "type": "key_down", "wall": 1794377323.372051}
+{"trial": 72, "type": "stop", "wall": 1794377325.725409}
+{"key": "W", "trial": 72, "phase": "rest", "type": "key_up", "wall": 1794377326.202224}
+{"trial": 73, "block": 2, "cls": "休み", "key": "", "type": "cue", "wall": 1794377327.66539}
+{"trial": 73, "type": "stop", "wall": 1794377330.66583}
+{"trial": 74, "block": 2, "cls": "休み", "key": "", "type": "cue", "wall": 1794377332.3460321}
+{"trial": 74, "type": "stop", "wall": 1794377335.363611}
+{"block": 2, "type": "block_end", "wall": 1794377336.660137}
+{"trial": 75, "type": "resume", "wall": 1794377374.746773}
+{"trial": 75, "block": 3, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377375.263783}
+{"key": "S", "trial": 75, "phase": "task", "type": "key_down", "wall": 1794377376.480169}
+{"trial": 75, "type": "stop", "wall": 1794377378.285063}
+{"key": "S", "trial": 75, "phase": "rest", "type": "key_up", "wall": 1794377378.6465878}
+{"trial": 76, "block": 3, "cls": "前", "key": "W", "type": "cue", "wall": 1794377379.907443}
+{"key": "W", "trial": 76, "phase": "task", "type": "key_down", "wall": 1794377380.5551019}
+{"trial": 76, "type": "stop", "wall": 1794377382.90515}
+{"key": "W", "trial": 76, "phase": "rest", "type": "key_up", "wall": 1794377383.179949}
+{"trial": 77, "block": 3, "cls": "休み", "key": "", "type": "cue", "wall": 1794377384.686006}
+{"trial": 77, "type": "stop", "wall": 1794377387.7072}
+{"trial": 78, "block": 3, "cls": "左", "key": "A", "type": "cue", "wall": 1794377389.3644211}
+{"key": "A", "trial": 78, "phase": "task", "type": "key_down", "wall": 1794377389.993353}
+{"trial": 78, "type": "stop", "wall": 1794377392.385204}
+{"key": "A", "trial": 78, "phase": "rest", "type": "key_up", "wall": 1794377392.629838}
+{"trial": 79, "block": 3, "cls": "右", "key": "D", "type": "cue", "wall": 1794377394.2634308}
+{"key": "D", "trial": 79, "phase": "task", "type": "key_down", "wall": 1794377394.871999}
+{"trial": 79, "type": "stop", "wall": 1794377397.2650461}
+{"key": "D", "trial": 79, "phase": "rest", "type": "key_up", "wall": 1794377397.501058}
+{"trial": 80, "block": 3, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377399.004976}
+{"key": "S", "trial": 80, "phase": "task", "type": "key_down", "wall": 1794377399.661196}
+{"trial": 80, "type": "stop", "wall": 1794377402.00633}
+{"key": "S", "trial": 80, "phase": "rest", "type": "key_up", "wall": 1794377402.779799}
+{"trial": 81, "block": 3, "cls": "休み", "key": "", "type": "cue", "wall": 1794377403.626237}
+{"trial": 81, "type": "stop", "wall": 1794377406.6451259}
+{"trial": 82, "block": 3, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377408.6046531}
+{"key": "S", "trial": 82, "phase": "task", "type": "key_down", "wall": 1794377409.380574}
+{"trial": 82, "type": "stop", "wall": 1794377411.6042082}
+{"key": "S", "trial": 82, "phase": "rest", "type": "key_up", "wall": 1794377411.854777}
+{"trial": 83, "block": 3, "cls": "前", "key": "W", "type": "cue", "wall": 1794377413.284841}
+{"key": "W", "trial": 83, "phase": "task", "type": "key_down", "wall": 1794377414.113154}
+{"trial": 83, "type": "stop", "wall": 1794377416.3102021}
+{"key": "W", "trial": 83, "phase": "rest", "type": "key_up", "wall": 1794377417.0358222}
+{"trial": 84, "block": 3, "cls": "左", "key": "A", "type": "cue", "wall": 1794377417.885441}
+{"key": "A", "trial": 84, "phase": "task", "type": "key_down", "wall": 1794377418.797327}
+{"trial": 84, "type": "stop", "wall": 1794377420.90434}
+{"key": "A", "trial": 84, "phase": "rest", "type": "key_up", "wall": 1794377421.623563}
+{"trial": 85, "block": 3, "cls": "左", "key": "A", "type": "cue", "wall": 1794377422.9240441}
+{"key": "A", "trial": 85, "phase": "task", "type": "key_down", "wall": 1794377423.529891}
+{"trial": 85, "type": "stop", "wall": 1794377425.925535}
+{"key": "A", "trial": 85, "phase": "rest", "type": "key_up", "wall": 1794377426.146497}
+{"trial": 86, "block": 3, "cls": "休み", "key": "", "type": "cue", "wall": 1794377427.5250518}
+{"trial": 86, "type": "stop", "wall": 1794377430.545525}
+{"trial": 87, "block": 3, "cls": "右", "key": "D", "type": "cue", "wall": 1794377432.065088}
+{"key": "D", "trial": 87, "phase": "task", "type": "key_down", "wall": 1794377432.64654}
+{"trial": 87, "type": "stop", "wall": 1794377435.0860438}
+{"key": "D", "trial": 87, "phase": "rest", "type": "key_up", "wall": 1794377435.760736}
+{"trial": 88, "block": 3, "cls": "休み", "key": "", "type": "cue", "wall": 1794377436.945212}
+{"trial": 88, "type": "stop", "wall": 1794377439.94684}
+{"trial": 89, "block": 3, "cls": "前", "key": "W", "type": "cue", "wall": 1794377441.924869}
+{"key": "S", "trial": 89, "phase": "task", "type": "key_down", "wall": 1794377442.879732}
+{"key": "S", "trial": 89, "phase": "task", "type": "key_up", "wall": 1794377442.9796128}
+{"key": "W", "trial": 89, "phase": "task", "type": "key_down", "wall": 1794377443.077047}
+{"trial": 89, "type": "stop", "wall": 1794377444.9246678}
+{"key": "W", "trial": 89, "phase": "rest", "type": "key_up", "wall": 1794377445.51294}
+{"trial": 90, "block": 3, "cls": "前", "key": "W", "type": "cue", "wall": 1794377446.505037}
+{"key": "W", "trial": 90, "phase": "task", "type": "key_down", "wall": 1794377447.1714659}
+{"trial": 90, "type": "stop", "wall": 1794377449.505079}
+{"key": "W", "trial": 90, "phase": "rest", "type": "key_up", "wall": 1794377449.7384052}
+{"trial": 91, "block": 3, "cls": "左", "key": "A", "type": "cue", "wall": 1794377451.263617}
+{"key": "A", "trial": 91, "phase": "task", "type": "key_down", "wall": 1794377451.893989}
+{"trial": 91, "type": "stop", "wall": 1794377454.264663}
+{"key": "A", "trial": 91, "phase": "rest", "type": "key_up", "wall": 1794377454.8128939}
+{"trial": 92, "block": 3, "cls": "右", "key": "D", "type": "cue", "wall": 1794377456.1662579}
+{"key": "D", "trial": 92, "phase": "task", "type": "key_down", "wall": 1794377456.729632}
+{"trial": 92, "type": "stop", "wall": 1794377459.1869051}
+{"key": "D", "trial": 92, "phase": "rest", "type": "key_up", "wall": 1794377459.446156}
+{"trial": 93, "block": 3, "cls": "前", "key": "W", "type": "cue", "wall": 1794377461.145561}
+{"key": "W", "trial": 93, "phase": "task", "type": "key_down", "wall": 1794377461.841495}
+{"trial": 93, "type": "stop", "wall": 1794377464.1459}
+{"key": "W", "trial": 93, "phase": "rest", "type": "key_up", "wall": 1794377464.4128408}
+{"key": "W", "trial": 94, "phase": "fix", "type": "key_down", "wall": 1794377465.62374}
+{"trial": 94, "block": 3, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377465.9248278}
+{"key": "W", "trial": 94, "phase": "task", "type": "key_up", "wall": 1794377466.139106}
+{"key": "S", "trial": 94, "phase": "task", "type": "key_down", "wall": 1794377466.663816}
+{"trial": 94, "type": "stop", "wall": 1794377468.945778}
+{"key": "S", "trial": 94, "phase": "rest", "type": "key_up", "wall": 1794377469.271181}
+{"trial": 95, "block": 3, "cls": "右", "key": "D", "type": "cue", "wall": 1794377470.766331}
+{"key": "D", "trial": 95, "phase": "task", "type": "key_down", "wall": 1794377471.5462642}
+{"trial": 95, "type": "stop", "wall": 1794377473.765516}
+{"key": "D", "trial": 95, "phase": "rest", "type": "key_up", "wall": 1794377474.2378051}
+{"trial": 96, "block": 3, "cls": "左", "key": "A", "type": "cue", "wall": 1794377475.3664691}
+{"key": "A", "trial": 96, "phase": "task", "type": "key_down", "wall": 1794377476.0011258}
+{"trial": 96, "type": "stop", "wall": 1794377478.366359}
+{"key": "A", "trial": 96, "phase": "rest", "type": "key_up", "wall": 1794377478.7794392}
+{"trial": 97, "block": 3, "cls": "後ろ", "key": "S", "type": "cue", "wall": 1794377480.004732}
+{"key": "S", "trial": 97, "phase": "task", "type": "key_down", "wall": 1794377480.993498}
+{"trial": 97, "type": "stop", "wall": 1794377483.026189}
+{"key": "S", "trial": 97, "phase": "rest", "type": "key_up", "wall": 1794377483.329579}
+{"trial": 98, "block": 3, "cls": "右", "key": "D", "type": "cue", "wall": 1794377484.9254558}
+{"key": "D", "trial": 98, "phase": "task", "type": "key_down", "wall": 1794377485.687871}
+{"trial": 98, "type": "stop", "wall": 1794377487.945887}
+{"key": "D", "trial": 98, "phase": "rest", "type": "key_up", "wall": 1794377488.221018}
+{"trial": 99, "block": 3, "cls": "休み", "key": "", "type": "cue", "wall": 1794377489.530376}
+{"trial": 99, "type": "stop", "wall": 1794377492.5453062}
+{"eeg_n": 247440, "type": "session_end", "wall": 1794377493.781267}
+{"trial": 100, "eeg_n": 248652, "type": "closed", "wall": 1794377498.5351522}

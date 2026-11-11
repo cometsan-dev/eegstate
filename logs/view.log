@@ -6,3 +6,9 @@ LSL 'Muse' fs=256 labels=['TP9', 'AF7', 'AF8', 'TP10', 'Right AUX'] -> idx=[0, 1
 qt.qpa.fonts: Populating font family aliases took 69 ms. Replace uses of missing font family "Sans" with one that exists to avoid this cost. 
 2026-11-09 14:17:37.172 Python[77437:13773097] error messaging the mach port for IMKCFRunLoopWakeUpReliable
 2026-11-09 14:56:00.137 (2717.619s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...
+2026-11-09 16:15:11.468 (7468.916s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/eegstate/dashboard.py", line 216, in _refresh
+    def _refresh(self) -> None:
+
+KeyboardInterrupt

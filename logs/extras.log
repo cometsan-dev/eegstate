@@ -1,3 +1,11 @@
 [start 2026-11-09 15:17:20] python\ tools/extras_view.py\ --log\ logs/guest/extras_20261109_1517.jsonl
 2026-11-09 15:17:21.420 (   0.002s) [          D47664]         api_config.cpp:126   INFO| Loaded default config
 2026-11-09 15:17:21.422 (   0.003s) [          D47664]             common.cpp:82    INFO| git:d7f892d78a9ddad8f55cdd43ca4a35bd7787ee89/branch:refs/tags/v1.18.0.b6/build:Release/compiler:AppleClang-21.0.0.21000101/link:SHARED
+2026-11-09 16:15:11.469 (3470.026s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...
+2026-11-09 16:15:11.498 (3470.056s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...
+2026-11-09 16:15:12.500 (3471.058s) [R_Muse          ]      data_receiver.cpp:375    ERR| Stream transmission broke off (Input stream error.); re-connecting...
+Traceback (most recent call last):
+  File "/Users/comet/TechnoLogia/Noha/eegstate_project/tools/extras_view.py", line 529, in _pump
+    def _pump(self) -> None:
+
+KeyboardInterrupt
