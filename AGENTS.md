@@ -34,5 +34,5 @@
 
 ## マイクラ操作
 - 専用の起動構成「Noha 脳波操作 1.20.4」(Fabric 1.20.4、ゲームフォルダ `../minecraft`) を使う。オーナーはほかの用途 (PAL・MCMOD) にもマイクラを使っているので、**それらの起動構成・ワールド・mods・options.txt には触らない**。
-- 入力は `python tools/gyro_look.py --send --preset sato`。マウス・キーは Noha 用のマイクラが前面のときだけ送り、クリックはゲーム中 (カーソルが隠れている) のときだけ。
+- 入力は `python tools/gyro_look.py --send --preset <名前>` (sato なら `--preset sato`)。プリセットと学習機の手順は PRESETS.md。マウス・キーは Noha 用のマイクラが前面のときだけ送り、クリックはゲーム中 (カーソルが隠れている) のときだけ。
 - `gyro_look.py` は Claude Code から起動する (アクセシビリティの許可がそちらにある)。起動直後は 2 秒頭を止め、8 秒噛みしめない (基準を取る)。
