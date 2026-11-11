@@ -87,7 +87,7 @@ class Detectors:
         self.f_emg = OnlineSOS(signal.butter(4, (20.0, 45.0), btype="bandpass", fs=fs, output="sos"), 4)
         self.f_eog = OnlineSOS(signal.butter(2, 8.0, btype="lowpass", fs=fs, output="sos"), 2)
         self.emg_sq = Ring(int(fs * 0.5), 4)
-        self.clean = Ring(int(fs * 1.0), 4)
+        self.clean = Ring(int(fs * 2.0), 4)      # 集中ゲージは直近 2 秒を使う
         self.raw = Ring(int(fs * 1.0), 4)
         self.now = 0.0
         self.t0: Optional[float] = None
@@ -170,6 +170,7 @@ class Detectors:
 
     def _update_quality(self) -> None:
         w = self.clean.last(int(self.fs)); r = self.raw.last(int(self.fs))
+        w = w - w.mean(axis=0)
         if w.shape[0] < self.fs // 2:
             return
         for i in range(4):
@@ -218,6 +219,75 @@ class Detectors:
                         self._last_blink = -1e9   # 3 回目で二回目扱いにしない
                     else:
                         self._last_blink = tt
+        return ev
+
+
+class FocusMeter:
+    """集中ゲージ: log10( β 13〜20 Hz / (θ 4〜8 + α 8〜13) ) を、接触が良い耳の電極 (TP9/TP10) で平均する。
+    耳が両方だめなら額を使う (そのときは直近 2 秒にまばたきがあれば止める)。
+    噛みしめ中・筋電が高い・頭を振っている間は止める (値を更新しない)。
+    β の上を 20 Hz で切るのは、それより上は筋電が乗りやすいため。
+
+    較正: ぼんやり と 集中 (暗算) の値を集め、その間に ON/OFF の閾値を置く。
+    暗算で値が下がる人もいる (θ や、内側に注意を向けたときの α が増える)。向きは較正で決まり、どちらでも使える。
+    """
+
+    def __init__(self, fs: float, tau_s: float = 2.0):
+        self.fs = fs
+        self.tau = tau_s
+        self.value = float("nan")     # 平滑化した値
+        self.raw = float("nan")
+        self.frozen = True
+        self.chans = ""
+        self.on = False
+        self.calib: Optional[dict] = None
+        self.collect: Optional[list] = None
+        self._t = 0.0
+
+    def set_calib(self, rest: float, focus: float) -> dict:
+        span = focus - rest
+        self.calib = {"rest": rest, "focus": focus, "on": rest + 0.6 * span, "off": rest + 0.35 * span}
+        return self.calib
+
+    def level(self) -> float:
+        """ぼんやり = 0、集中 = 1 になるように並べた今の値 (較正前は nan)。"""
+        c = self.calib
+        if not c or not np.isfinite(self.value) or c["focus"] == c["rest"]:
+            return float("nan")
+        return float((self.value - c["rest"]) / (c["focus"] - c["rest"]))
+
+    def update(self, det: "Detectors", moving: bool) -> list:
+        now = det.now
+        if now - self._t < 0.25 or not det.ready:
+            return []
+        self._t = now
+        w = det.clean.last(int(self.fs * 2))
+        if w.shape[0] < int(self.fs * 2):
+            return []
+        ears = [i for i in (0, 3) if det.quality[i] == 0]
+        use = ears or [i for i in (1, 2) if det.quality[i] == 0]
+        blink_recent = (not ears) and (now - det._last_any < 2.0)
+        emg_hi = float(max(det.ratio[0], det.ratio[3])) > det.cfg.jaw_on
+        self.frozen = (not use) or det.jaw or emg_hi or moving or blink_recent
+        self.chans = "+".join(["TP9", "AF7", "AF8", "TP10"][i] for i in use) if use else "-"
+        if self.frozen:
+            return []
+        x = w[:, use] - w[:, use].mean(axis=0)
+        f, p = signal.welch(x, fs=self.fs, nperseg=int(self.fs), axis=0)
+        b = p[(f >= 13) & (f < 20)].sum(axis=0)
+        ta = p[(f >= 4) & (f < 13)].sum(axis=0)
+        self.raw = float(np.mean(np.log10((b + 1e-12) / (ta + 1e-12))))
+        k = min(1.0, 0.25 / self.tau)
+        self.value = self.raw if not np.isfinite(self.value) else self.value + k * (self.raw - self.value)
+        if self.collect is not None:
+            self.collect.append(self.raw)
+        ev = []
+        lv = self.level()       # ぼんやり = 0、集中 = 1。暗算で値が下がる人でも同じ向きになる
+        if np.isfinite(lv):
+            if not self.on and lv > 0.6:
+                self.on = True; ev.append(("focus_on", {"level": round(lv, 2)}))
+            elif self.on and lv < 0.35:
+                self.on = False; ev.append(("focus_off", {"level": round(lv, 2)}))
         return ev
 
 

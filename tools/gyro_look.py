@@ -13,6 +13,8 @@
   噛みしめている間 → 左クリックを押しっぱなし (ブロックを壊す)。ゲーム中 (カーソルが隠れている) のときだけ
   二回まばたき     → 視点を水平に戻し、今の頭の向きを「正面」にする
   正面の目印       → マイクラの窓の上に、頭が正面からどれだけずれているかを重ねて出す
+  集中ゲージ       → 耳の β/(θ+α) が較正の閾値を超えている間、W (前進) を押しっぱなし。これだけが脳波
+                     g で較正 (ぼんやり 20 秒 → 暗算 20 秒、声で案内)。結果は data/gyro_look.json に残る
   起動直後の 8 秒で筋電と眼電の基準を取る (噛みしめずに、まばたきは普通に)
 
 キー (このウィンドウが前面のとき):
@@ -21,6 +23,7 @@
   c  ずれの取り直し (2 秒静止)     s  送信 ON/OFF (--send のとき)     r  照準を中央に戻す
   j  噛みしめで破壊 ON/OFF     b  二回まばたきで水平 ON/OFF     o  正面の目印 ON/OFF
   k / l  噛みしめの閾値 −/+ 0.5 倍     e  筋電・眼電の基準の取り直し (8 秒)
+  g  集中ゲージの較正 (40 秒)     n  集中で前進 ON/OFF
   f  全画面     q  終了
 送信中でも、マイクラ以外のアプリを前面にすれば (Cmd+Tab) 止まる。設定は data/gyro_look.json に残る。
 起動元のアプリにアクセシビリティの許可が要る (Claude Code からなら許可済み。Terminal から動かすなら別途)。
@@ -29,12 +32,14 @@ from __future__ import annotations
 
 import argparse
 import json
+import subprocess
 import sys
 import threading
 import time
 from collections import deque
 from dataclasses import asdict, dataclass
 from pathlib import Path
+from typing import Optional
 
 import numpy as np
 import pyqtgraph as pg
@@ -42,7 +47,7 @@ from PyQt6 import QtCore, QtWidgets
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from mc_inputs import DetCfg, Detectors, EEGInlet, HeadDir  # noqa: E402
+from mc_inputs import DetCfg, Detectors, EEGInlet, FocusMeter, HeadDir  # noqa: E402
 from mouse_delta import MC_COUNTS_PER_DEG, NOHA_GAME_DIR, MouseDelta, Target  # noqa: E402
 
 SETTINGS = ROOT / "data" / "gyro_look.json"
@@ -69,18 +74,41 @@ class Settings:
     overlay: bool = True      # 正面の目印
     jaw_on: float = 4.0       # 噛みしめ ON の倍率 (基準比)
     jaw_off: float = 2.5
+    focus_forward: bool = True          # 集中ゲージが上がったら W (前進) を押しっぱなし
+    focus_rest: Optional[float] = None  # 較正: ぼんやりの値 (中央値)
+    focus_focus: Optional[float] = None # 較正: 集中 (暗算) の値
+    focus_d: Optional[float] = None     # 較正: 2 つの差 ÷ ばらつき
 
     @classmethod
     def load(cls) -> "Settings":
+        """SETTINGS (data/gyro_look.json か、--preset のときは data/presets/<名前>.json の "settings") を読む。"""
         try:
             d = json.loads(SETTINGS.read_text(encoding="utf-8"))
+            d = d.get("settings", d)
             return cls(**{k: v for k, v in d.items() if k in cls.__dataclass_fields__})
         except Exception:
             return cls()
 
     def save(self) -> None:
         SETTINGS.parent.mkdir(parents=True, exist_ok=True)
-        SETTINGS.write_text(json.dumps(asdict(self), ensure_ascii=False, indent=1), encoding="utf-8")
+        try:
+            cur = json.loads(SETTINGS.read_text(encoding="utf-8"))
+        except Exception:
+            cur = {}
+        if "settings" in cur:               # プリセット: メモなどは残し、設定だけ書き換える
+            cur["settings"] = asdict(self)
+            cur["updated"] = time.strftime("%Y-%m-%d %H:%M")
+            data = cur
+        else:
+            data = asdict(self)
+        SETTINGS.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def say(text: str) -> None:
+    try:
+        subprocess.Popen(["say", "-v", "Kyoko", text])
+    except Exception:
+        pass
 
 
 def disable_app_nap() -> object:
@@ -136,7 +164,7 @@ class GyroInlet:
 class FrontGuide(QtWidgets.QWidget):
     """マイクラの窓の上に重ねる小さな目印。中央の輪 = 画面の正面、点 = 今の頭の向き。"""
 
-    W, H = 260, 92
+    W, H = 280, 116
 
     def __init__(self):
         super().__init__(None, QtCore.Qt.WindowType.Tool | QtCore.Qt.WindowType.FramelessWindowHint
@@ -209,19 +237,31 @@ class FrontGuide(QtWidgets.QWidget):
         p.drawText(QtCore.QRectF(108, 10, self.W - 114, 24), "正面" if ok else "頭: %s%.0f° %s%.0f°" % (
             "右" if self.yaw >= 0 else "左", abs(self.yaw), "上" if self.pitch >= 0 else "下", abs(self.pitch)))
         f.setPointSize(11); p.setFont(f)
-        for i, t in enumerate(self.lines[:2]):
+        for i, t in enumerate(self.lines[:3]):
             p.drawText(QtCore.QRectF(108, 36 + i * 22, self.W - 114, 22), t)
         p.end()
 
 
 class GyroLook(QtWidgets.QMainWindow):
     def __init__(self, inlet: GyroInlet, send: bool, app_pat: str, tap: str, game_dir: str = NOHA_GAME_DIR,
-                 eeg: "EEGInlet | None" = None):
+                 eeg: "EEGInlet | None" = None, dir_model: Optional[str] = None):
         super().__init__()
         self.inl = inlet
         self.cfg = Settings.load()
         self.eeg = eeg
         self.det = Detectors(eeg.fs, cfg=DetCfg(jaw_on=self.cfg.jaw_on, jaw_off=self.cfg.jaw_off)) if eeg else None
+        self.focus = FocusMeter(eeg.fs) if eeg else None
+        if self.focus and self.cfg.focus_rest is not None and self.cfg.focus_focus is not None:
+            self.focus.set_calib(self.cfg.focus_rest, self.cfg.focus_focus)
+        self.forward = False                   # W を押しているか
+        self.dirdec = None                     # 方向の合図の録音で学習した、脳波から方向を当てる部品
+        self.dir_held: Optional[str] = None    # いま押している方向 (前/後ろ/左/右)
+        if dir_model and eeg:
+            from dir_decoder import LiveDirDecoder
+            self.dirdec = LiveDirDecoder(dir_model)
+            self.cfg.focus_forward = False     # 集中ゲージの前進とぶつからないよう、この起動では止める (保存はしない)
+            print("方向の学習: %s  ブロックをまたいだ正解率 %.1f%%" % (dir_model, 100 * self.dirdec.cv_acc), flush=True)
+        self.fcal: Optional[dict] = None       # 集中ゲージの較正中の状態
         self.head = HeadDir()
         self.attacking = False
         self.in_game = False
@@ -313,7 +353,8 @@ class GyroLook(QtWidgets.QMainWindow):
             "c ずれの取り直し (2 秒じっと)　 r 照準を中央へ\n"
             "s 送信 ON/OFF (--send のとき)　 f 全画面　 q 終了\n"
             "j 噛みしめで破壊　 b 二回まばたきで水平　 o 正面の目印\n"
-            "k l 噛みしめの閾値 −/+　 e 筋電・眼電の基準を取り直す (8 秒)\n\n"
+            "k l 噛みしめの閾値 −/+　 e 筋電・眼電の基準を取り直す (8 秒)\n"
+            "g 集中ゲージの較正 (ぼんやり 20 秒 → 暗算 20 秒)　 n 集中で前進\n\n"
             "頭をさっと振ると大きく回り、ゆっくり戻すと戻らない。\n"
             "送信中は、マイクラ以外を前面にすると止まる (Cmd+Tab)。")
         hl.setStyleSheet("color:#9ca3af; font-size:12px;"); sl.addWidget(hl)
@@ -408,6 +449,19 @@ class GyroLook(QtWidgets.QMainWindow):
             if x is not None:
                 for kind, val in self.det.push(x, t, moving=now < self.motion_until):
                     self._on_event(kind, val, now)
+                if self.dirdec is not None:
+                    self.dirdec.push(x, now, blocked=self.det.jaw or now < self.motion_until)
+            if self.dirdec is not None:
+                want_dir = self.dirdec.choice if (self.in_game and self.dirdec.choice != "休み") else None
+                if want_dir != self.dir_held:
+                    self._dir_key(want_dir)
+            if self.focus is not None:
+                for kind, val in self.focus.update(self.det, moving=now < self.motion_until):
+                    self._on_event(kind, val, now)
+                self._fcal_step(now)
+            want = bool(self.focus is not None and self.focus.on and c.focus_forward and self.in_game and self.fcal is None)
+            if want != self.forward:
+                self._forward(want, "集中 %.2f" % self.focus.level() if want else ("集中が下がった" if self.in_game else "ゲーム外"))
         if self.attacking and not self.in_game:      # メニューを開いた・前面が替わった → 離す
             self._attack(False, "ゲーム外")
 
@@ -417,10 +471,15 @@ class GyroLook(QtWidgets.QMainWindow):
         if now - self.t_print >= 1.0:
             self.t_print = now
             jr = float(max(self.det.ratio[0], self.det.ratio[3])) if (self.det and self.det.ready) else float("nan")
+            fv = self.focus.value if self.focus else float("nan")
+            fl = self.focus.level() if self.focus else float("nan")
             print("%6.1fs 頭 左右 %+6.1f 上下 %+6.1f 度/秒 → 視点 左右 %+6.1f° 上下 %+5.1f°  %s %s  ゲーム中=%s 噛みしめx%.1f%s"
-                  "  間隔最大 %.0f ms" % (
+                  "  間隔最大 %.0f ms  集中 %.3f (%.2f)%s%s" % (
                       now - self.t_start, yaw_rate, pitch_rate, self.yaw, self.pitch, self.state, self.front,
-                      self.in_game, jr, " 破壊中" if self.attacking else "", 1000 * self.gap_max), flush=True)
+                      self.in_game, jr, " 破壊中" if self.attacking else "", 1000 * self.gap_max, fv, fl,
+                      " 止め" if (self.focus and self.focus.frozen) else "", " 前進中" if self.forward else "")
+                  + ("  脳波の向き %s %.2f%s" % (self.dirdec.choice, self.dirdec.p, " 押下中" if self.dir_held else "")
+                     if self.dirdec else ""), flush=True)
             self.gap_max = 0.0
 
     # ------------------------------------------------------------------
@@ -447,7 +506,8 @@ class GyroLook(QtWidgets.QMainWindow):
                 note = "(水平 OFF)" if not c.blink_level else "(送らない: %s)" % self.state
             self.flash = ("二回まばたき: 正面" if note.startswith("→") else "二回まばたき", now + 1.2)
         label = {"jaw_down": "噛みしめ", "jaw_up": "噛みしめ終わり", "blink": "まばたき",
-                 "double_blink": "二回まばたき", "baseline_done": "筋電・眼電の基準"}.get(kind, kind)
+                 "double_blink": "二回まばたき", "baseline_done": "筋電・眼電の基準",
+                 "focus_on": "集中 ON", "focus_off": "集中 OFF"}.get(kind, kind)
         self.events.appendleft("%s %s %s %s" % (time.strftime("%H:%M:%S"), label, val if kind != "blink" else "", note))
         print("EVENT %s %s %s" % (kind, val, note), flush=True)
 
@@ -457,6 +517,67 @@ class GyroLook(QtWidgets.QMainWindow):
         self.md.button(down)
         self.attacking = down
         print("ATTACK %s (%s)" % ("down" if down else "up", why), flush=True)
+
+    def _dir_key(self, cls: Optional[str]) -> None:
+        """脳波で当てた方向のキーを押しっぱなしにする (前のキーは離す)。"""
+        from dir_decoder import KEYCODE
+        if self.md is None:
+            return
+        if self.dir_held is not None:
+            self.md.key(KEYCODE[self.dir_held], False)
+        if cls is not None:
+            self.md.key(KEYCODE[cls], True)
+        print("DIR %s → %s  確率 %s" % (self.dir_held, cls, self.dirdec.last if self.dirdec else ""), flush=True)
+        self.dir_held = cls
+
+    def _forward(self, down: bool, why: str) -> None:
+        if self.md is None:
+            return
+        self.md.key(13, down)          # 13 = W
+        self.forward = down
+        print("FORWARD %s (%s)" % ("down" if down else "up", why), flush=True)
+
+    # --- 集中ゲージの較正: ぼんやり 20 秒 → 暗算 20 秒 ---
+    def start_focus_calib(self) -> None:
+        if self.focus is None:
+            print("脳波の電極が無いので較正できません", flush=True); return
+        self.fcal = {"phase": "lead_rest", "t": time.time()}
+        say("集中ゲージの較正をします。マイクラの画面を見たまま、20秒、ぼんやりしてください")
+        print("FOCUS-CALIB start", flush=True)
+
+    def _fcal_step(self, now: float) -> None:
+        f = self.fcal
+        if f is None:
+            return
+        el = now - f["t"]
+        if f["phase"] == "lead_rest" and el >= 6.5:
+            f.update(phase="rest", t=now); self.focus.collect = []
+        elif f["phase"] == "rest" and el >= 20:
+            f["rest"] = list(self.focus.collect); self.focus.collect = None
+            say("次は20秒、100から7ずつ、頭の中で引き算を続けてください")
+            f.update(phase="lead_focus", t=now)
+        elif f["phase"] == "lead_focus" and el >= 5.5:
+            f.update(phase="focus", t=now); self.focus.collect = []
+        elif f["phase"] == "focus" and el >= 20:
+            fv = list(self.focus.collect); self.focus.collect = None
+            rv = f["rest"]
+            self.fcal = None
+            if len(rv) < 10 or len(fv) < 10:
+                print("FOCUS-CALIB 失敗: 使えた時間が短い (ぼんやり %d / 集中 %d 点)" % (len(rv), len(fv)), flush=True)
+                say("止まっていた時間が長くて、データが足りませんでした"); return
+            r, fo = float(np.median(rv)), float(np.median(fv))
+            sd = float(np.sqrt((np.var(rv) + np.var(fv)) / 2)) + 1e-9
+            d = (fo - r) / sd
+            print("FOCUS-CALIB ぼんやり %.3f (n=%d) 集中 %.3f (n=%d) 差/ばらつき %.2f" % (r, len(rv), fo, len(fv), d), flush=True)
+            if abs(d) < 0.3:
+                say("ぼんやりと暗算で、値がほとんど変わりませんでした。もう一度やるなら、ジー、を押してください"); return
+            self.focus.set_calib(r, fo)
+            c = self.cfg
+            c.focus_rest, c.focus_focus, c.focus_d = r, fo, round(d, 2)
+            c.save()
+            ad = abs(d)
+            say("較正できました。%s差は %.1f です。%s" % ("暗算で値が下がるタイプでした。" if d < 0 else "", ad,
+                    "はっきり分かれています" if ad >= 1.0 else "少し分かれています" if ad >= 0.5 else "差が小さいので、当たりにくいかもしれません"))
 
     def _level_view(self) -> None:
         """視点を水平に戻す: いったん真下まで下げ (マイクラは ±90° で止まる)、そこから 90° 上げる。"""
@@ -483,10 +604,33 @@ class GyroLook(QtWidgets.QMainWindow):
         else:
             l1 = "噛みしめ x%.1f%s" % (float(max(self.det.ratio[0], self.det.ratio[3])), "" if self.in_game else " (メニュー)")
         l2 = self.flash[0] if now < self.flash[1] else ""
-        self.guide.set_state(self.head.yaw, self.head.pitch, [l1, l2])
+        self.guide.set_state(self.head.yaw, self.head.pitch, [l1, self._focus_line(), l2])
         if not self.guide.isVisible():
             self.guide.show()
             self.guide.pin_on_top()
+
+    def _focus_line(self) -> str:
+        if self.dirdec is not None:
+            from dir_decoder import KEYNAME
+            d = self.dirdec
+            if d.paused:
+                return "脳波の向き: (止め)"
+            return "脳波の向き: %s %s (%.2f)%s" % (d.choice, KEYNAME.get(d.choice, ""), d.p,
+                                               " 押下中" if self.dir_held else "")
+        if self.focus is None:
+            return ""
+        f = self.fcal
+        if f is not None:
+            left = {"lead_rest": 6.5, "rest": 20, "lead_focus": 5.5, "focus": 20}[f["phase"]] - (time.time() - f["t"])
+            name = {"lead_rest": "ぼんやり (準備)", "rest": "ぼんやり", "lead_focus": "暗算 (準備)", "focus": "暗算"}[f["phase"]]
+            return "較正中: %s あと %d 秒" % (name, max(0, left))
+        lv = self.focus.level()
+        if not np.isfinite(lv):
+            return "集中ゲージ: 較正前 (g)"
+        n = int(np.clip(round(lv * 5), 0, 5))
+        bar = "■" * n + "□" * (5 - n)
+        tail = " 前進中" if self.forward else (" (止め)" if self.focus.frozen else "")
+        return "集中 %s%s" % (bar, tail)
 
     def _draw(self) -> None:
         self._update_guide()
@@ -526,10 +670,13 @@ class GyroLook(QtWidgets.QMainWindow):
         self.lbl_now.setText(
             "視点: %s %.0f°　%s %.0f°<br>頭の速さ: 左右 %+.0f　上下 %+.0f 度/秒<br>"
             "ずれ: x %+.1f　y %+.1f　z %+.1f 度/秒<br>受信 %.0f Hz　送ったカウント %d<br>%s<br>"
-            "噛みしめで破壊 %s (j)　二回まばたきで水平 %s (b)　目印 %s (o)<br>%s<br><br>%s" % (
+            "噛みしめで破壊 %s (j)　二回まばたきで水平 %s (b)　目印 %s (o)<br>%s<br>%s<br><br>%s" % (
                 lr, abs(self.yaw), ud, abs(self.pitch), h[-1, 1], h[-1, 2], *self.bias, self.rate, self.sent_counts,
                 eeg, "ON" if c.jaw_attack else "OFF", "ON" if c.blink_level else "OFF", "ON" if c.overlay else "OFF",
                 ("ゲーム中" if self.in_game else "メニュー/ゲーム外") + ("・破壊中" if self.attacking else ""),
+                "集中で前進 %s (n)　%s　[%s]%s" % (
+                    "ON" if c.focus_forward else "OFF", self._focus_line(), self.focus.chans if self.focus else "-",
+                    ("　較正の差 %.2f" % c.focus_d) if c.focus_d is not None else ""),
                 "<br>".join(self.events)))
 
     # ------------------------------------------------------------------
@@ -563,6 +710,8 @@ class GyroLook(QtWidgets.QMainWindow):
             c.blink_level = not c.blink_level
         elif k == "o":
             c.overlay = not c.overlay
+        elif k == "n":
+            c.focus_forward = not c.focus_forward
         elif k in ("k", "l"):
             c.jaw_on = max(1.5, c.jaw_on + (-0.5 if k == "k" else 0.5))
             c.jaw_off = max(1.2, c.jaw_on * 0.6)
@@ -574,6 +723,8 @@ class GyroLook(QtWidgets.QMainWindow):
                 self.calib = []; self.calibrating = True
             elif k == "e" and self.det:
                 self.det.reset_baseline()
+            elif k == "g":
+                self.start_focus_calib()
             elif k == "r":
                 self.yaw = self.pitch = 0.0
             elif k == "s" and self.send_allowed:
@@ -593,6 +744,10 @@ class GyroLook(QtWidgets.QMainWindow):
             t.stop()
         if self.attacking:
             self._attack(False, "終了")
+        if self.forward:
+            self._forward(False, "終了")
+        if self.dir_held:
+            self._dir_key(None)
         self.guide.close()
         super().closeEvent(ev)
 
@@ -608,9 +763,22 @@ def main() -> int:
     ap.add_argument("--yaw-axis", type=int, choices=[0, 1, 2], help="左右に使うジャイロの軸 (0=x 1=y 2=z)。設定に保存")
     ap.add_argument("--pitch-axis", type=int, choices=[0, 1, 2], help="上下に使うジャイロの軸。設定に保存")
     ap.add_argument("--no-eeg", action="store_true", help="噛みしめ・まばたきを使わない (ジャイロだけ)")
+    ap.add_argument("--calib-focus-after", type=float, default=None, help="起動のこの秒後に集中ゲージの較正を始める")
+    ap.add_argument("--dir-model", default=None, help="direction_cues.py の録音 (data/dir_<日時>) で学習し、脳波で WASD を押す")
+    ap.add_argument("--preset", default=None, help="data/presets/<名前>.json の設定・較正・方向の学習を使う (変更もそこに保存)")
+    ap.add_argument("--no-dir", action="store_true", help="プリセットに方向の学習があっても使わない")
     ap.add_argument("--snapshot", help="(テスト用) --after 秒後に PNG を保存して終了")
     ap.add_argument("--after", type=float, default=30.0)
     a = ap.parse_args()
+    if a.preset:
+        global SETTINGS
+        SETTINGS = ROOT / "data" / "presets" / ("%s.json" % a.preset)
+        if not SETTINGS.exists():
+            print("プリセットがありません:", SETTINGS, flush=True); return 1
+        pr = json.loads(SETTINGS.read_text(encoding="utf-8"))
+        if a.dir_model is None and pr.get("use_dir_model") and pr.get("dir_model") and not a.no_dir:
+            a.dir_model = str(ROOT / pr["dir_model"])
+        print("プリセット: %s (%s)" % (a.preset, pr.get("person", "")), flush=True)
     app = QtWidgets.QApplication.instance() or QtWidgets.QApplication([])
     eeg = None
     if not a.no_eeg:
@@ -618,7 +786,7 @@ def main() -> int:
             eeg = EEGInlet(a.lsl_name)
         except Exception as e:
             print("脳波の電極なしで起動 (噛みしめ・まばたきは使えない):", e, flush=True)
-    win = GyroLook(GyroInlet(a.lsl_name, a.timeout), a.send, a.app, a.tap, a.game_dir, eeg)
+    win = GyroLook(GyroInlet(a.lsl_name, a.timeout), a.send, a.app, a.tap, a.game_dir, eeg, a.dir_model)
     if a.yaw_axis is not None or a.pitch_axis is not None:
         if a.yaw_axis is not None:
             win.cfg.yaw_axis = a.yaw_axis
@@ -631,6 +799,10 @@ def main() -> int:
     def _stop(signum, frame):  # kill (TERM) や Ctrl+C でも、押しっぱなしの左クリックを必ず離す
         if win.attacking:
             win._attack(False, "終了 (signal %d)" % signum)
+        if win.forward:
+            win._forward(False, "終了 (signal %d)" % signum)
+        if win.dir_held:
+            win._dir_key(None)
         win.guide.close()
         app.quit()
     _sig.signal(_sig.SIGTERM, _stop)
@@ -638,6 +810,8 @@ def main() -> int:
     if a.send and not win.md.trusted():
         print("注意: この起動元にはアクセシビリティの許可がありません。送っても無視されます", flush=True)
     win.show()
+    if a.calib_focus_after is not None:
+        QtCore.QTimer.singleShot(int(a.calib_focus_after * 1000), win.start_focus_calib)
     if a.snapshot:
         def snap():
             win.grab().save(a.snapshot); print("saved", a.snapshot, flush=True); win.close()

@@ -55,6 +55,8 @@ class MouseDelta:
         cg.CGEventSetIntegerValueField.argtypes = [ctypes.c_void_p, ctypes.c_uint32, ctypes.c_int64]
         cg.CGEventPost.argtypes = [ctypes.c_uint32, ctypes.c_void_p]
         cg.CGCursorIsVisible.restype = ctypes.c_bool
+        cg.CGEventCreateKeyboardEvent.restype = ctypes.c_void_p
+        cg.CGEventCreateKeyboardEvent.argtypes = [ctypes.c_void_p, ctypes.c_uint16, ctypes.c_bool]
         cf.CFRelease.argtypes = [ctypes.c_void_p]
         self.cg, self.cf = cg, cf
         self.tap = TAPS[tap]
@@ -101,6 +103,12 @@ class MouseDelta:
         """左ボタンを押す / 離す (今のカーソル位置で)。ゲーム中はカーソルが窓の中央に固定されている。"""
         e = self.cg.CGEventCreateMouseEvent(None, kCGEventLeftMouseDown if down else kCGEventLeftMouseUp,
                                             self.cursor(), 0)
+        self.cg.CGEventPost(self.tap, e)
+        self.cf.CFRelease(e)
+
+    def key(self, keycode: int, down: bool) -> None:
+        """キーを押す / 離す (macOS の仮想キーコード。W = 13)。前面のアプリに届く。"""
+        e = self.cg.CGEventCreateKeyboardEvent(None, keycode, down)
         self.cg.CGEventPost(self.tap, e)
         self.cf.CFRelease(e)
 
