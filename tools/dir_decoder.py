@@ -4,7 +4,7 @@
 直近 2.5 秒から 0.5 秒ごとに当てる。当たる率は録音のときで 5 択 約 30% (でたらめなら 20%) なので、
 「操作に反映できるか」の確認用。噛みしめ中・頭を振っている間は当てない。
 
-  python tools/dir_decoder.py data/dir_20261111_1455      # 学習して、ブロックをまたいだ正解率だけ出す
+  python tools/dir_decoder.py data/dir_20261111_1455_sato # 学習して、ブロックをまたいだ正解率だけ出す
 """
 from __future__ import annotations
 

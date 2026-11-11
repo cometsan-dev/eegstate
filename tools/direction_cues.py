@@ -1,6 +1,6 @@
 """前・後ろ・左・右・休み を声で合図し、そのときの Muse の信号を録る (方向の意図が当たるかの実験用)。
 
-  python tools/direction_cues.py                     # 本番: 各 20 回 = 100 試行、4 ブロック (約 9 分)
+  python tools/direction_cues.py --person sato       # 本番: 各 20 回 = 100 試行、4 ブロック (約 9 分)。名前がファイル名に付く
   python tools/direction_cues.py --per-class 2 --lsl-name FakeMuse --quick   # 試験
 
 1 試行の流れ:  ＋ (0.5 秒) → 合図の声と文字 → 3 秒 その方向へ進むつもり → 「ピッ」で止め → 休憩 1〜1.5 秒
@@ -10,9 +10,9 @@
 キー: スペース = 始める / 一時停止 (試行の切れ目で止まる)   f = 全画面   q = やめる (そこまでのデータは残る)
 
 出力 (data/ と logs/ から出さない):
-  data/dir_<日時>_eeg.csv      wall, TP9, AF7, AF8, TP10, AUX      (wall = muselsl の時刻 = time.time())
-  data/dir_<日時>_imu.csv      wall, kind(acc/gyro), x, y, z
-  data/dir_<日時>_events.jsonl 合図・止め・キーの押し離し・ブロック (すべて wall 時刻)
+  data/dir_<日時>_<名前>_eeg.csv      wall, TP9, AF7, AF8, TP10, AUX      (wall = muselsl の時刻 = time.time())
+  data/dir_<日時>_<名前>_imu.csv      wall, kind(acc/gyro), x, y, z
+  data/dir_<日時>_<名前>_events.jsonl 合図・止め・キーの押し離し・ブロック (すべて wall 時刻)
 """
 from __future__ import annotations
 
@@ -219,6 +219,7 @@ def main() -> int:
     ap.add_argument("--blocks", type=int, default=4)
     ap.add_argument("--seed", type=int, default=None)
     ap.add_argument("--quick", action="store_true", help="(試験用) 時間を短くする")
+    ap.add_argument("--person", default="", help="着けている人の名前 (ファイル名と記録に付く。例: sato)")
     ap.add_argument("--tag", default="", help="ファイル名に付ける印")
     ap.add_argument("--autostart", action="store_true", help="(試験用) スペースを押さずに始め、休憩も飛ばす")
     ap.add_argument("--mute", action="store_true", help="(試験用) 声と音を出さない")
@@ -233,12 +234,13 @@ def main() -> int:
     for _ in range(blocks):
         blk = [c for c in CLASSES for _ in range(per_block)]
         rnd.shuffle(blk); schedule += blk
-    stamp = time.strftime("%Y%m%d_%H%M") + (("_" + a.tag) if a.tag else "")
+    stamp = time.strftime("%Y%m%d_%H%M") + (("_" + a.person) if a.person else "") + (("_" + a.tag) if a.tag else "")
     out = ROOT / "data" / ("dir_" + stamp)
     out.parent.mkdir(parents=True, exist_ok=True)
     app = QtWidgets.QApplication.instance() or QtWidgets.QApplication([])
     rec = Recorder(a.lsl_name, out)
     win = CueWindow(rec, Path(str(out) + "_events.jsonl"), schedule, a.quick, blocks)
+    win.log("person", person=a.person or "(未記入)")
     win.show()
     print("記録先:", out, "試行数", len(schedule), flush=True)
     if a.autostart:
