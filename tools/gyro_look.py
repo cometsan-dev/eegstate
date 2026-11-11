@@ -48,7 +48,11 @@ from PyQt6 import QtCore, QtWidgets
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from mc_inputs import DetCfg, Detectors, EEGInlet, FocusMeter, HeadDir  # noqa: E402
-from mouse_delta import MC_COUNTS_PER_DEG, NOHA_GAME_DIR, MouseDelta, Target  # noqa: E402
+if sys.platform == "win32":                       # Windows 版 (tools/win_compat.py)。Mac は今までどおり mouse_delta.py
+    import win_compat  # noqa: E402
+    from win_compat import MC_COUNTS_PER_DEG, NOHA_GAME_DIR, MouseDelta, Target  # noqa: E402
+else:
+    from mouse_delta import MC_COUNTS_PER_DEG, NOHA_GAME_DIR, MouseDelta, Target  # noqa: E402
 
 SETTINGS = ROOT / "data" / "gyro_look.json"
 HIST_S = 10.0
@@ -105,6 +109,9 @@ class Settings:
 
 
 def say(text: str) -> None:
+    if sys.platform == "win32":
+        win_compat.say(text)
+        return
     try:
         subprocess.Popen(["say", "-v", "Kyoko", text])
     except Exception:
@@ -114,7 +121,10 @@ def say(text: str) -> None:
 def disable_app_nap() -> object:
     """macOS の App Nap (後ろに回ったアプリのタイマーを間引く省電力) を止める。
     止めないと、マイクラが前面のあいだ 10 ms ごとの処理が数百 ms〜秒単位に間引かれ、視点がガクガクになる。
-    戻り値 (activity) を持ち続けている間だけ有効。"""
+    戻り値 (activity) を持ち続けている間だけ有効。
+    Windows では、同じ役割の電力調整 (EcoQoS) の停止とタイマー 1 ms を行う (win_compat.disable_throttling)。"""
+    if sys.platform == "win32":
+        return win_compat.disable_throttling()
     if sys.platform != "darwin":
         return None
     try:
@@ -151,7 +161,10 @@ def shape(v: float, lo: float, hi: float) -> float:
 class GyroInlet:
     def __init__(self, name: str, timeout: float):
         import pylsl
-        s = pylsl.resolve_bypred("name='%s' and type='GYRO'" % name, 1, timeout)
+        if sys.platform == "win32":            # muselsl (type=GYRO) と BlueMuse (type=Gyroscope) の両方を探す
+            s = win_compat.resolve_stream(name, "GYRO", timeout)
+        else:
+            s = pylsl.resolve_bypred("name='%s' and type='GYRO'" % name, 1, timeout)
         if not s:
             raise RuntimeError("LSL の GYRO ストリーム (name=%s) が見つかりません。muselsl stream に --gyro を付けて起動" % name)
         self.inlet = pylsl.StreamInlet(s[0], max_chunklen=4)

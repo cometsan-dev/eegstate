@@ -27,7 +27,11 @@ BASE_S = 8.0           # 起動直後にこの秒数で基準を取る (噛み�
 class EEGInlet:
     def __init__(self, name: str, timeout: float = 5.0):
         import pylsl
-        s = pylsl.resolve_bypred("name='%s' and type='EEG'" % name, 1, timeout)
+        if sys.platform == "win32":            # muselsl と BlueMuse の両方を探す (tools/win_compat.py)
+            from win_compat import resolve_stream
+            s = resolve_stream(name, "EEG", timeout)
+        else:
+            s = pylsl.resolve_bypred("name='%s' and type='EEG'" % name, 1, timeout)
         if not s:
             raise RuntimeError("LSL の EEG ストリーム (name=%s) が見つかりません" % name)
         self.inlet = pylsl.StreamInlet(s[0], max_chunklen=12)

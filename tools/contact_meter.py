@@ -62,7 +62,11 @@ def main() -> int:
             if i not in fired and el >= ct:
                 fired.add(i)
                 print(">>> %s" % txt, flush=True)
-                subprocess.Popen(["say", "-v", "Kyoko", txt])
+                if sys.platform == "win32":
+                    from win_compat import say as _say
+                    _say(txt)
+                else:
+                    subprocess.Popen(["say", "-v", "Kyoko", txt])
         c = src.read()
         if c is not None:
             buf = np.vstack([buf, c[0]])[-int(fs * 4):]

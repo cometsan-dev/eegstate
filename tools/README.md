@@ -49,6 +49,7 @@ tools/term.sh muselsl muselsl stream --name Muse-XXXX --acc --gyro   # Terminal.
 | `direction_analyze.py` | 上のデータで、方向がどれだけ当たるかを 脳波 / 眼電 / 筋電 / 頭の動き 別に、ブロックをまたいだ答え合わせと並べ替え検定で出す |
 | `dir_decoder.py` | 学習機: 方向の録音で学習し、いまの脳波 (帯域の強さ) から 前/後ろ/左/右/休み を当てる。`gyro_look.py --dir-model` から使う |
 | `new_preset.py` | 新しい人のプリセットを作る。Muse 本体の設定だけ引き継ぎ、集中ゲージと学習機は空にする |
+| `win_compat.py` | Windows 版の部品 (マウス・キーの送信、前面の窓とゲームフォルダの判定、声、省電力の間引き止め、muselsl/BlueMuse のストリーム探し)。Windows のときだけ自動で使われる。手順は `../WINDOWS.md` |
 | `mouse_delta.py` | カーソル位置を変えずに「マウスが動いた量」だけを送る部品。`--selftest` でカーソルが動かないことを確認、`--test-spin` でマイクラの視点が回るかを確認 |
 
 ```bash

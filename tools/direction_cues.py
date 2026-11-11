@@ -35,6 +35,10 @@ MUTE = False
 def say(text: str) -> None:
     if MUTE:
         return
+    if sys.platform == "win32":
+        from win_compat import say as _say
+        _say(text)
+        return
     try:
         subprocess.Popen(["say", "-v", "Kyoko", text])
     except Exception:
@@ -43,6 +47,10 @@ def say(text: str) -> None:
 
 def beep() -> None:
     if MUTE:
+        return
+    if sys.platform == "win32":
+        from win_compat import beep as _beep
+        _beep()
         return
     try:
         subprocess.Popen(["afplay", "/System/Library/Sounds/Tink.aiff"])
@@ -57,7 +65,11 @@ class Recorder:
         import pylsl
         self.inlets = {}
         for typ, t in (("EEG", 15.0), ("ACC", 3.0), ("GYRO", 3.0)):
-            s = pylsl.resolve_bypred("name='%s' and type='%s'" % (name, typ), 1, t)
+            if sys.platform == "win32":        # muselsl と BlueMuse の両方を探す (tools/win_compat.py)
+                from win_compat import resolve_stream
+                s = resolve_stream(name, typ, t)
+            else:
+                s = pylsl.resolve_bypred("name='%s' and type='%s'" % (name, typ), 1, t)
             if s:
                 self.inlets[typ] = pylsl.StreamInlet(s[0], max_chunklen=12)
             elif typ == "EEG":
