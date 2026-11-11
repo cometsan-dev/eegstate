@@ -7,5 +7,14 @@
  "use_pitch": true,
  "yaw_axis": 2,
  "pitch_axis": 1,
- "counts_per_deg": 6.666666666666667
+ "counts_per_deg": 6.666666666666667,
+ "jaw_attack": true,
+ "blink_level": true,
+ "overlay": true,
+ "jaw_on": 4.0,
+ "jaw_off": 2.5,
+ "focus_forward": true,
+ "focus_rest": -0.35976838012539336,
+ "focus_focus": -0.9280246641238222,
+ "focus_d": -1.14
 }

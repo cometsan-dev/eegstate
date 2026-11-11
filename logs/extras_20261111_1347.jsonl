@@ -1210,3 +1210,189 @@
 {"wall": 1794377769.1342778, "event": "eyes", "alpha_z": 1.73}
 {"wall": 1794377769.234267, "event": "shake", "axis": "z", "peak": 111}
 {"wall": 1794377771.335618, "event": "eyes_open", "alpha_z": -0.14}
+{"wall": 1794377779.336258, "event": "shake", "axis": "z", "peak": 100}
+{"wall": 1794377779.634788, "event": "brow", "front": 5.0, "ears": 1.4}
+{"wall": 1794377780.836421, "event": "brow", "front": 4.6, "ears": 2.0}
+{"wall": 1794377797.836452, "event": "roll", "axis": "x", "peak": 67}
+{"wall": 1794377804.2362869, "event": "jaw_R", "tp9": 1.4, "tp10": 5.3}
+{"wall": 1794377807.03547, "event": "jaw_R", "tp9": 1.8, "tp10": 7.7}
+{"wall": 1794377808.3348238, "event": "jaw_R", "tp9": 1.3, "tp10": 5.8}
+{"wall": 1794377810.136024, "event": "jaw_R", "tp9": 1.0, "tp10": 4.4}
+{"wall": 1794377811.334492, "event": "jaw_R", "tp9": 1.1, "tp10": 4.8}
+{"wall": 1794377812.5350552, "event": "jaw_R", "tp9": 1.1, "tp10": 5.0}
+{"wall": 1794377816.235175, "event": "jaw_R", "tp9": 1.6, "tp10": 6.7}
+{"wall": 1794377817.434597, "event": "jaw_R", "tp9": 1.1, "tp10": 4.6}
+{"wall": 1794377824.636301, "event": "jaw_R", "tp9": 1.7, "tp10": 6.5}
+{"wall": 1794377843.935495, "event": "eyes", "alpha_z": 1.57}
+{"wall": 1794377845.2366788, "event": "eyes_open", "alpha_z": -0.53}
+{"wall": 1794377847.435216, "event": "shake", "axis": "z", "peak": 168}
+{"wall": 1794377849.835076, "event": "brow", "front": 5.4, "ears": 1.7}
+{"wall": 1794377850.034712, "event": "shake", "axis": "z", "peak": 134}
+{"wall": 1794377852.5358799, "event": "shake", "axis": "z", "peak": 100}
+{"wall": 1794377852.918259, "event": "nod", "axis": "y", "peak": 113}
+{"wall": 1794377873.538126, "event": "jaw_R", "tp9": 1.8, "tp10": 7.0}
+{"wall": 1794377876.8353422, "event": "jaw_R", "tp9": 0.5, "tp10": 6.3}
+{"wall": 1794377882.035739, "event": "jaw_R", "tp9": 0.5, "tp10": 6.6}
+{"wall": 1794377887.536576, "event": "jaw_R", "tp9": 2.7, "tp10": 7.3}
+{"wall": 1794377894.035819, "event": "nod", "axis": "y", "peak": 72}
+{"wall": 1794377894.436609, "event": "brow", "front": 4.2, "ears": 1.6}
+{"wall": 1794377895.935097, "event": "brow", "front": 6.9, "ears": 1.9}
+{"wall": 1794377896.7358541, "event": "nod", "axis": "y", "peak": 219}
+{"wall": 1794377897.3357701, "event": "brow", "front": 5.8, "ears": 1.8}
+{"wall": 1794377898.634776, "event": "brow", "front": 4.8, "ears": 1.6}
+{"wall": 1794377898.836746, "event": "shake", "axis": "z", "peak": 232}
+{"wall": 1794377908.1356978, "event": "shake", "axis": "z", "peak": 86}
+{"wall": 1794377915.301945, "event": "shake", "axis": "z", "peak": 172}
+{"wall": 1794377916.650856, "event": "jaw_R", "tp9": 1.4, "tp10": 4.4}
+{"wall": 1794377918.036609, "event": "jaw_R", "tp9": 1.3, "tp10": 4.4}
+{"wall": 1794377919.635831, "event": "jaw_R", "tp9": 1.5, "tp10": 4.9}
+{"wall": 1794377921.437212, "event": "nod", "axis": "y", "peak": 82}
+{"wall": 1794377924.036646, "event": "jaw_R", "tp9": 1.4, "tp10": 4.9}
+{"wall": 1794377925.136496, "event": "jaw_R", "tp9": 1.4, "tp10": 4.9}
+{"wall": 1794377927.536035, "event": "jaw_R", "tp9": 1.5, "tp10": 5.3}
+{"wall": 1794377928.837098, "event": "jaw_R", "tp9": 1.2, "tp10": 4.4}
+{"wall": 1794377930.438022, "event": "shake", "axis": "z", "peak": 106}
+{"wall": 1794377930.937085, "event": "jaw_R", "tp9": 2.0, "tp10": 4.4}
+{"wall": 1794377932.25372, "event": "jaw_R", "tp9": 1.4, "tp10": 4.5}
+{"wall": 1794377938.436064, "event": "jaw_R", "tp9": 0.9, "tp10": 4.9}
+{"wall": 1794377940.335954, "event": "jaw_R", "tp9": 1.1, "tp10": 5.6}
+{"wall": 1794377942.938454, "event": "jaw_R", "tp9": 1.9, "tp10": 6.4}
+{"wall": 1794377961.836622, "event": "jaw_R", "tp9": 2.1, "tp10": 10.3}
+{"wall": 1794377972.037241, "event": "jaw_R", "tp9": 1.3, "tp10": 4.6}
+{"wall": 1794377976.092133, "event": "jaw_R", "tp9": 1.4, "tp10": 5.0}
+{"wall": 1794377977.236711, "event": "jaw_R", "tp9": 1.6, "tp10": 5.4}
+{"wall": 1794377978.248859, "event": "jaw_R", "tp9": 2.2, "tp10": 7.4}
+{"wall": 1794377994.83618, "event": "jaw_R", "tp9": 2.9, "tp10": 9.4}
+{"wall": 1794378015.637877, "event": "shake", "axis": "z", "peak": 86}
+{"wall": 1794378018.137172, "event": "shake", "axis": "z", "peak": 118}
+{"wall": 1794378018.937407, "event": "nod", "axis": "y", "peak": 104}
+{"wall": 1794378020.6382358, "event": "shake", "axis": "z", "peak": 189}
+{"wall": 1794378022.1376011, "event": "jaw_R", "tp9": 1.7, "tp10": 5.5}
+{"wall": 1794378032.338179, "event": "shake", "axis": "z", "peak": 155}
+{"wall": 1794378033.8632572, "event": "eyes", "alpha_z": 2.44}
+{"wall": 1794378037.0375218, "event": "eyes_open", "alpha_z": -0.65}
+{"wall": 1794378047.936486, "event": "eyes", "alpha_z": 2.3}
+{"wall": 1794378063.136479, "event": "eyes_open", "alpha_z": -0.08}
+{"wall": 1794378071.538916, "event": "eyes", "alpha_z": 2.37}
+{"wall": 1794378082.677956, "event": "eyes_open", "alpha_z": -3.39}
+{"wall": 1794378093.022485, "event": "jaw_R", "tp9": 1.5, "tp10": 4.7}
+{"wall": 1794378103.6379468, "event": "jaw_R", "tp9": 1.9, "tp10": 6.7}
+{"wall": 1794378104.9378471, "event": "jaw_R", "tp9": 2.6, "tp10": 8.8}
+{"wall": 1794378106.1380532, "event": "jaw_R", "tp9": 1.6, "tp10": 5.6}
+{"wall": 1794378108.436765, "event": "jaw_R", "tp9": 2.0, "tp10": 6.6}
+{"wall": 1794378111.736767, "event": "jaw_R", "tp9": 1.4, "tp10": 4.8}
+{"wall": 1794378114.237256, "event": "jaw_R", "tp9": 2.4, "tp10": 8.1}
+{"wall": 1794378120.0376089, "event": "eyes", "alpha_z": 2.43}
+{"wall": 1794378127.337342, "event": "eyes_open", "alpha_z": 0.69}
+{"wall": 1794378129.138519, "event": "jaw_R", "tp9": 1.1, "tp10": 4.0}
+{"wall": 1794378130.638379, "event": "jaw_R", "tp9": 1.3, "tp10": 4.4}
+{"wall": 1794378147.138462, "event": "jaw_R", "tp9": 1.4, "tp10": 5.0}
+{"wall": 1794378151.537385, "event": "jaw_R", "tp9": 1.4, "tp10": 4.8}
+{"wall": 1794378152.738563, "event": "jaw_R", "tp9": 2.3, "tp10": 8.0}
+{"wall": 1794378157.5383198, "event": "jaw_R", "tp9": 1.7, "tp10": 5.6}
+{"wall": 1794378168.2377548, "event": "jaw_R", "tp9": 1.5, "tp10": 5.0}
+{"wall": 1794378175.839186, "event": "jaw_R", "tp9": 2.9, "tp10": 9.3}
+{"wall": 1794378185.0390148, "event": "eyes", "alpha_z": 1.6}
+{"wall": 1794378197.437938, "event": "eyes_open", "alpha_z": -2.51}
+{"wall": 1794378201.938515, "event": "eyes", "alpha_z": 2.52}
+{"wall": 1794378207.037819, "event": "eyes_open", "alpha_z": -1.2}
+{"wall": 1794378216.2382898, "event": "eyes", "alpha_z": 1.94}
+{"wall": 1794378222.038, "event": "eyes_open", "alpha_z": -1.4}
+{"wall": 1794378228.838588, "event": "eyes", "alpha_z": 2.72}
+{"wall": 1794378240.391466, "event": "eyes_open", "alpha_z": -0.64}
+{"wall": 1794378284.639743, "event": "jaw_R", "tp9": 1.5, "tp10": 5.6}
+{"wall": 1794378287.6396842, "event": "jaw_R", "tp9": 1.3, "tp10": 4.2}
+{"wall": 1794378289.239732, "event": "jaw_R", "tp9": 1.9, "tp10": 6.7}
+{"wall": 1794378298.140585, "event": "jaw_R", "tp9": 1.2, "tp10": 4.1}
+{"wall": 1794378303.63986, "event": "jaw_R", "tp9": 1.3, "tp10": 4.4}
+{"wall": 1794378306.2402382, "event": "jaw_R", "tp9": 1.6, "tp10": 5.5}
+{"wall": 1794378309.740999, "event": "jaw_R", "tp9": 1.6, "tp10": 5.4}
+{"wall": 1794378315.640674, "event": "jaw_R", "tp9": 1.4, "tp10": 5.1}
+{"wall": 1794378325.004682, "event": "eyes", "alpha_z": 2.23}
+{"wall": 1794378332.523409, "event": "eyes_open", "alpha_z": 0.27}
+{"wall": 1794378341.4571662, "event": "jaw_R", "tp9": 1.2, "tp10": 4.1}
+{"wall": 1794378344.933596, "event": "jaw_R", "tp9": 1.4, "tp10": 4.6}
+{"wall": 1794378351.204062, "event": "eyes", "alpha_z": 2.65}
+{"wall": 1794378354.738136, "event": "eyes_open", "alpha_z": 0.19}
+{"wall": 1794378356.3673248, "event": "jaw_R", "tp9": 1.5, "tp10": 5.3}
+{"wall": 1794378358.609666, "event": "jaw_R", "tp9": 2.8, "tp10": 9.7}
+{"wall": 1794378364.232399, "event": "jaw_R", "tp9": 1.7, "tp10": 6.1}
+{"wall": 1794378370.859705, "event": "eyes", "alpha_z": 1.76}
+{"wall": 1794378374.577585, "event": "shake", "axis": "z", "peak": 162}
+{"wall": 1794378376.233927, "event": "nod", "axis": "y", "peak": 85}
+{"wall": 1794378377.2656078, "event": "jaw_R", "tp9": 2.1, "tp10": 7.4}
+{"wall": 1794378378.020301, "event": "eyes_open", "alpha_z": -0.48}
+{"wall": 1794378379.540849, "event": "jaw_R", "tp9": 2.9, "tp10": 9.1}
+{"wall": 1794378392.140578, "event": "jaw_R", "tp9": 2.2, "tp10": 7.7}
+{"wall": 1794378399.340927, "event": "shake", "axis": "z", "peak": 75}
+{"wall": 1794378399.940814, "event": "jaw_R", "tp9": 1.0, "tp10": 14.5}
+{"wall": 1794378406.541367, "event": "eyes", "alpha_z": 3.08}
+{"wall": 1794378408.641644, "event": "eyes_open", "alpha_z": -0.77}
+{"wall": 1794378411.009517, "event": "eyes", "alpha_z": 1.8}
+{"wall": 1794378413.9807842, "event": "eyes_open", "alpha_z": -0.1}
+{"wall": 1794378420.8665621, "event": "shake", "axis": "z", "peak": 139}
+{"wall": 1794378422.88352, "event": "nod", "axis": "y", "peak": 60}
+{"wall": 1794378440.66023, "event": "jaw_R", "tp9": 1.6, "tp10": 5.8}
+{"wall": 1794378462.265686, "event": "jaw_R", "tp9": 2.8, "tp10": 9.5}
+{"wall": 1794378468.210173, "event": "eyes", "alpha_z": 2.03}
+{"wall": 1794378474.138657, "event": "eyes_open", "alpha_z": -0.03}
+{"wall": 1794378486.359672, "event": "jaw_R", "tp9": 1.9, "tp10": 6.3}
+{"wall": 1794378488.0054772, "event": "shake", "axis": "z", "peak": 138}
+{"wall": 1794378546.706767, "event": "jaw_R", "tp9": 2.2, "tp10": 7.1}
+{"wall": 1794378569.842529, "event": "eyes", "alpha_z": 2.05}
+{"wall": 1794378573.676637, "event": "eyes_open", "alpha_z": 0.01}
+{"wall": 1794378610.63997, "event": "jaw_R", "tp9": 1.7, "tp10": 6.2}
+{"wall": 1794378619.749931, "event": "jaw_R", "tp9": 3.4, "tp10": 10.8}
+{"wall": 1794378631.243785, "event": "eyes", "alpha_z": 3.21}
+{"wall": 1794378635.0080059, "event": "eyes_open", "alpha_z": -0.35}
+{"wall": 1794378649.809429, "event": "eyes", "alpha_z": 1.67}
+{"wall": 1794378650.170469, "event": "jaw_R", "tp9": 1.7, "tp10": 5.6}
+{"wall": 1794378655.342528, "event": "eyes_open", "alpha_z": -0.23}
+{"wall": 1794378656.742652, "event": "jaw_R", "tp9": 0.5, "tp10": 19.7}
+{"wall": 1794378660.8423, "event": "jaw_L", "tp9": 6.0, "tp10": 2.7}
+{"wall": 1794378662.042402, "event": "jaw_L", "tp9": 5.8, "tp10": 2.6}
+{"wall": 1794378667.1426492, "event": "brow", "front": 4.5, "ears": 0.9}
+{"wall": 1794378669.9425778, "event": "brow", "front": 7.6, "ears": 2.6}
+{"wall": 1794378671.1430779, "event": "brow", "front": 7.5, "ears": 1.9}
+{"wall": 1794378671.4426932, "event": "jaw_B", "tp9": 4.5, "tp10": 2.7}
+{"wall": 1794378671.742672, "event": "nod", "axis": "y", "peak": 97}
+{"wall": 1794378672.743201, "event": "jaw_B", "tp9": 6.3, "tp10": 7.1}
+{"wall": 1794378672.843007, "event": "brow", "front": 36.5, "ears": 1.5}
+{"wall": 1794378673.1427011, "event": "jaw_R", "tp9": 4.8, "tp10": 18.1}
+{"wall": 1794378676.942084, "event": "jaw_L", "tp9": 7.9, "tp10": 0.2}
+{"wall": 1794378678.543361, "event": "brow", "front": 35.7, "ears": 15.6}
+{"wall": 1794378680.042739, "event": "brow", "front": 43.0, "ears": 13.9}
+{"wall": 1794378681.3427432, "event": "shake", "axis": "z", "peak": 103}
+{"wall": 1794378681.64342, "event": "brow", "front": 36.7, "ears": 16.4}
+{"wall": 1794378681.643612, "event": "roll", "axis": "x", "peak": 165}
+{"wall": 1794378682.4427688, "event": "nod", "axis": "y", "peak": 235}
+{"wall": 1794378682.842658, "event": "brow", "front": 42.5, "ears": 11.0}
+{"wall": 1794378683.942909, "event": "shake", "axis": "z", "peak": 219}
+{"wall": 1794378684.242626, "event": "jaw_L", "tp9": 9.8, "tp10": 0.4}
+{"wall": 1794378684.9427378, "event": "brow", "front": 38.3, "ears": 14.7}
+{"wall": 1794378686.042615, "event": "jaw_B", "tp9": 8.5, "tp10": 13.9}
+{"wall": 1794378686.542527, "event": "roll", "axis": "x", "peak": 214}
+{"wall": 1794378687.0429618, "event": "nod", "axis": "y", "peak": 95}
+{"wall": 1794378688.042729, "event": "brow", "front": 32.7, "ears": 13.0}
+{"wall": 1794378689.043932, "event": "shake", "axis": "z", "peak": 73}
+{"wall": 1794378689.94271, "event": "brow", "front": 25.1, "ears": 5.1}
+{"wall": 1794378691.5427341, "event": "brow", "front": 31.3, "ears": 12.9}
+{"wall": 1794378693.3442, "event": "roll", "axis": "x", "peak": 132}
+{"wall": 1794378693.743554, "event": "nod", "axis": "y", "peak": 166}
+{"wall": 1794378694.0427148, "event": "brow", "front": 19.8, "ears": 4.1}
+{"wall": 1794378695.943427, "event": "roll", "axis": "x", "peak": 110}
+{"wall": 1794378696.042817, "event": "brow", "front": 36.7, "ears": 10.8}
+{"wall": 1794378697.442824, "event": "shake", "axis": "z", "peak": 247}
+{"wall": 1794378697.943656, "event": "brow", "front": 56.0, "ears": 12.9}
+{"wall": 1794378698.944638, "event": "roll", "axis": "x", "peak": 217}
+{"wall": 1794378699.743453, "event": "brow", "front": 42.2, "ears": 9.7}
+{"wall": 1794378699.942752, "event": "shake", "axis": "z", "peak": 238}
+{"wall": 1794378700.0427468, "event": "nod", "axis": "y", "peak": 194}
+{"wall": 1794378700.742462, "event": "brow", "front": 21.5, "ears": 10.2}
+{"wall": 1794378702.1429288, "event": "jaw_L", "tp9": 5.8, "tp10": 0.4}
+{"wall": 1794378702.5424771, "event": "shake", "axis": "z", "peak": 247}
+{"wall": 1794378703.2429361, "event": "brow", "front": 45.6, "ears": 15.7}
+{"wall": 1794378704.143266, "event": "roll", "axis": "x", "peak": 234}
+{"wall": 1794378704.44321, "event": "brow", "front": 52.5, "ears": 16.3}
+{"wall": 1794378705.142426, "event": "shake", "axis": "z", "peak": 195}
+{"wall": 1794378705.543455, "event": "brow", "front": 76.0, "ears": 6.7}

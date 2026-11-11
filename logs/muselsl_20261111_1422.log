@@ -9,3 +9,4 @@ INFO:muselsl.muse:Connecting to Muse-D7C4: 49692850-C4CC-A077-88B2-A09EE6DA1A6F.
 Connected.
 Streaming EEG ACC GYRO...
 INFO:muselsl.muse:Control message: {"rc":0}
+Disconnected.

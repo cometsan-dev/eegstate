@@ -1,0 +1,34 @@
+{
+ "name": "owner",
+ "person": "オーナー (2026-11-11 はオーナーしか着けていない)",
+ "created": "2026-11-11",
+ "device": "Muse 2016 (MU-02) Muse-D7C4、中古",
+ "notes": [
+  "ジャイロ: この Muse は左右・上下とも符号が逆 (flip_yaw / flip_pitch = true)",
+  "集中ゲージ: 15:22 の較正。暗算で値が下がるタイプ (ぼんやり -0.360 / 暗算 -0.928、差/ばらつき 1.14)",
+  "方向: data/dir_20261111_1455 (前/後ろ/左/右/休み 各 20 回) で学習。脳波だけでブロックをまたいだ正解率 31% (でたらめ 20%)",
+  "筋電の基準は起動のたびに取り直す (付け直すと電極の接触が変わるため、ここには残さない)"
+ ],
+ "dir_model": "data/dir_20261111_1455",
+ "use_dir_model": true,
+ "settings": {
+  "lo": 20.0,
+  "hi": 200.0,
+  "gain": 4.0,
+  "flip_yaw": true,
+  "flip_pitch": true,
+  "use_pitch": true,
+  "yaw_axis": 2,
+  "pitch_axis": 1,
+  "counts_per_deg": 6.666666666666667,
+  "jaw_attack": true,
+  "blink_level": true,
+  "overlay": true,
+  "jaw_on": 4.0,
+  "jaw_off": 2.5,
+  "focus_forward": true,
+  "focus_rest": -0.35976838012539336,
+  "focus_focus": -0.9280246641238222,
+  "focus_d": -1.14
+ }
+}
