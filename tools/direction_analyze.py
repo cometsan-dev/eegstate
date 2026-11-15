@@ -53,7 +53,8 @@ def load(prefix: str):
 
 
 def preprocess(t, x):
-    fs = (len(t) - 1) / (t[-1] - t[0])
+    d = np.diff(t)
+    fs = 1.0 / float(np.median(d[d > 0])) if np.any(d > 0) else 256.0   # 録音をつないだ時の空き時間に引きずられないよう中央値で
     fs = 256.0 if abs(fs - 256) < 5 else fs
     n = signal.tf2sos(*signal.iirnotch(50.0, 30.0, fs=fs))
     xn = signal.sosfiltfilt(n, x - np.median(x, axis=0), axis=0)
