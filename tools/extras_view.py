@@ -58,6 +58,10 @@ MUTE = False
 def say(text: str) -> None:
     if MUTE:
         return
+    if sys.platform == "win32":            # Windows の日本語音声 (tools/win_compat.py)。Mac は下の say のまま
+        from win_compat import say as _say
+        _say(text)
+        return
     try:
         subprocess.Popen(["say", "-v", "Kyoko", text])
     except Exception:
@@ -80,7 +84,11 @@ class Inlets:
         self.idx = [labels.index(c) for c in CH] if all(c in labels for c in CH) else [0, 1, 2, 3]
 
     def _open(self, name, typ, timeout, required=False):
-        s = self.pylsl.resolve_bypred("name='%s' and type='%s'" % (name, typ), 1, timeout)
+        if sys.platform == "win32":        # muselsl と BlueMuse の両方を探す (tools/win_compat.py)
+            from win_compat import resolve_stream
+            s = resolve_stream(name, typ, timeout)
+        else:
+            s = self.pylsl.resolve_bypred("name='%s' and type='%s'" % (name, typ), 1, timeout)
         if not s:
             if required:
                 raise RuntimeError("LSL の %s ストリーム (name=%s) が見つかりません" % (typ, name))
