@@ -1,0 +1,59 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261115235833
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_check_channels.ps1
+プロセス ID: 31016
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\check_channels_20261115_235833.log
+== 1) LSL streams (EEG / ACC / GYRO) ==
+2026-11-15 23:58:33.690 (   0.013s) [        EBCE848C]      netinterfaces.cpp:36    INFO| netif '{7DD9B3B4-B33D-4885-935D-A5A8C67BAFF8}' (status: 1, multicast: 1
+2026-11-15 23:58:33.690 (   0.013s) [        EBCE848C]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 40
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:36    INFO| netif '{F1A96842-ECB0-4168-859D-00736E8A9E87}' (status: 1, multicast: 1
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 64
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:36    INFO| netif '{3C1100B9-E112-483F-81FF-13EFEBACAEE7}' (status: 1, multicast: 1
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 8
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:36    INFO| netif '{733AB7E6-FA60-41EE-B2AB-9A1B017F2B7D}' (status: 2, multicast: 1
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:36    INFO| netif '{7E5FBFFF-B5F8-4F83-ACB9-C6559CF0A31D}' (status: 2, multicast: 1
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:36    INFO| netif '{3C6FDE1F-7976-4072-9F99-DBC0124C535A}' (status: 1, multicast: 1
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:36    INFO| netif '{5710E772-BA40-4265-8259-68B84EA77332}' (status: 2, multicast: 1
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:36    INFO| netif '{5EB807DA-E5A9-11EE-B796-806E6F6E6963}' (status: 1, multicast: 1
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-11-15 23:58:33.691 (   0.013s) [        EBCE848C]         api_config.cpp:128   INFO| Loaded default config
+LSL streams found: 0
+
+6 s measurement:
+== 2) EEG quality (10 s, sit still, eyes open) ==
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:36    INFO| netif '{7DD9B3B4-B33D-4885-935D-A5A8C67BAFF8}' (status: 1, multicast: 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 40
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:36    INFO| netif '{F1A96842-ECB0-4168-859D-00736E8A9E87}' (status: 1, multicast: 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 64
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:36    INFO| netif '{3C1100B9-E112-483F-81FF-13EFEBACAEE7}' (status: 1, multicast: 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 8
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:36    INFO| netif '{733AB7E6-FA60-41EE-B2AB-9A1B017F2B7D}' (status: 2, multicast: 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:36    INFO| netif '{7E5FBFFF-B5F8-4F83-ACB9-C6559CF0A31D}' (status: 2, multicast: 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:36    INFO| netif '{3C6FDE1F-7976-4072-9F99-DBC0124C535A}' (status: 1, multicast: 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:36    INFO| netif '{5710E772-BA40-4265-8259-68B84EA77332}' (status: 2, multicast: 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:36    INFO| netif '{5EB807DA-E5A9-11EE-B796-806E6F6E6963}' (status: 1, multicast: 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-11-15 23:58:44.400 (   0.015s) [        E4132009]         api_config.cpp:128   INFO| Loaded default config
+接続中...
+エラー: LSL の EEG ストリームが見つかりません。先に BlueMuse で Start streaming するか、`muselsl stream` を起動してください。
+CHECK_DONE
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261115235859
+**********************

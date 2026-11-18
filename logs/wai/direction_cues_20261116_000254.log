@@ -1,0 +1,83 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261116000254
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_record_wai.ps1
+プロセス ID: 23512
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\direction_cues_20261116_000254.log
+== Direction recording for wai (about 9 min). Press SPACE in the window to start. ==
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:36    INFO| netif '{7DD9B3B4-B33D-4885-935D-A5A8C67BAFF8}' (status: 1, multicast: 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 40
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:36    INFO| netif '{F1A96842-ECB0-4168-859D-00736E8A9E87}' (status: 1, multicast: 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 64
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:36    INFO| netif '{3C1100B9-E112-483F-81FF-13EFEBACAEE7}' (status: 1, multicast: 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 8
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:36    INFO| netif '{733AB7E6-FA60-41EE-B2AB-9A1B017F2B7D}' (status: 2, multicast: 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:36    INFO| netif '{7E5FBFFF-B5F8-4F83-ACB9-C6559CF0A31D}' (status: 2, multicast: 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:36    INFO| netif '{3C6FDE1F-7976-4072-9F99-DBC0124C535A}' (status: 1, multicast: 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:36    INFO| netif '{5710E772-BA40-4265-8259-68B84EA77332}' (status: 2, multicast: 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:36    INFO| netif '{5EB807DA-E5A9-11EE-B796-806E6F6E6963}' (status: 1, multicast: 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-11-16 00:02:54.956 (   0.148s) [        BC7C5315]         api_config.cpp:128   INFO| Loaded default config
+2026-11-16 00:02:54.960 (   0.151s) [        BC7C5315]             common.cpp:82    INFO| git:a497f3c36d6cc0938fc46a850b17a82c478b20bc/branch:refs/tags/v1.18.0.b7/build:Release/compiler:MSVC-19.29.30159.0/link:SHARED
+記録先: C:\Users\itigo\eegstate-main\data\dir_20261116_0002_wai 試行数 100
+== Analyze data/dir_20261116_0002_wai ==
+データ: data/dir_20261116_0002_wai  (fs 256.0 Hz, 試行 100, ブロック 4)
+試行ごとの混ざり: まばたき 14 / 筋電 2 / 頭の動き 1 / どれも無し 86
+キー: 合図どおり押せた 79 / 80、合図から押すまで 中央値 0.59 秒
+
+正解率 (クラスごとの平均) / でたらめの場合 / p 値 / 試行数   ※ p < 0.05 で「偶然ではなさそう」
+■ 5 択 (4 方向 + 休み)
+   脳波                20.0% / 20.0% / p=0.542 / 100
+   脳波 (混ざり除く)        24.2% / 20.0% / p=0.159 / 86
+   眼電                27.0% / 20.0% / p=0.040 / 100  ← 偶然より当たっている
+   筋電                17.0% / 20.0% / p=0.726 / 100
+   頭の動き              23.0% / 20.0% / p=0.249 / 100
+   全部                17.0% / 20.0% / p=0.826 / 100
+■ 4 方向
+   脳波                26.2% / 25.0% / p=0.393 / 80
+   脳波 (混ざり除く)        31.1% / 25.0% / p=0.134 / 70
+   眼電                30.0% / 25.0% / p=0.179 / 80
+   筋電                17.5% / 25.0% / p=0.990 / 80
+   頭の動き              30.0% / 25.0% / p=0.174 / 80
+   全部                23.8% / 25.0% / p=0.632 / 80
+■ 左 か 右
+   脳波                40.0% / 50.0% / p=0.876 / 40
+   脳波 (混ざり除く)        62.7% / 50.0% / p=0.100 / 32
+   眼電                45.0% / 50.0% / p=0.766 / 40
+   筋電                50.0% / 50.0% / p=0.557 / 40
+   頭の動き              55.0% / 50.0% / p=0.318 / 40
+   全部                50.0% / 50.0% / p=0.552 / 40
+■ 前 か 後ろ
+   脳波                40.0% / 50.0% / p=0.920 / 40
+   脳波 (混ざり除く)        36.4% / 50.0% / p=0.960 / 38
+   眼電                52.5% / 50.0% / p=0.453 / 40
+   筋電                32.5% / 50.0% / p=1.000 / 40
+   頭の動き              52.5% / 50.0% / p=0.478 / 40
+   全部                40.0% / 50.0% / p=0.930 / 40
+■ 動く か 休み
+   脳波                47.5% / 50.0% / p=0.950 / 100
+   脳波 (混ざり除く)        50.5% / 50.0% / p=0.308 / 86
+   眼電                49.4% / 50.0% / p=0.721 / 100
+   筋電                50.0% / 50.0% / p=0.612 / 100
+   頭の動き              53.1% / 50.0% / p=0.144 / 100
+   全部                47.5% / 50.0% / p=0.786 / 100
+書き出し: C:\Users\itigo\eegstate-main\logs\dir_20261116_0002_wai\analysis.txt
+RECORD_DONE
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261116001303
+**********************

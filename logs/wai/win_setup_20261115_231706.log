@@ -1,0 +1,69 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261115231706
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_setup.ps1
+プロセス ID: 38536
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\win_setup_20261115_231706.log
+== Noha Windows setup ==
+py.exe : No suitable Python runtime found
+発生場所 C:\Users\itigo\eegstate-main\tools\win_setup.ps1:6 文字:5
++     & py "-$v" -c "import sys; print(sys.version)" 2>$null
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (No suitable Python runtime found:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Pass --list (-0) to see all detected environments on your machine
+or set environment variable PYLAUNCHER_ALLOW_INSTALL to use winget
+or open the Microsoft Store to the requested version.
+
+3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+python: py -3.11
+
+Requirement already satisfied: pip in c:\users\itigo\eegstate-main\.venv\lib\site-packages (24.0)
+Collecting pip
+  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 3.5 MB/s eta 0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 24.0
+    Uninstalling pip-24.0:
+      Successfully uninstalled pip-24.0
+Successfully installed pip-26.3
+Downloading pyqt6_qt6-6.12.0-py3-none-win_amd64.whl (79.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.7/79.7 MB 11.9 MB/s  0:00:06
+Downloading pyqt6_sip-13.13.1-cp311-cp311-win_amd64.whl (54 kB)
+Downloading pylsl-1.18.7-py3-none-win_amd64.whl (340 kB)
+Using cached psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Downloading narwhals-2.28.0-py3-none-any.whl (490 kB)
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Installing collected packages: PyQt6-Qt6, tibs, threadpoolctl, PyQt6-sip, psutil, numpy, narwhals, colorama, cloudpickle
+, bitarray, scipy, pyqtgraph, PyQt6, pylsl, joblib, bitstring, scikit-learn
+Successfully installed PyQt6-6.12.1 PyQt6-Qt6-6.12.0 PyQt6-sip-13.13.1 bitarray-3.12.3 bitstring-4.4.0 cloudpickle-3.1.2
+ colorama-0.4.6 joblib-1.6.0 narwhals-2.28.0 numpy-2.4.6 psutil-7.2.2 pylsl-1.18.7 pyqtgraph-0.14.0 scikit-learn-1.9.1 s
+cipy-1.17.1 threadpoolctl-3.8.0 tibs-0.5.7
+
+
+== check ==
+
+
+
+SETUP_DONE
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261115232418
+**********************

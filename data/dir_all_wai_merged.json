@@ -1,0 +1,11 @@
+{
+ "out": "/tmp/wa/data/dir_all_wai",
+ "sessions": [
+  "dir_20261115_2340_wai",
+  "dir_20261116_0002_wai"
+ ],
+ "blocks": 8,
+ "eeg_rows": 265500,
+ "imu_rows": 108960,
+ "events": 738
+}

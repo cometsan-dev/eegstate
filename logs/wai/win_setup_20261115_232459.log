@@ -1,0 +1,101 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261115232459
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_setup.ps1
+プロセス ID: 14504
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\win_setup_20261115_232459.log
+== Noha Windows setup ==
+py.exe : No suitable Python runtime found
+発生場所 C:\Users\itigo\eegstate-main\tools\win_setup.ps1:6 文字:5
++     & py "-$v" -c "import sys; print(sys.version)" 2>$null
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (No suitable Python runtime found:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Pass --list (-0) to see all detected environments on your machine
+or set environment variable PYLAUNCHER_ALLOW_INSTALL to use winget
+or open the Microsoft Store to the requested version.
+
+3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]
+python: py -3.11
+Requirement already satisfied: pip in .\.venv\Lib\site-packages (26.3)
+Requirement already satisfied: numpy>=1.24 in .\.venv\Lib\site-packages (from -r requirements.txt (line 1)) (2.4.6)
+Requirement already satisfied: scipy>=1.10 in .\.venv\Lib\site-packages (from -r requirements.txt (line 2)) (1.17.1)
+Requirement already satisfied: scikit-learn>=1.3 in .\.venv\Lib\site-packages (from -r requirements.txt (line 3)) (1.9.1)
+Requirement already satisfied: joblib>=1.3 in .\.venv\Lib\site-packages (from -r requirements.txt (line 4)) (1.6.0)
+Requirement already satisfied: pyqtgraph>=0.13 in .\.venv\Lib\site-packages (from -r requirements.txt (line 5)) (0.14.0)
+Requirement already satisfied: PyQt6>=6.5 in .\.venv\Lib\site-packages (from -r requirements.txt (line 6)) (6.12.1)
+Requirement already satisfied: pylsl>=1.16 in .\.venv\Lib\site-packages (from -r requirements.txt (line 8)) (1.18.7)
+Requirement already satisfied: bitstring<5 in .\.venv\Lib\site-packages (from -r requirements.txt (line 10)) (4.4.0)
+Requirement already satisfied: psutil>=5.9 in .\.venv\Lib\site-packages (from -r requirements.txt (line 12)) (7.2.2)
+Requirement already satisfied: bitarray<4.0,>=3.0.0 in .\.venv\Lib\site-packages (from bitstring<5->-r requirements.txt (line 10)) (3.12.3)
+Requirement already satisfied: tibs<0.6,>=0.5.6 in .\.venv\Lib\site-packages (from bitstring<5->-r requirements.txt (line 10)) (0.5.7)
+Requirement already satisfied: narwhals>=2.0.1 in .\.venv\Lib\site-packages (from scikit-learn>=1.3->-r requirements.txt (line 3)) (2.28.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in .\.venv\Lib\site-packages (from scikit-learn>=1.3->-r requirements.txt (line 3)) (3.8.0)
+Requirement already satisfied: cloudpickle>=3.0 in .\.venv\Lib\site-packages (from joblib>=1.3->-r requirements.txt (line 4)) (3.1.2)
+Requirement already satisfied: colorama in .\.venv\Lib\site-packages (from pyqtgraph>=0.13->-r requirements.txt (line 5)) (0.4.6)
+Requirement already satisfied: PyQt6-sip<14,>=13.13 in .\.venv\Lib\site-packages (from PyQt6>=6.5->-r requirements.txt (line 6)) (13.13.1)
+Requirement already satisfied: PyQt6-Qt6<6.13.0,>=6.12.0 in .\.venv\Lib\site-packages (from PyQt6>=6.5->-r requirements.txt (line 6)) (6.12.0)
+Requirement already satisfied: muselsl in .\.venv\Lib\site-packages (2.5.3)
+Requirement already satisfied: bitstring in .\.venv\Lib\site-packages (from muselsl) (4.4.0)
+Requirement already satisfied: bleak>=0.18.0 in .\.venv\Lib\site-packages (from muselsl) (3.1.0)
+Requirement already satisfied: pygatt in .\.venv\Lib\site-packages (from muselsl) (5.0.0)
+Requirement already satisfied: pandas in .\.venv\Lib\site-packages (from muselsl) (3.1.1)
+Requirement already satisfied: scikit-learn in .\.venv\Lib\site-packages (from muselsl) (1.9.1)
+Requirement already satisfied: numpy in .\.venv\Lib\site-packages (from muselsl) (2.4.6)
+Requirement already satisfied: seaborn in .\.venv\Lib\site-packages (from muselsl) (0.13.2)
+Requirement already satisfied: pexpect in .\.venv\Lib\site-packages (from muselsl) (4.9.0)
+Requirement already satisfied: pylsl>=1.16 in .\.venv\Lib\site-packages (from muselsl) (1.18.7)
+Requirement already satisfied: typing-extensions>=4.7.0 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4.16.0)
+Requirement already satisfied: winrt-runtime>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4.1.0)
+Requirement already satisfied: winrt-windows-devices-bluetooth>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4!10.0.28000.2957)
+Requirement already satisfied: winrt-windows-devices-bluetooth-advertisement>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4!10.0.28000.2957)
+Requirement already satisfied: winrt-windows-devices-bluetooth-genericattributeprofile>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4!10.0.28000.2957)
+Requirement already satisfied: winrt-windows-devices-enumeration>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4!10.0.28000.2957)
+Requirement already satisfied: winrt-windows-devices-radios>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4!10.0.28000.2957)
+Requirement already satisfied: winrt-windows-foundation>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4!10.0.28000.2957)
+Requirement already satisfied: winrt-windows-foundation-collections>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4!10.0.28000.2957)
+Requirement already satisfied: winrt-windows-storage-streams>=3.1 in .\.venv\Lib\site-packages (from bleak>=0.18.0->muselsl) (4!10.0.28000.2957)
+Requirement already satisfied: bitarray<4.0,>=3.0.0 in .\.venv\Lib\site-packages (from bitstring->muselsl) (3.12.3)
+Requirement already satisfied: tibs<0.6,>=0.5.6 in .\.venv\Lib\site-packages (from bitstring->muselsl) (0.5.7)
+Requirement already satisfied: python-dateutil>=2.9.0 in .\.venv\Lib\site-packages (from pandas->muselsl) (4.0.0)
+Requirement already satisfied: tzdata in .\.venv\Lib\site-packages (from pandas->muselsl) (2026.6)
+Requirement already satisfied: ptyprocess>=0.5 in .\.venv\Lib\site-packages (from pexpect->muselsl) (0.7.0)
+Requirement already satisfied: pyserial in .\.venv\Lib\site-packages (from pygatt->muselsl) (3.5)
+Requirement already satisfied: enum-compat in .\.venv\Lib\site-packages (from pygatt->muselsl) (0.0.3)
+Requirement already satisfied: scipy>=1.10.0 in .\.venv\Lib\site-packages (from scikit-learn->muselsl) (1.17.1)
+Requirement already satisfied: joblib>=1.4.0 in .\.venv\Lib\site-packages (from scikit-learn->muselsl) (1.6.0)
+Requirement already satisfied: narwhals>=2.0.1 in .\.venv\Lib\site-packages (from scikit-learn->muselsl) (2.28.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in .\.venv\Lib\site-packages (from scikit-learn->muselsl) (3.8.0)
+Requirement already satisfied: cloudpickle>=3.0 in .\.venv\Lib\site-packages (from joblib>=1.4.0->scikit-learn->muselsl) (3.1.2)
+Requirement already satisfied: matplotlib!=3.6.1,>=3.4 in .\.venv\Lib\site-packages (from seaborn->muselsl) (3.11.2)
+Requirement already satisfied: contourpy>=1.0.1 in .\.venv\Lib\site-packages (from matplotlib!=3.6.1,>=3.4->seaborn->muselsl) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in .\.venv\Lib\site-packages (from matplotlib!=3.6.1,>=3.4->seaborn->muselsl) (0.12.1)
+Requirement already satisfied: fonttools>=4.28.2 in .\.venv\Lib\site-packages (from matplotlib!=3.6.1,>=3.4->seaborn->muselsl) (4.68.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in .\.venv\Lib\site-packages (from matplotlib!=3.6.1,>=3.4->seaborn->muselsl) (1.5.1)
+Requirement already satisfied: packaging>=20.0 in .\.venv\Lib\site-packages (from matplotlib!=3.6.1,>=3.4->seaborn->muselsl) (26.3)
+Requirement already satisfied: pillow>=9 in .\.venv\Lib\site-packages (from matplotlib!=3.6.1,>=3.4->seaborn->muselsl) (13.0.0)
+Requirement already satisfied: pyparsing>=3 in .\.venv\Lib\site-packages (from matplotlib!=3.6.1,>=3.4->seaborn->muselsl) (3.3.3)
+Requirement already satisfied: bitstring<5 in .\.venv\Lib\site-packages (4.4.0)
+Requirement already satisfied: bitarray<4.0,>=3.0.0 in .\.venv\Lib\site-packages (from bitstring<5) (3.12.3)
+Requirement already satisfied: tibs<0.6,>=0.5.6 in .\.venv\Lib\site-packages (from bitstring<5) (0.5.7)
+== check ==
+imports ok, pylsl 1.18.7
+OK seed 0
+SETUP_DONE
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261115232520
+**********************

@@ -1,0 +1,91 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261116000205
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_check_channels.ps1
+プロセス ID: 7020
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\check_channels_20261116_000205.log
+== 1) LSL streams (EEG / ACC / GYRO) ==
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:36    INFO| netif '{7DD9B3B4-B33D-4885-935D-A5A8C67BAFF8}' (status: 1, multicast: 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 40
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:36    INFO| netif '{F1A96842-ECB0-4168-859D-00736E8A9E87}' (status: 1, multicast: 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 64
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:36    INFO| netif '{3C1100B9-E112-483F-81FF-13EFEBACAEE7}' (status: 1, multicast: 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 8
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:36    INFO| netif '{733AB7E6-FA60-41EE-B2AB-9A1B017F2B7D}' (status: 2, multicast: 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:36    INFO| netif '{7E5FBFFF-B5F8-4F83-ACB9-C6559CF0A31D}' (status: 2, multicast: 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:36    INFO| netif '{3C6FDE1F-7976-4072-9F99-DBC0124C535A}' (status: 1, multicast: 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:36    INFO| netif '{5710E772-BA40-4265-8259-68B84EA77332}' (status: 2, multicast: 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:36    INFO| netif '{5EB807DA-E5A9-11EE-B796-806E6F6E6963}' (status: 1, multicast: 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-11-16 00:02:05.577 (   0.016s) [        C9A45D17]         api_config.cpp:128   INFO| Loaded default config
+2026-11-16 00:02:08.585 (   3.023s) [        C9A45D17]             common.cpp:82    INFO| git:a497f3c36d6cc0938fc46a850b17a82c478b20bc/branch:refs/tags/v1.18.0.b7/build:Release/compiler:MSVC-19.29.30159.0/link:SHARED
+LSL streams found: 3
+  name=Muse           type=GYRO           ch=3  nominal=52 Hz
+  name=Muse           type=EEG            ch=5  nominal=256 Hz
+  name=Muse           type=ACC            ch=3  nominal=52 Hz
+
+6 s measurement:
+[Muse GYRO] 312 samples = 52.0 Hz
+    X          mean     -1.92  std     0.52  min     -3.90  max     -0.63
+    Y          mean     -2.75  std     0.50  min     -3.88  max     -1.20
+    Z          mean     -2.26  std     0.85  min     -4.46  max      0.17
+[Muse EEG] 1524 samples = 254.0 Hz
+    TP9        mean     30.92  std    69.83  min   -129.39  max    197.27
+    AF7        mean     38.70  std    11.23  min      2.93  max     83.01
+    AF8        mean     29.06  std     8.53  min      4.39  max     55.66
+    TP10       mean     28.47  std    27.95  min    -50.29  max    107.42
+    Right AUX  mean     27.72  std   178.37  min   -223.63  max    388.18
+[Muse ACC] 312 samples = 52.0 Hz
+    X          mean      0.17  std     0.01  min      0.15  max      0.18
+    Y          mean      0.27  std     0.00  min      0.26  max      0.28
+    Z          mean      0.95  std     0.00  min      0.94  max      0.97
+== 2) EEG quality (10 s, sit still, eyes open) ==
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:36    INFO| netif '{7DD9B3B4-B33D-4885-935D-A5A8C67BAFF8}' (status: 1, multicast: 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 40
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:36    INFO| netif '{F1A96842-ECB0-4168-859D-00736E8A9E87}' (status: 1, multicast: 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 64
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:36    INFO| netif '{3C1100B9-E112-483F-81FF-13EFEBACAEE7}' (status: 1, multicast: 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 8
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:36    INFO| netif '{733AB7E6-FA60-41EE-B2AB-9A1B017F2B7D}' (status: 2, multicast: 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:36    INFO| netif '{7E5FBFFF-B5F8-4F83-ACB9-C6559CF0A31D}' (status: 2, multicast: 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:36    INFO| netif '{3C6FDE1F-7976-4072-9F99-DBC0124C535A}' (status: 1, multicast: 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:36    INFO| netif '{5710E772-BA40-4265-8259-68B84EA77332}' (status: 2, multicast: 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:36    INFO| netif '{5EB807DA-E5A9-11EE-B796-806E6F6E6963}' (status: 1, multicast: 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-11-16 00:02:16.328 (   0.011s) [        2E5FE584]         api_config.cpp:128   INFO| Loaded default config
+2026-11-16 00:02:16.332 (   0.015s) [        2E5FE584]             common.cpp:82    INFO| git:a497f3c36d6cc0938fc46a850b17a82c478b20bc/branch:refs/tags/v1.18.0.b7/build:Release/compiler:MSVC-19.29.30159.0/link:SHARED
+接続中...
+LSL 'Muse' fs=256 labels=['TP9', 'AF7', 'AF8', 'TP10', 'Right AUX'] -> idx=[0, 1, 2, 3]
+10 秒間データを取ります。Muse を装着して静かにしていてください。
+サンプル数 2556, 実効 256.1 Hz (公称 256), 最大ギャップ 0.004 s
+  TP9  平均     31.5  std    69.2  |x|>500  0.0%  品質: 良
+  AF7  平均     38.8  std    11.9  |x|>500  0.0%  品質: 良
+  AF8  平均     28.9  std     8.2  |x|>500  0.0%  品質: 良
+  TP10 平均     28.6  std    28.8  |x|>500  0.0%  品質: 良
+帯域 log10 パワー (TP9/AF7/AF8/TP10):
+  delta   2.07   0.67   0.38   1.98
+  theta   1.93   0.72   0.35   1.89
+  alpha   1.56   0.15   0.22   1.46
+  beta    2.01   0.79   0.66   1.39
+  gamma   1.72   0.37   0.01   0.91
+判定: 耳の 2ch が『良』で α 帯が θ/β より高めなら OK。『不良』はゴムの接触を疑う。
+CHECK_DONE
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261116000226
+**********************

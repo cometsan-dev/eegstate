@@ -1,0 +1,21 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261116002126
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_test_wai.ps1
+プロセス ID: 13948
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\gyro_look_test_20261116_002126.log
+== Dry run with preset 'wai' (nothing is sent to Minecraft) ==
+Keep your head still for 2 s, then do not clench for 8 s.
