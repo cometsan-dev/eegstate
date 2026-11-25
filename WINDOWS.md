@@ -79,3 +79,7 @@ PRESETS.md §4 と同じ。Windows でも声と「ピッ」が出る:
 python tools/direction_cues.py --person wai
 python tools/direction_analyze.py data/dir_<日時>_wai
 ```
+
+## 5. 遊びながら学習機を育てる
+
+`tools\win_neuro.bat` (Muse は自動でつなぐ)。手順・ホットキー・正解率の読み方は [NEURO.md](NEURO.md)。

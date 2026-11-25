@@ -42,8 +42,8 @@ EXCLUDE_EXES = {"minecraft.exe": "マイクラのランチャー (送らない)"
                 "minecraftlauncher.exe": "マイクラのランチャー (送らない)"}
 GAME_EXES = {"javaw.exe", "java.exe"}
 
-# mouse_delta.py / dir_decoder.py が使う macOS の仮想キーコード → Windows のスキャンコード
-MAC_TO_SCAN = {13: 0x11, 1: 0x1F, 0: 0x1E, 2: 0x20}   # W S A D
+# mouse_delta.py / dir_decoder.py / neuro_play.py が使う macOS の仮想キーコード → Windows のスキャンコード (49 = Space)
+MAC_TO_SCAN = {13: 0x11, 1: 0x1F, 0: 0x1E, 2: 0x20, 49: 0x39}   # W S A D Space
 
 IS_WIN = sys.platform == "win32"
 

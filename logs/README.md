@@ -6,5 +6,6 @@
 | `logs/guest/` | 友達 (別の人) | 2026-11-09 の 14:18〜16:15。本人の了解を得て入れた |
 | `logs/wai/` | **wai** (ワイ君、sato の友達) | 2026-11-11 から。GitHub に入れるのは本人の了解を確かめてから |
 | `logs/dir_<日時>_<名前>/` | ファイル名の `<名前>` の人 | 方向の実験の解析結果 |
+| `logs/neuro_<日時>_<名前>/`・`logs/lagscan_*_<名前>/`・`logs/eventdecode_*_<名前>/`・`logs/contactdiag_*_<名前>/` | ファイル名の `<名前>` の人 | 遊びながらの学習 (NEURO.md) とその解析。`yuki` = YUKI (sato の友達、2026-11-25、本人の了解を得て GitHub に入れた) |
 
 これから録るデータは、ファイル名に名前を付ける (`direction_cues.py --person sato`、プリセットは `data/presets/<名前>.json`)。

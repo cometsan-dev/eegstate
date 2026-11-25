@@ -50,6 +50,12 @@ tools/term.sh muselsl muselsl stream --name Muse-XXXX --acc --gyro   # Terminal.
 | `dir_decoder.py` | 学習機: 方向の録音で学習し、いまの脳波 (帯域の強さ) から 前/後ろ/左/右/休み を当てる。`gyro_look.py --dir-model` から使う |
 | `new_preset.py` | 新しい人のプリセットを作る。Muse 本体の設定だけ引き継ぎ、集中ゲージと学習機は空にする |
 | `win_compat.py` | Windows 版の部品 (マウス・キーの送信、前面の窓とゲームフォルダの判定、声、省電力の間引き止め、muselsl/BlueMuse のストリーム探し)。Windows のときだけ自動で使われる。手順は `../WINDOWS.md` |
+| `neuro_play.py` | マイクラを普通に遊びながら、押したキー (W A S D Space 左クリック) を答えにして、その人の脳波の学習機を育てる。マイクラの上にオーバーレイ、F9 で学習機がキーを押す「脳波操作」。手順は `../NEURO.md` |
+| `neuro_core.py` | `neuro_play.py` の中身 (帯域の特徴・混ざりの除外・キーごとのロジスティック回帰・正解率と偶然の採点)。画面やキーには触らない |
+| `key_watch.py` | W A S D Space 左クリックと F7/F9/F10 だけを見る部品 (ほかのキーは見ない)。プログラムが送ったキーは除く (Windows) |
+| `muse_autostream.py` | LSL のストリームが無ければ `muselsl stream` を起動し、つながるまで再試行、終わるときに止める |
+| `event_decode.py` / `lag_scan.py` / `contact_diag.py` / `neuro_pretrain.py` | `neuro_play.py` の録音の解析: 押した瞬間の前後で当たるか (EEGNet も) / 時間のずれ / 電極が赤い原因 / 録音から学習機を作り直す。`../NEURO.md` §10〜12 |
+| `notify_overlay.py` | ゲームの上に、クリックを素通りするお知らせを数秒出す |
 | `mouse_delta.py` | カーソル位置を変えずに「マウスが動いた量」だけを送る部品。`--selftest` でカーソルが動かないことを確認、`--test-spin` でマイクラの視点が回るかを確認 |
 
 ```bash

@@ -10,3 +10,5 @@ pylsl>=1.16
 bitstring<5
 # Windows で gyro_look.py の送り先 (Noha 用のマイクラ) を見分けるのに使う。無ければ PowerShell で代用 (遅い)
 psutil>=5.9; sys_platform == "win32"
+# EEGNet (tools/event_decode.py) を使う時だけ。GPU 版: pip install torch --index-url https://download.pytorch.org/whl/cu126
+# torch

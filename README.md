@@ -25,6 +25,7 @@ IDEAS.md          発見と操作のアイデアのメモ
 AGENTS.md         このリポジトリで作業する AI エージェントへの決まり (名前タグ・データの扱い・Muse の繋ぎ方)
 WINDOWS.md        Windows で Muse・マイクラ操作を動かす手順 (Mac の処理はそのまま、Windows のときだけ tools/win_compat.py に切り替わる)
 PRESETS.md        人ごとのプリセットと学習機 (脳波で方向を当てる) の使い方。例はワイ君
+NEURO.md          マイクラを遊びながら、押したキーで脳波の学習機を育てる (tools/neuro_play.py・tools/win_neuro.bat)
 ```
 
 ## セットアップ (Windows 想定)

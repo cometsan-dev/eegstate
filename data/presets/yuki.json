@@ -1,0 +1,33 @@
+{
+ "name": "yuki",
+ "person": "YUKI (sato の友達)",
+ "created": "2026-11-25 14:58",
+ "device": "Muse 2016 (MU-02) Muse-D7C4、中古",
+ "notes": [
+  "sato のプリセットから Muse 本体の設定 (ジャイロの向き・閾値など) だけ引き継いだ",
+  "集中ゲージは未較正 (gyro_look.py の g か --calib-focus-after で較正する)",
+  "方向の学習は無し (direction_cues.py --person yuki で録ってから dir_model に入れる)"
+ ],
+ "dir_model": null,
+ "use_dir_model": false,
+ "settings": {
+  "lo": 20.0,
+  "hi": 200.0,
+  "gain": 4.0,
+  "flip_yaw": true,
+  "flip_pitch": true,
+  "use_pitch": true,
+  "yaw_axis": 2,
+  "pitch_axis": 1,
+  "counts_per_deg": 6.666666666666667,
+  "jaw_attack": true,
+  "blink_level": true,
+  "overlay": true,
+  "jaw_on": 4.0,
+  "jaw_off": 2.5,
+  "focus_forward": true,
+  "focus_rest": null,
+  "focus_focus": null,
+  "focus_d": null
+ }
+}
