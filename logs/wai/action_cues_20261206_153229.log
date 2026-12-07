@@ -1,0 +1,84 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261206153229
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_actions_wai.ps1
+プロセス ID: 29400
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\action_cues_20261206_153229.log
+== Forehead action recording for wai (about 12 min). Press SPACE in the window to start. ==
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:36    INFO| netif '{3C1100B9-E112-483F-81FF-13EFEBACAEE7}' (status: 1, multicast: 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:36    INFO| netif '{733AB7E6-FA60-41EE-B2AB-9A1B017F2B7D}' (status: 2, multicast: 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:36    INFO| netif '{7E5FBFFF-B5F8-4F83-ACB9-C6559CF0A31D}' (status: 2, multicast: 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:36    INFO| netif '{3C6FDE1F-7976-4072-9F99-DBC0124C535A}' (status: 1, multicast: 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 10
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:36    INFO| netif '{5710E772-BA40-4265-8259-68B84EA77332}' (status: 2, multicast: 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:36    INFO| netif '{5EB807DA-E5A9-11EE-B796-806E6F6E6963}' (status: 1, multicast: 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:36    INFO| netif '{A41009DA-078C-4172-9324-844D6D5712EC}' (status: 1, multicast: 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 26
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:36    INFO| netif '{0C69EC23-177C-4377-81E7-26F2E3650478}' (status: 1, multicast: 1
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 55
+2026-12-06 15:32:30.566 (   0.020s) [        4FEDE175]         api_config.cpp:128   INFO| Loaded default config
+2026-12-06 15:32:30.575 (   0.029s) [        4FEDE175]             common.cpp:82    INFO| git:a497f3c36d6cc0938fc46a850b17a82c478b20bc/branch:refs/tags/v1.18.0.b7/build:Release/compiler:MSVC-19.29.30159.0/link:SHARED
+記録先: C:\Users\itigo\eegstate-main\data\act_20261206_1532_wai 試行数 132 (約 12 分)
+== Analyze: data/act_20261206_1532_wai ==
+データ: data/act_20261206_1532_wai  (着けていた人 wai, fs 256.0 Hz, 試行 130, ブロック 4)
+※ 額の動作は眼電・筋電で、脳波ではない。「目を閉じる」の α だけが脳波。
+音の確認: 聞こえた (出力先 ヘッドセット イヤフォン (INZONE Buds - Chat) / 音量 100%)
+Muse の確認 (始め・休憩ごと): start ○○○○  resume ○○○○  resume ○○○○  resume ○○○○
+使わなかった試行: 額の電極が ✕ 2 / データの欠け 0　　直前に △ があった試行: 1
+
+試行数 (頭が動いた試行):  休み 11(0)  視線 左 12(0)  視線 右 11(0)  視線 上 12(0)  視線 下 12(0)  まばたき 12(0)  左ウインク 12(0)  右ウインク 12(0)  舌 左 12(0)  舌 右 12(0)  目を閉じる 12(0)
+
+■ 1. 各動作 と 休み を見分けられるか (額のみ、正解率はクラスごとの平均、でたらめなら 50%)
+   いちばん効いている特徴 (休みとの差 / 休みのばらつき)
+   視線 左      91.3%   右−左 最初の振れ -0.9, 右−左 最小 -0.9
+   視線 右      95.5%   右−左 最小 -1.2, 筋電 AF7 -0.7
+   視線 上      69.3%   AF8 終わりの平均 -0.8, 額平均 最初の振れ +0.6
+   視線 下      54.9%   AF8 終わりの平均 -0.5, 筋電 AF8 -0.5
+   まばたき      56.8%   右−左 最小 -6.6, 右−左 最初の振れ -3.4
+   左ウインク     74.6%   右−左 最小 -14.9, 右−左 最初の振れ -7.8
+   右ウインク     87.1%   右−左 最大 +8.3, 右−左 最初の振れ +8.1
+   舌 左       50.8%   AF8 終わりの平均 -0.6, AF8 平均 -0.5
+   舌 右       54.9%   AF8 終わりの平均 -0.5, AF8 平均 -0.5
+   目を閉じる     59.8%   右−左 最小 -2.0, 右−左 最初の振れ -1.1
+
+■ 2. 全部の動作をまとめて当てる (でたらめなら 9.1%)
+   額 (AF7/AF8)   29.8%
+   全 4ch         31.1%
+   頭の動き          12.9%
+   額のみ、動作ごとの正解率:  休み 9%  視線 左 50%  視線 右 18%  視線 上 42%  視線 下 50%  まばたき 17%  左ウインク 58%  右ウインク 75%  舌 左 8%  舌 右 0%  目を閉じる 0%
+   取り違えやすい (本当 → 当てた):  舌 右→視線 下 8回  舌 左→視線 下 6回  休み→視線 下 5回  まばたき→舌 左 5回  休み→舌 左 4回  視線 下→舌 左 4回  目を閉じる→視線 下 4回  視線 上→舌 右 3回
+
+■ 3. 見分けやすい組み合わせ (額のみ。休み から始めて、いちばん苦手な動作の正解率が高く保てるものを足していく)
+    2 個  平均  95.5%  いちばん苦手  90.9%   休み / 視線 右
+    3 個  平均  94.2%  いちばん苦手  90.9%   休み / 視線 右 / 視線 左
+    4 個  平均  74.1%  いちばん苦手  50.0%   休み / 視線 右 / 視線 左 / 視線 上
+    5 個  平均  66.7%  いちばん苦手  27.3%   休み / 視線 右 / 視線 左 / 視線 上 / 右ウインク
+    6 個  平均  63.9%  いちばん苦手  18.2%   休み / 視線 右 / 視線 左 / 視線 上 / 右ウインク / 舌 右
+    7 個  平均  53.6%  いちばん苦手  18.2%   休み / 視線 右 / 視線 左 / 視線 上 / 右ウインク / 舌 右 / 舌 左
+    8 個  平均  46.3%  いちばん苦手   9.1%   休み / 視線 右 / 視線 左 / 視線 上 / 右ウインク / 舌 右 / 舌 左 / 左ウインク
+    9 個  平均  40.2%  いちばん苦手   9.1%   休み / 視線 右 / 視線 左 / 視線 上 / 右ウインク / 舌 右 / 舌 左 / 左ウインク / まばたき
+   10 個  平均  34.5%  いちばん苦手   0.0%   休み / 視線 右 / 視線 左 / 視線 上 / 右ウインク / 舌 右 / 舌 左 / 左ウインク / まばたき / 視線 下
+   11 個  平均  29.8%  いちばん苦手   0.0%   休み / 視線 右 / 視線 左 / 視線 上 / 右ウインク / 舌 右 / 舌 左 / 左ウインク / まばたき / 視線 下 / 目を閉じる
+
+目安: 操作に使うなら「いちばん苦手」が 90% 以上の組み合わせまで。
+書き出し: C:\Users\itigo\eegstate-main\logs\act_20261206_1532_wai
+ACTIONS_DONE
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261206154517
+**********************

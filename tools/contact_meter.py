@@ -22,17 +22,31 @@ from eegstate.sources import LSLSource  # noqa: E402
 NAMES = ["TP9 左耳", "AF7 左額", "AF8 右額", "TP10 右耳"]
 
 
-def label(raw: np.ndarray, filt: np.ndarray, fs: float) -> str:
+MARKS = ["○", "△", "✕"]
+
+
+def contact_state(raw: np.ndarray, filt: np.ndarray, fs: float, robust: bool = False) -> tuple:
+    """(0 ○良 / 1 △不安定 / 2 ✕浮いている, 揺れ µV)。
+    robust=True は揺れを 0.25 秒ごとの揺れの中央値で見る (休憩中のまばたき 1 回で △ にしない)。"""
     rail = float(np.mean(np.abs(raw) > 900))
     f, p = signal.welch(raw - raw.mean(), fs=fs, nperseg=min(256, len(raw)))
     tot = p[(f >= 1) & (f <= 100)].sum() + 1e-12
     hum = p[(f >= 48) & (f <= 52)].sum() / tot
-    sd = float(filt.std())
+    k = int(fs * 0.25)
+    if robust and len(filt) >= 2 * k:
+        sd = float(np.median([filt[i:i + k].std() for i in range(0, len(filt) - k + 1, k)]))
+    else:
+        sd = float(filt.std())
     if rail > 0.05 or (hum > 0.5 and raw.std() > 200):
-        return "✕浮いている %4.0f" % sd
+        return 2, sd
     if sd > 60:
-        return "△不安定   %4.0f" % sd
-    return "○         %4.0f" % sd
+        return 1, sd
+    return 0, sd
+
+
+def label(raw: np.ndarray, filt: np.ndarray, fs: float) -> str:
+    code, sd = contact_state(raw, filt, fs)
+    return ["○         %4.0f", "△不安定   %4.0f", "✕浮いている %4.0f"][code] % sd
 
 
 def main() -> int:

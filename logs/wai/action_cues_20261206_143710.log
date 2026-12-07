@@ -1,0 +1,45 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261206143710
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_actions_wai.ps1
+プロセス ID: 10260
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\action_cues_20261206_143710.log
+== Forehead action recording for wai (about 12 min). Press SPACE in the window to start. ==
+2026-12-06 14:37:11.381 (   0.094s) [         58AD172]      netinterfaces.cpp:36    INFO| netif '{3C1100B9-E112-483F-81FF-13EFEBACAEE7}' (status: 1, multicast: 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:36    INFO| netif '{733AB7E6-FA60-41EE-B2AB-9A1B017F2B7D}' (status: 2, multicast: 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:36    INFO| netif '{7E5FBFFF-B5F8-4F83-ACB9-C6559CF0A31D}' (status: 2, multicast: 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:36    INFO| netif '{3C6FDE1F-7976-4072-9F99-DBC0124C535A}' (status: 1, multicast: 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 10
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:36    INFO| netif '{5710E772-BA40-4265-8259-68B84EA77332}' (status: 2, multicast: 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:36    INFO| netif '{5EB807DA-E5A9-11EE-B796-806E6F6E6963}' (status: 1, multicast: 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:36    INFO| netif '{A41009DA-078C-4172-9324-844D6D5712EC}' (status: 1, multicast: 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 26
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:36    INFO| netif '{0C69EC23-177C-4377-81E7-26F2E3650478}' (status: 1, multicast: 1
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 55
+2026-12-06 14:37:11.381 (   0.095s) [         58AD172]         api_config.cpp:128   INFO| Loaded default config
+2026-12-06 14:37:11.383 (   0.097s) [         58AD172]             common.cpp:82    INFO| git:a497f3c36d6cc0938fc46a850b17a82c478b20bc/branch:refs/tags/v1.18.0.b7/build:Release/compiler:MSVC-19.29.30159.0/link:SHARED
+記録先: C:\Users\itigo\eegstate-main\data\act_20261206_1437_wai 試行数 132 (約 12 分)
+PS>終了エラー(): "パイプラインが停止されています。"
+>> 終了エラー(): "パイプラインが停止されています。"
+>> 終了エラー(): "パイプラインが停止されています。"
+>> $global:?
+True
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261206144607
+**********************

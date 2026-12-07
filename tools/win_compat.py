@@ -361,6 +361,42 @@ def say(text: str) -> None:
         pass
 
 
+_OUT_CS = r"""
+using System; using System.Runtime.InteropServices;
+[Guid("A95664D2-9614-4F35-A746-DE8DB63617E6"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+interface IMMDeviceEnumerator { int NotImpl1(); [PreserveSig] int GetDefaultAudioEndpoint(int dataFlow, int role, out IMMDevice ppDevice); }
+[Guid("D666063F-1587-4E43-81F1-B948E807363F"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+interface IMMDevice { [PreserveSig] int Activate(ref Guid iid, int ctx, IntPtr p, [MarshalAs(UnmanagedType.IUnknown)] out object o); [PreserveSig] int OpenPropertyStore(int access, out IPropertyStore ps); }
+[Guid("886d8eeb-8cf2-4446-8d02-cdba1dbdcf99"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+interface IPropertyStore { int GetCount(out int c); int GetAt(int i, out PKEY k); int GetValue(ref PKEY key, out PVAR pv); }
+[StructLayout(LayoutKind.Sequential)] struct PKEY { public Guid fmtid; public int pid; }
+[StructLayout(LayoutKind.Explicit)] struct PVAR { [FieldOffset(0)] public short vt; [FieldOffset(8)] public IntPtr p; }
+[Guid("5CDF2C82-841E-4546-9722-0CF74078229A"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+interface IAudioEndpointVolume { int f1(); int f2(); int GetChannelCount(out int c); int s1(float l, Guid g); int s2(float l, Guid g); int g1(out float l); int GetMasterVolumeLevelScalar(out float l); int a(); int b(); int c(); int d(); int SetMute(bool m, Guid g); int GetMute(out bool m); }
+[ComImport, Guid("BCDE0395-E52F-467C-8E3D-C4579291692E")] class MMDeviceEnumerator { }
+public static class NohaAudio { public static string Get() {
+  var en = (IMMDeviceEnumerator)(new MMDeviceEnumerator()); IMMDevice dev; en.GetDefaultAudioEndpoint(0, 1, out dev);
+  IPropertyStore ps; dev.OpenPropertyStore(0, out ps);
+  var key = new PKEY { fmtid = new Guid("a45c254e-df1c-4efd-8020-67d146a850e0"), pid = 14 }; PVAR pv; ps.GetValue(ref key, out pv);
+  Guid iid = typeof(IAudioEndpointVolume).GUID; object o; dev.Activate(ref iid, 23, IntPtr.Zero, out o);
+  var v = (IAudioEndpointVolume)o; float l; bool m; v.GetMasterVolumeLevelScalar(out l); v.GetMute(out m);
+  return Marshal.PtrToStringUni(pv.p) + " / 音量 " + Math.Round(l * 100) + "%" + (m ? " / ミュート中" : "");
+} }
+"""
+
+
+def default_output_name() -> str:
+    """Windows の既定の音の出力先と音量 (読むだけ。設定は変えない)。分からなければ空。1〜3 秒かかる。"""
+    ps = "Add-Type -TypeDefinition @'\n%s\n'@\n[Console]::OutputEncoding=[Text.Encoding]::UTF8\n[NohaAudio]::Get()" % _OUT_CS
+    enc = base64.b64encode(ps.encode("utf-16-le")).decode("ascii")
+    try:
+        r = subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-EncodedCommand", enc],
+                           capture_output=True, timeout=20, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        return r.stdout.decode("utf-8", "replace").strip().splitlines()[-1] if r.stdout.strip() else ""
+    except Exception:
+        return ""
+
+
 def beep() -> None:
     """短い「ピッ」(Mac の afplay Tink の代わり)。待たずに戻る。"""
     def _b():

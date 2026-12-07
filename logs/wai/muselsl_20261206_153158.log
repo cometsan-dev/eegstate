@@ -1,0 +1,51 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261206153158
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_muse.ps1 --address 00:55:DA:B0:D7:C4 --name Muse-D7C4
+プロセス ID: 16912
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\muselsl_20261206_153158.log
+== Muse -> LSL (keep this window open while playing) ==
+Turn the Muse on (LED blinking). Close the Muse phone app.
+INFO:muselsl.muse:Connecting to Muse-D7C4: 00:55:DA:B0:D7:C4...
+2026-12-06 15:32:25.592 (  26.820s) [        EC5A559E]      netinterfaces.cpp:36    INFO| netif '{3C1100B9-E112-483F-81FF-13EFEBACAEE7}' (status: 1, multicast: 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:36    INFO| netif '{733AB7E6-FA60-41EE-B2AB-9A1B017F2B7D}' (status: 2, multicast: 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:36    INFO| netif '{7E5FBFFF-B5F8-4F83-ACB9-C6559CF0A31D}' (status: 2, multicast: 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:36    INFO| netif '{3C6FDE1F-7976-4072-9F99-DBC0124C535A}' (status: 1, multicast: 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 10
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:36    INFO| netif '{5710E772-BA40-4265-8259-68B84EA77332}' (status: 2, multicast: 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:36    INFO| netif '{5EB807DA-E5A9-11EE-B796-806E6F6E6963}' (status: 1, multicast: 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:36    INFO| netif '{A41009DA-078C-4172-9324-844D6D5712EC}' (status: 1, multicast: 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 26
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:36    INFO| netif '{0C69EC23-177C-4377-81E7-26F2E3650478}' (status: 1, multicast: 1
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 55
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]         api_config.cpp:128   INFO| Loaded default config
+2026-12-06 15:32:25.592 (  26.821s) [        EC5A559E]             common.cpp:82    INFO| git:a497f3c36d6cc0938fc46a850b17a82c478b20bc/branch:refs/tags/v1.18.0.b7/build:Release/compiler:MSVC-19.29.30159.0/link:SHARED
+INFO:muselsl.muse:Control message: {"rc":0}
+INFO:muselsl.muse:Control message: {"rc":0}
+[0.0s] Connecting to 00:55:DA:B0:D7:C4...
+[25.2s] BLE connected.
+[muse] Subscribing to control channel...
+[muse] Headband setup complete.
+Connected.
+Streaming EEG ACC GYRO...
+Disconnected.
+muselsl stopped (exit 0)
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261206154543
+**********************

@@ -1,0 +1,139 @@
+{"n_trials": 132, "blocks": 4, "task": "actions", "type": "session_start", "wall": 1796535431.3890967}
+{"person": "wai", "type": "person", "wall": 1796535431.3890967}
+{"names": ["休み", "視線 左", "視線 右", "視線 上", "視線 下", "まばたき", "左ウインク", "右ウインク", "眉上げ", "眉ひそめ", "目を閉じる"], "type": "actions", "wall": 1796535431.3890967}
+{"trial": 0, "type": "start", "wall": 1796535472.4017296}
+{"trial": 0, "block": 0, "cls": "まばたき", "type": "cue", "wall": 1796535472.921517}
+{"trial": 0, "type": "stop", "wall": 1796535475.9298964}
+{"trial": 1, "block": 0, "cls": "休み", "type": "cue", "wall": 1796535478.419567}
+{"trial": 1, "type": "stop", "wall": 1796535481.4295685}
+{"trial": 2, "block": 0, "cls": "左ウインク", "type": "cue", "wall": 1796535483.899819}
+{"trial": 2, "type": "stop", "wall": 1796535486.9095554}
+{"trial": 3, "block": 0, "cls": "視線 左", "type": "cue", "wall": 1796535489.2198465}
+{"trial": 3, "type": "stop", "wall": 1796535492.2297206}
+{"trial": 4, "block": 0, "cls": "右ウインク", "type": "cue", "wall": 1796535494.6985152}
+{"trial": 4, "type": "stop", "wall": 1796535497.6900678}
+{"trial": 5, "block": 0, "cls": "目を閉じる", "type": "cue", "wall": 1796535499.8988914}
+{"trial": 5, "type": "stop", "wall": 1796535502.9098513}
+{"trial": 6, "block": 0, "cls": "休み", "type": "cue", "wall": 1796535505.072597}
+{"trial": 6, "type": "stop", "wall": 1796535508.0699008}
+{"trial": 7, "block": 0, "cls": "目を閉じる", "type": "cue", "wall": 1796535510.433389}
+{"trial": 7, "type": "stop", "wall": 1796535513.4310877}
+{"trial": 8, "block": 0, "cls": "眉ひそめ", "type": "cue", "wall": 1796535515.76014}
+{"trial": 8, "type": "stop", "wall": 1796535518.749484}
+{"trial": 9, "block": 0, "cls": "右ウインク", "type": "cue", "wall": 1796535520.9320688}
+{"trial": 9, "type": "stop", "wall": 1796535523.949482}
+{"trial": 10, "block": 0, "cls": "眉ひそめ", "type": "cue", "wall": 1796535526.092608}
+{"trial": 10, "type": "stop", "wall": 1796535529.0906286}
+{"trial": 11, "block": 0, "cls": "視線 下", "type": "cue", "wall": 1796535531.5594308}
+{"trial": 11, "type": "stop", "wall": 1796535534.569302}
+{"trial": 12, "block": 0, "cls": "視線 右", "type": "cue", "wall": 1796535536.64278}
+{"trial": 12, "type": "stop", "wall": 1796535539.629855}
+{"trial": 13, "block": 0, "cls": "まばたき", "type": "cue", "wall": 1796535542.0339022}
+{"trial": 13, "type": "stop", "wall": 1796535545.0499096}
+{"trial": 14, "block": 0, "cls": "眉ひそめ", "type": "cue", "wall": 1796535547.3937938}
+{"trial": 14, "type": "stop", "wall": 1796535550.4093614}
+{"trial": 15, "block": 0, "cls": "眉上げ", "type": "cue", "wall": 1796535552.8205123}
+{"trial": 15, "type": "stop", "wall": 1796535555.829776}
+{"trial": 16, "block": 0, "cls": "休み", "type": "cue", "wall": 1796535558.2328396}
+{"trial": 16, "type": "stop", "wall": 1796535561.2498505}
+{"trial": 17, "block": 0, "cls": "視線 左", "type": "cue", "wall": 1796535563.4523017}
+{"trial": 17, "type": "stop", "wall": 1796535566.4496353}
+{"trial": 18, "block": 0, "cls": "視線 右", "type": "cue", "wall": 1796535568.7137094}
+{"trial": 18, "type": "stop", "wall": 1796535571.7100167}
+{"trial": 19, "block": 0, "cls": "眉上げ", "type": "cue", "wall": 1796535574.0915306}
+{"trial": 19, "type": "stop", "wall": 1796535577.090005}
+{"trial": 20, "block": 0, "cls": "左ウインク", "type": "cue", "wall": 1796535579.5931625}
+{"trial": 20, "type": "stop", "wall": 1796535582.5896435}
+{"trial": 21, "block": 0, "cls": "視線 下", "type": "cue", "wall": 1796535584.9126253}
+{"trial": 21, "type": "stop", "wall": 1796535587.9305608}
+{"trial": 22, "block": 0, "cls": "視線 上", "type": "cue", "wall": 1796535589.999918}
+{"trial": 22, "type": "stop", "wall": 1796535593.010425}
+{"trial": 23, "block": 0, "cls": "視線 上", "type": "cue", "wall": 1796535595.452949}
+{"trial": 23, "type": "stop", "wall": 1796535598.469829}
+{"trial": 24, "block": 0, "cls": "眉上げ", "type": "cue", "wall": 1796535600.931235}
+{"trial": 24, "type": "stop", "wall": 1796535603.9496722}
+{"trial": 25, "block": 0, "cls": "まばたき", "type": "cue", "wall": 1796535606.4332333}
+{"trial": 25, "type": "stop", "wall": 1796535609.449478}
+{"trial": 26, "block": 0, "cls": "視線 左", "type": "cue", "wall": 1796535611.9125695}
+{"trial": 26, "type": "stop", "wall": 1796535614.9100456}
+{"trial": 27, "block": 0, "cls": "右ウインク", "type": "cue", "wall": 1796535617.3327084}
+{"trial": 27, "type": "stop", "wall": 1796535620.3494904}
+{"trial": 28, "block": 0, "cls": "視線 右", "type": "cue", "wall": 1796535622.831125}
+{"trial": 28, "type": "stop", "wall": 1796535625.82998}
+{"trial": 29, "block": 0, "cls": "視線 上", "type": "cue", "wall": 1796535628.231602}
+{"trial": 29, "type": "stop", "wall": 1796535631.2492993}
+{"trial": 30, "block": 0, "cls": "目を閉じる", "type": "cue", "wall": 1796535633.5318096}
+{"trial": 30, "type": "stop", "wall": 1796535636.5500164}
+{"trial": 31, "block": 0, "cls": "視線 下", "type": "cue", "wall": 1796535638.8739104}
+{"trial": 31, "type": "stop", "wall": 1796535641.88938}
+{"trial": 32, "block": 0, "cls": "左ウインク", "type": "cue", "wall": 1796535644.113567}
+{"trial": 32, "type": "stop", "wall": 1796535647.1292596}
+{"block": 0, "type": "block_end", "wall": 1796535648.749465}
+{"trial": 33, "type": "resume", "wall": 1796535671.8235662}
+{"trial": 33, "block": 1, "cls": "目を閉じる", "type": "cue", "wall": 1796535672.3324218}
+{"trial": 33, "type": "stop", "wall": 1796535675.329488}
+{"trial": 34, "block": 1, "cls": "休み", "type": "cue", "wall": 1796535677.6137779}
+{"trial": 34, "type": "stop", "wall": 1796535680.6299937}
+{"trial": 35, "block": 1, "cls": "休み", "type": "cue", "wall": 1796535683.113757}
+{"trial": 35, "type": "stop", "wall": 1796535686.129505}
+{"trial": 36, "block": 1, "cls": "視線 左", "type": "cue", "wall": 1796535688.2345624}
+{"trial": 36, "type": "stop", "wall": 1796535691.249471}
+{"trial": 37, "block": 1, "cls": "まばたき", "type": "cue", "wall": 1796535693.272778}
+{"trial": 37, "type": "stop", "wall": 1796535696.2892647}
+{"trial": 38, "block": 1, "cls": "休み", "type": "cue", "wall": 1796535698.3532588}
+{"trial": 38, "type": "stop", "wall": 1796535701.350146}
+{"trial": 39, "block": 1, "cls": "左ウインク", "type": "cue", "wall": 1796535703.693939}
+{"trial": 39, "type": "stop", "wall": 1796535706.7104976}
+{"trial": 40, "block": 1, "cls": "目を閉じる", "type": "cue", "wall": 1796535709.1942375}
+{"trial": 40, "type": "stop", "wall": 1796535712.18954}
+{"trial": 41, "block": 1, "cls": "視線 右", "type": "cue", "wall": 1796535714.6341774}
+{"trial": 41, "type": "stop", "wall": 1796535717.6295373}
+{"trial": 42, "block": 1, "cls": "視線 左", "type": "cue", "wall": 1796535719.7120202}
+{"trial": 42, "type": "stop", "wall": 1796535722.7298148}
+{"trial": 43, "block": 1, "cls": "視線 上", "type": "cue", "wall": 1796535724.8722835}
+{"trial": 43, "type": "stop", "wall": 1796535727.8898249}
+{"trial": 44, "block": 1, "cls": "視線 下", "type": "cue", "wall": 1796535730.0323431}
+{"trial": 44, "type": "stop", "wall": 1796535733.0497704}
+{"trial": 45, "block": 1, "cls": "視線 下", "type": "cue", "wall": 1796535735.4333942}
+{"trial": 45, "type": "stop", "wall": 1796535738.4498878}
+{"trial": 46, "block": 1, "cls": "眉上げ", "type": "cue", "wall": 1796535740.5336435}
+{"trial": 46, "type": "stop", "wall": 1796535743.5502667}
+{"trial": 47, "block": 1, "cls": "視線 下", "type": "cue", "wall": 1796535745.793695}
+{"trial": 47, "type": "stop", "wall": 1796535748.8103073}
+{"trial": 48, "block": 1, "cls": "眉ひそめ", "type": "cue", "wall": 1796535751.112915}
+{"trial": 48, "type": "stop", "wall": 1796535754.129723}
+{"trial": 49, "block": 1, "cls": "視線 上", "type": "cue", "wall": 1796535756.474606}
+{"trial": 49, "type": "stop", "wall": 1796535759.4908917}
+{"trial": 50, "block": 1, "cls": "左ウインク", "type": "cue", "wall": 1796535761.6725051}
+{"trial": 50, "type": "stop", "wall": 1796535764.690012}
+{"trial": 51, "block": 1, "cls": "視線 右", "type": "cue", "wall": 1796535767.0941772}
+{"trial": 51, "type": "stop", "wall": 1796535770.1093993}
+{"trial": 52, "block": 1, "cls": "視線 上", "type": "cue", "wall": 1796535772.353332}
+{"trial": 52, "type": "stop", "wall": 1796535775.3506048}
+{"trial": 53, "block": 1, "cls": "右ウインク", "type": "cue", "wall": 1796535777.4527411}
+{"trial": 53, "type": "stop", "wall": 1796535780.4705567}
+{"trial": 54, "block": 1, "cls": "左ウインク", "type": "cue", "wall": 1796535782.814396}
+{"trial": 54, "type": "stop", "wall": 1796535785.80975}
+{"trial": 55, "block": 1, "cls": "右ウインク", "type": "cue", "wall": 1796535787.851495}
+{"trial": 55, "type": "stop", "wall": 1796535790.869196}
+{"trial": 56, "block": 1, "cls": "眉ひそめ", "type": "cue", "wall": 1796535792.99257}
+{"trial": 56, "type": "stop", "wall": 1796535796.0091288}
+{"trial": 57, "block": 1, "cls": "眉上げ", "type": "cue", "wall": 1796535798.2732651}
+{"trial": 57, "type": "stop", "wall": 1796535801.2698467}
+{"trial": 58, "block": 1, "cls": "右ウインク", "type": "cue", "wall": 1796535803.5523152}
+{"trial": 58, "type": "stop", "wall": 1796535806.550095}
+{"trial": 59, "block": 1, "cls": "眉上げ", "type": "cue", "wall": 1796535808.9350033}
+{"trial": 59, "type": "stop", "wall": 1796535811.949546}
+{"trial": 60, "block": 1, "cls": "まばたき", "type": "cue", "wall": 1796535814.1940365}
+{"trial": 60, "type": "stop", "wall": 1796535817.1892078}
+{"trial": 61, "block": 1, "cls": "視線 左", "type": "cue", "wall": 1796535819.452627}
+{"trial": 61, "type": "stop", "wall": 1796535822.469405}
+{"trial": 62, "block": 1, "cls": "視線 右", "type": "cue", "wall": 1796535824.6528807}
+{"trial": 62, "type": "stop", "wall": 1796535827.66912}
+{"trial": 63, "block": 1, "cls": "まばたき", "type": "cue", "wall": 1796535830.014825}
+{"trial": 63, "type": "stop", "wall": 1796535833.0292513}
+{"trial": 64, "block": 1, "cls": "眉ひそめ", "type": "cue", "wall": 1796535835.0520134}
+{"trial": 64, "type": "stop", "wall": 1796535838.070625}
+{"trial": 65, "block": 1, "cls": "目を閉じる", "type": "cue", "wall": 1796535840.3128476}
+{"trial": 65, "type": "stop", "wall": 1796535843.3292572}
+{"block": 1, "type": "block_end", "wall": 1796535845.1293797}

@@ -1,0 +1,167 @@
+{"type": "person", "person": "wai", "wall": 1796542707.3369517}
+{"reps": 5, "n": 45, "type": "test_start", "wall": 1796542707.3369517}
+{"trial": 0, "target": "休み", "key": null, "type": "cue", "wall": 1796542709.3594441}
+{"trial": 0, "target": "休み", "got": [], "hit": true, "type": "result", "wall": 1796542712.3542}
+{"trial": 1, "target": "2回まばたき", "key": "double_blink", "type": "cue", "wall": 1796542714.164607}
+{"kind": "jaw_down", "val": {"ratio": 4.6}, "type": "detect", "wall": 1796542715.8481083}
+{"kind": "jaw_down", "val": {"ratio": 4.9}, "type": "detect", "wall": 1796542716.7799668}
+{"trial": 1, "target": "2回まばたき", "got": ["jaw_down"], "hit": false, "type": "result", "wall": 1796542717.173237}
+{"kind": "gaze_R", "val": {"af7": 19, "af8": 101, "rl": 82}, "type": "detect", "wall": 1796542717.6953394}
+{"trial": 2, "target": "左ウインク", "key": "wink_L", "type": "cue", "wall": 1796542718.993812}
+{"kind": "wink_L", "val": {"af7": 792, "af8": 11, "rl": -801}, "type": "detect", "wall": 1796542720.6956947}
+{"trial": 2, "target": "左ウインク", "got": ["wink_L"], "hit": true, "type": "result", "wall": 1796542721.9950287}
+{"trial": 3, "target": "視線 右", "key": "gaze_R", "type": "cue", "wall": 1796542723.8286872}
+{"kind": "gaze_L", "val": {"af7": 59, "af8": 18, "rl": -107}, "type": "detect", "wall": 1796542726.4959147}
+{"trial": 3, "target": "視線 右", "got": ["gaze_L"], "hit": false, "type": "result", "wall": 1796542726.8532293}
+{"trial": 4, "target": "視線 左", "key": "gaze_L", "type": "cue", "wall": 1796542728.669899}
+{"kind": "gaze_L", "val": {"af7": 29, "af8": 21, "rl": -42}, "type": "detect", "wall": 1796542730.2918162}
+{"trial": 4, "target": "視線 左", "got": ["gaze_L"], "hit": true, "type": "result", "wall": 1796542731.6878977}
+{"trial": 5, "target": "噛みしめ", "key": "jaw_down", "type": "cue", "wall": 1796542733.4974625}
+{"kind": "jaw_down", "val": {"ratio": 11.0}, "type": "detect", "wall": 1796542735.8259983}
+{"trial": 5, "target": "噛みしめ", "got": ["jaw_down"], "hit": true, "type": "result", "wall": 1796542736.5400631}
+{"trial": 6, "target": "噛みしめ", "key": "jaw_down", "type": "cue", "wall": 1796542738.3607063}
+{"kind": "jaw_down", "val": {"ratio": 8.3}, "type": "detect", "wall": 1796542739.8363702}
+{"trial": 6, "target": "噛みしめ", "got": ["jaw_down"], "hit": true, "type": "result", "wall": 1796542741.365536}
+{"trial": 7, "target": "視線 右", "key": "gaze_R", "type": "cue", "wall": 1796542743.2107368}
+{"kind": "gaze_R", "val": {"af7": 42, "af8": 33, "rl": 60}, "type": "detect", "wall": 1796542744.7313235}
+{"trial": 7, "target": "視線 右", "got": ["gaze_R"], "hit": true, "type": "result", "wall": 1796542746.2210588}
+{"trial": 8, "target": "首振り 右", "key": "head_R", "type": "cue", "wall": 1796542748.0314338}
+{"kind": "head_R", "val": {"dps": 68}, "type": "detect", "wall": 1796542750.7755246}
+{"trial": 8, "target": "首振り 右", "got": ["head_R"], "hit": true, "type": "result", "wall": 1796542751.058875}
+{"trial": 9, "target": "噛みしめ", "key": "jaw_down", "type": "cue", "wall": 1796542752.876017}
+{"kind": "jaw_down", "val": {"ratio": 10.1}, "type": "detect", "wall": 1796542754.7717526}
+{"trial": 9, "target": "噛みしめ", "got": ["jaw_down"], "hit": true, "type": "result", "wall": 1796542755.9132097}
+{"trial": 10, "target": "視線 右", "key": "gaze_R", "type": "cue", "wall": 1796542757.7165241}
+{"kind": "gaze_R", "val": {"af7": 40, "af8": 36, "rl": 57}, "type": "detect", "wall": 1796542759.3354897}
+{"trial": 10, "target": "視線 右", "got": ["gaze_R"], "hit": true, "type": "result", "wall": 1796542760.7345705}
+{"trial": 11, "target": "休み", "key": null, "type": "cue", "wall": 1796542762.5571604}
+{"kind": "jaw_down", "val": {"ratio": 9.7}, "type": "detect", "wall": 1796542762.903309}
+{"trial": 11, "target": "休み", "got": ["jaw_down"], "hit": false, "type": "result", "wall": 1796542765.5658693}
+{"trial": 12, "target": "首振り 右", "key": "head_R", "type": "cue", "wall": 1796542767.3715863}
+{"kind": "head_R", "val": {"dps": 62}, "type": "detect", "wall": 1796542770.4031353}
+{"trial": 12, "target": "首振り 右", "got": [], "hit": false, "type": "result", "wall": 1796542770.404156}
+{"trial": 13, "target": "首振り 右", "key": "head_R", "type": "cue", "wall": 1796542772.2376397}
+{"kind": "head_R", "val": {"dps": 60}, "type": "detect", "wall": 1796542773.8280778}
+{"trial": 13, "target": "首振り 右", "got": ["head_R"], "hit": true, "type": "result", "wall": 1796542775.2513092}
+{"trial": 14, "target": "視線 左", "key": "gaze_L", "type": "cue", "wall": 1796542777.0738714}
+{"kind": "gaze_L", "val": {"af7": 30, "af8": 17, "rl": -46}, "type": "detect", "wall": 1796542778.610758}
+{"trial": 14, "target": "視線 左", "got": ["gaze_L"], "hit": true, "type": "result", "wall": 1796542780.0741136}
+{"trial": 15, "target": "視線 左", "key": "gaze_L", "type": "cue", "wall": 1796542781.8840208}
+{"kind": "gaze_L", "val": {"af7": 31, "af8": 16, "rl": -48}, "type": "detect", "wall": 1796542783.4969556}
+{"trial": 15, "target": "視線 左", "got": ["gaze_L"], "hit": true, "type": "result", "wall": 1796542784.8991776}
+{"trial": 16, "target": "首振り 左", "key": "head_L", "type": "cue", "wall": 1796542786.7537978}
+{"kind": "head_L", "val": {"dps": -66}, "type": "detect", "wall": 1796542789.6603425}
+{"trial": 16, "target": "首振り 左", "got": ["head_L"], "hit": true, "type": "result", "wall": 1796542789.7796214}
+{"kind": "gaze_L", "val": {"af7": 92, "af8": 11, "rl": -85}, "type": "detect", "wall": 1796542791.5485847}
+{"trial": 17, "target": "2回まばたき", "key": "double_blink", "type": "cue", "wall": 1796542791.58775}
+{"kind": "jaw_down", "val": {"ratio": 47.9}, "type": "detect", "wall": 1796542793.4283183}
+{"trial": 17, "target": "2回まばたき", "got": ["jaw_down"], "hit": false, "type": "result", "wall": 1796542794.5913482}
+{"kind": "jaw_down", "val": {"ratio": 9.9}, "type": "detect", "wall": 1796542794.7021155}
+{"trial": 18, "target": "首振り 左", "key": "head_L", "type": "cue", "wall": 1796542796.4046338}
+{"kind": "head_L", "val": {"dps": -61}, "type": "detect", "wall": 1796542799.0681527}
+{"trial": 18, "target": "首振り 左", "got": ["head_L"], "hit": true, "type": "result", "wall": 1796542799.4185514}
+{"kind": "gaze_L", "val": {"af7": 60, "af8": 134, "rl": -61}, "type": "detect", "wall": 1796542800.8814156}
+{"kind": "jaw_down", "val": {"ratio": 7.7}, "type": "detect", "wall": 1796542800.912529}
+{"trial": 19, "target": "2回まばたき", "key": "double_blink", "type": "cue", "wall": 1796542801.2401996}
+{"kind": "jaw_down", "val": {"ratio": 7.2}, "type": "detect", "wall": 1796542803.8323128}
+{"trial": 19, "target": "2回まばたき", "got": ["jaw_down"], "hit": false, "type": "result", "wall": 1796542804.2467568}
+{"trial": 20, "target": "2回まばたき", "key": "double_blink", "type": "cue", "wall": 1796542806.0593853}
+{"kind": "jaw_down", "val": {"ratio": 46.2}, "type": "detect", "wall": 1796542807.6772206}
+{"trial": 20, "target": "2回まばたき", "got": ["jaw_down"], "hit": false, "type": "result", "wall": 1796542809.0705588}
+{"kind": "jaw_down", "val": {"ratio": 8.8}, "type": "detect", "wall": 1796542809.7290347}
+{"trial": 21, "target": "視線 左", "key": "gaze_L", "type": "cue", "wall": 1796542810.8873172}
+{"kind": "gaze_L", "val": {"af7": 43, "af8": 17, "rl": -50}, "type": "detect", "wall": 1796542813.4670246}
+{"trial": 21, "target": "視線 左", "got": ["gaze_L"], "hit": true, "type": "result", "wall": 1796542813.8854318}
+{"trial": 22, "target": "右ウインク", "key": "wink_R", "type": "cue", "wall": 1796542815.7203488}
+{"kind": "wink_R", "val": {"af7": 150, "af8": 803, "rl": 887}, "type": "detect", "wall": 1796542817.334349}
+{"kind": "gaze_R", "val": {"af7": -5, "af8": 80, "rl": 89}, "type": "detect", "wall": 1796542818.2256286}
+{"trial": 22, "target": "右ウインク", "got": ["gaze_R", "wink_R"], "hit": true, "type": "result", "wall": 1796542818.730173}
+{"trial": 23, "target": "左ウインク", "key": "wink_L", "type": "cue", "wall": 1796542820.5510354}
+{"kind": "jaw_down", "val": {"ratio": 4.2}, "type": "detect", "wall": 1796542821.164234}
+{"kind": "double_blink", "val": {"gap": 0.24, "uv": 1172}, "type": "detect", "wall": 1796542822.5282288}
+{"kind": "jaw_down", "val": {"ratio": 5.1}, "type": "detect", "wall": 1796542823.1483047}
+{"trial": 23, "target": "左ウインク", "got": ["double_blink", "jaw_down"], "hit": false, "type": "result", "wall": 1796542823.5663998}
+{"kind": "wink_L", "val": {"af7": 963, "af8": 469, "rl": -1420}, "type": "detect", "wall": 1796542824.5093765}
+{"kind": "wink_L", "val": {"af7": 202, "af8": 67, "rl": -311}, "type": "detect", "wall": 1796542825.381453}
+{"trial": 24, "target": "休み", "key": null, "type": "cue", "wall": 1796542825.384862}
+{"kind": "gaze_R", "val": {"af7": -35, "af8": 7, "rl": 57}, "type": "detect", "wall": 1796542826.3386042}
+{"kind": "gaze_R", "val": {"af7": -13, "af8": 9, "rl": 37}, "type": "detect", "wall": 1796542827.2212682}
+{"trial": 24, "target": "休み", "got": ["gaze_R"], "hit": false, "type": "result", "wall": 1796542828.4103932}
+{"trial": 25, "target": "左ウインク", "key": "wink_L", "type": "cue", "wall": 1796542830.2185142}
+{"kind": "gaze_L", "val": {"af7": 44, "af8": 4, "rl": -42}, "type": "detect", "wall": 1796542832.1902306}
+{"kind": "double_blink", "val": {"gap": 0.18, "uv": 1203}, "type": "detect", "wall": 1796542832.9299636}
+{"kind": "wink_L", "val": {"af7": 817, "af8": 124, "rl": -904}, "type": "detect", "wall": 1796542833.1866224}
+{"trial": 25, "target": "左ウインク", "got": ["double_blink", "gaze_L", "wink_L"], "hit": true, "type": "result", "wall": 1796542833.2426634}
+{"kind": "jaw_down", "val": {"ratio": 4.7}, "type": "detect", "wall": 1796542833.6918778}
+{"kind": "wink_L", "val": {"af7": 194, "af8": -2, "rl": -203}, "type": "detect", "wall": 1796542835.0050104}
+{"trial": 26, "target": "右ウインク", "key": "wink_R", "type": "cue", "wall": 1796542835.046036}
+{"kind": "wink_R", "val": {"af7": 66, "af8": 828, "rl": 883}, "type": "detect", "wall": 1796542836.6457562}
+{"kind": "wink_R", "val": {"af7": -3, "af8": 180, "rl": 188}, "type": "detect", "wall": 1796542837.516723}
+{"trial": 26, "target": "右ウインク", "got": ["wink_R"], "hit": true, "type": "result", "wall": 1796542838.0476427}
+{"kind": "gaze_L", "val": {"af7": 14, "af8": -4, "rl": -40}, "type": "detect", "wall": 1796542839.5957325}
+{"trial": 27, "target": "右ウインク", "key": "wink_R", "type": "cue", "wall": 1796542839.8640537}
+{"kind": "wink_R", "val": {"af7": 51, "af8": 778, "rl": 801}, "type": "detect", "wall": 1796542841.5196412}
+{"kind": "gaze_R", "val": {"af7": 5, "af8": 113, "rl": 112}, "type": "detect", "wall": 1796542842.4017472}
+{"trial": 27, "target": "右ウインク", "got": ["gaze_R", "wink_R"], "hit": true, "type": "result", "wall": 1796542842.8876426}
+{"kind": "gaze_R", "val": {"af7": 44, "af8": 12, "rl": 39}, "type": "detect", "wall": 1796542844.2771358}
+{"trial": 28, "target": "首振り 左", "key": "head_L", "type": "cue", "wall": 1796542844.692772}
+{"kind": "head_R", "val": {"dps": 61}, "type": "detect", "wall": 1796542846.9755936}
+{"trial": 28, "target": "首振り 左", "got": ["head_R"], "hit": false, "type": "result", "wall": 1796542847.6911004}
+{"trial": 29, "target": "2回まばたき", "key": "double_blink", "type": "cue", "wall": 1796542849.515698}
+{"kind": "jaw_down", "val": {"ratio": 4.8}, "type": "detect", "wall": 1796542851.1297562}
+{"trial": 29, "target": "2回まばたき", "got": ["jaw_down"], "hit": false, "type": "result", "wall": 1796542852.5203044}
+{"trial": 30, "target": "右ウインク", "key": "wink_R", "type": "cue", "wall": 1796542854.3422556}
+{"kind": "gaze_R", "val": {"af7": -19, "af8": 16, "rl": 39}, "type": "detect", "wall": 1796542854.5018992}
+{"kind": "wink_R", "val": {"af7": 42, "af8": 434, "rl": 469}, "type": "detect", "wall": 1796542855.9779992}
+{"kind": "gaze_R", "val": {"af7": 2, "af8": 39, "rl": 42}, "type": "detect", "wall": 1796542856.9767466}
+{"trial": 30, "target": "右ウインク", "got": ["gaze_R", "wink_R"], "hit": true, "type": "result", "wall": 1796542857.3441536}
+{"kind": "wink_R", "val": {"af7": 70, "af8": 217, "rl": 165}, "type": "detect", "wall": 1796542857.85884}
+{"kind": "gaze_R", "val": {"af7": 11, "af8": 43, "rl": 57}, "type": "detect", "wall": 1796542858.8014605}
+{"trial": 31, "target": "噛みしめ", "key": "jaw_down", "type": "cue", "wall": 1796542859.1522343}
+{"kind": "jaw_down", "val": {"ratio": 9.7}, "type": "detect", "wall": 1796542860.599176}
+{"trial": 31, "target": "噛みしめ", "got": ["jaw_down"], "hit": true, "type": "result", "wall": 1796542862.1826556}
+{"trial": 32, "target": "休み", "key": null, "type": "cue", "wall": 1796542864.0040624}
+{"trial": 32, "target": "休み", "got": [], "hit": true, "type": "result", "wall": 1796542867.0247023}
+{"trial": 33, "target": "視線 右", "key": "gaze_R", "type": "cue", "wall": 1796542868.8423927}
+{"kind": "gaze_R", "val": {"af7": 47, "af8": 36, "rl": 70}, "type": "detect", "wall": 1796542870.4925327}
+{"trial": 33, "target": "視線 右", "got": ["gaze_R"], "hit": true, "type": "result", "wall": 1796542871.842199}
+{"trial": 34, "target": "休み", "key": null, "type": "cue", "wall": 1796542873.6475673}
+{"trial": 34, "target": "休み", "got": [], "hit": true, "type": "result", "wall": 1796542876.6826115}
+{"trial": 35, "target": "視線 右", "key": "gaze_R", "type": "cue", "wall": 1796542878.536119}
+{"kind": "gaze_R", "val": {"af7": 15, "af8": 28, "rl": 53}, "type": "detect", "wall": 1796542880.02747}
+{"trial": 35, "target": "視線 右", "got": ["gaze_R"], "hit": true, "type": "result", "wall": 1796542881.5615008}
+{"trial": 36, "target": "首振り 右", "key": "head_R", "type": "cue", "wall": 1796542883.4106731}
+{"trial": 36, "target": "首振り 右", "got": [], "hit": false, "type": "result", "wall": 1796542886.4140162}
+{"trial": 37, "target": "噛みしめ", "key": "jaw_down", "type": "cue", "wall": 1796542888.2268245}
+{"kind": "jaw_down", "val": {"ratio": 6.2}, "type": "detect", "wall": 1796542890.4420593}
+{"trial": 37, "target": "噛みしめ", "got": ["jaw_down"], "hit": true, "type": "result", "wall": 1796542891.2512372}
+{"kind": "double_blink", "val": {"gap": 0.27, "uv": 185}, "type": "detect", "wall": 1796542892.9664886}
+{"kind": "jaw_down", "val": {"ratio": 4.0}, "type": "detect", "wall": 1796542893.0455961}
+{"trial": 38, "target": "左ウインク", "key": "wink_L", "type": "cue", "wall": 1796542893.08361}
+{"kind": "wink_L", "val": {"af7": 842, "af8": 94, "rl": -910}, "type": "detect", "wall": 1796542895.0786185}
+{"kind": "wink_L", "val": {"af7": 161, "af8": 11, "rl": -150}, "type": "detect", "wall": 1796542895.9682617}
+{"trial": 38, "target": "左ウインク", "got": ["wink_L"], "hit": true, "type": "result", "wall": 1796542896.098034}
+{"trial": 39, "target": "右ウインク", "key": "wink_R", "type": "cue", "wall": 1796542897.9315608}
+{"kind": "double_blink", "val": {"gap": 0.27, "uv": 704}, "type": "detect", "wall": 1796542899.2078905}
+{"kind": "wink_R", "val": {"af7": 7, "af8": 584, "rl": 581}, "type": "detect", "wall": 1796542899.3978193}
+{"kind": "gaze_R", "val": {"af7": 6, "af8": 73, "rl": 73}, "type": "detect", "wall": 1796542900.3465824}
+{"trial": 39, "target": "右ウインク", "got": ["double_blink", "gaze_R", "wink_R"], "hit": true, "type": "result", "wall": 1796542900.9429877}
+{"trial": 40, "target": "左ウインク", "key": "wink_L", "type": "cue", "wall": 1796542902.7777734}
+{"kind": "wink_L", "val": {"af7": 831, "af8": 81, "rl": -919}, "type": "detect", "wall": 1796542904.6859508}
+{"kind": "wink_L", "val": {"af7": 228, "af8": -1, "rl": -234}, "type": "detect", "wall": 1796542905.6017075}
+{"trial": 40, "target": "左ウインク", "got": ["wink_L"], "hit": true, "type": "result", "wall": 1796542905.7770798}
+{"kind": "gaze_R", "val": {"af7": -21, "af8": 3, "rl": 37}, "type": "detect", "wall": 1796542906.8926482}
+{"trial": 41, "target": "首振り 右", "key": "head_R", "type": "cue", "wall": 1796542907.599655}
+{"kind": "head_R", "val": {"dps": 62}, "type": "detect", "wall": 1796542909.523491}
+{"trial": 41, "target": "首振り 右", "got": ["head_R"], "hit": true, "type": "result", "wall": 1796542910.5985918}
+{"trial": 42, "target": "視線 左", "key": "gaze_L", "type": "cue", "wall": 1796542912.410597}
+{"kind": "gaze_L", "val": {"af7": 29, "af8": 19, "rl": -49}, "type": "detect", "wall": 1796542914.152318}
+{"trial": 42, "target": "視線 左", "got": ["gaze_L"], "hit": true, "type": "result", "wall": 1796542915.4302135}
+{"trial": 43, "target": "首振り 左", "key": "head_L", "type": "cue", "wall": 1796542917.2542725}
+{"kind": "jaw_down", "val": {"ratio": 5.2}, "type": "detect", "wall": 1796542918.9965374}
+{"trial": 43, "target": "首振り 左", "got": ["jaw_down"], "hit": false, "type": "result", "wall": 1796542920.2555456}
+{"kind": "head_R", "val": {"dps": 60}, "type": "detect", "wall": 1796542921.7733033}
+{"trial": 44, "target": "首振り 左", "key": "head_L", "type": "cue", "wall": 1796542922.062578}
+{"kind": "head_R", "val": {"dps": 61}, "type": "detect", "wall": 1796542924.1006384}
+{"trial": 44, "target": "首振り 左", "got": ["head_R"], "hit": false, "type": "result", "wall": 1796542925.072218}
+{"hits": 31, "n": 45, "type": "test_end", "wall": 1796542926.8860445}

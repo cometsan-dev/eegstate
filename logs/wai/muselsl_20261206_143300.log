@@ -1,0 +1,49 @@
+﻿**********************
+Windows PowerShell トランスクリプト開始
+開始時刻: 20261206143300
+ユーザー名: RICEPC\itigo
+RunAs ユーザー: RICEPC\itigo
+構成名: 
+コンピューター: RICEPC (Microsoft Windows NT 10.0.26300.0)
+ホスト アプリケーション: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Users\itigo\eegstate-main\tools\win_muse.ps1
+プロセス ID: 23484
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+log: C:\Users\itigo\eegstate-main\logs\wai\muselsl_20261206_143300.log
+== Muse -> LSL (keep this window open while playing) ==
+Turn the Muse on (LED blinking). Close the Muse phone app.
+Searching for Muses, this may take up to 10 seconds...
+[0.0s] Scanning for BLE devices (10.5s)...
+[10.6s] Scan complete, 2 devices found.
+No Muses found.
+Searching for Muses, this may take up to 10 seconds...
+[0.0s] Scanning for BLE devices (10.5s)...
+[10.5s] Scan complete, 3 devices found.
+No Muses found.
+Muse not found. Retrying scan...
+Searching for Muses, this may take up to 10 seconds...
+[0.0s] Scanning for BLE devices (10.5s)...
+[10.5s] Scan complete, 4 devices found.
+No Muses found.
+Muse not found. Retrying scan...
+Searching for Muses, this may take up to 10 seconds...
+[0.0s] Scanning for BLE devices (10.5s)...
+[10.5s] Scan complete, 3 devices found.
+No Muses found.
+Muse not found. Retrying scan...
+Searching for Muses, this may take up to 10 seconds...
+[0.0s] Scanning for BLE devices (10.5s)...
+[10.5s] Scan complete, 4 devices found.
+No Muses found.
+muselsl stopped (exit 0)
+**********************
+Windows PowerShell トランスクリプト終了
+終了時刻: 20261206143400
+**********************
